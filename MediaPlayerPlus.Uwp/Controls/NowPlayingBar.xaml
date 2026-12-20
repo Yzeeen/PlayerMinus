@@ -1,0 +1,178 @@
+<!--
+  PlayerMinus
+  Copyright (C) 2026 Yzeeen
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<UserControl
+    x:Class="MediaPlayerPlus.Uwp.Controls.NowPlayingBar"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- 复用 WinUI3 NowPlayingBar 布局；WinUI3 独有 ThemeResource / Style 由 App.xaml 同名资源提供 -->
+
+    <Border x:Name="RootBorder" Background="#1A101010"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="0,1,0,0"
+            Padding="16,6,16,10">
+        <Grid RowSpacing="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- 解码错误提示（保留结构；UWP 播放引擎暂无错误事件，code-behind 不填充） -->
+            <TextBlock x:Name="ErrorText" Grid.Row="0" Visibility="Collapsed"
+                       FontSize="12" Foreground="{ThemeResource SystemControlErrorTextForegroundBrush}"
+                       TextWrapping="Wrap" Margin="0,0,0,2" />
+
+            <!-- 进度行：当前时间 | Slider | 总时长 -->
+            <Grid Grid.Row="1" ColumnSpacing="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="CurrentTimeText" Style="{StaticResource DurationText}" VerticalAlignment="Center" Text="0:00" />
+                <!-- 进度条自绘外观（4px 平轨道 + 橙色已播段 + 白环圆点），Slider 本体透明仅负责交互 -->
+                <Grid x:Name="ProgressArea" Grid.Column="1" Height="20" VerticalAlignment="Center"
+                      SizeChanged="OnProgressAreaSizeChanged"
+                      PointerEntered="OnProgressPointerEntered" PointerExited="OnProgressPointerExited">
+                    <Border Height="4" VerticalAlignment="Center" CornerRadius="2"
+                            Background="#898A8B" IsHitTestVisible="False" />
+                    <Border x:Name="ProgressFill" Width="0" Height="4" VerticalAlignment="Center"
+                            HorizontalAlignment="Left" CornerRadius="2"
+                            Background="{ThemeResource SystemControlHighlightAccentBrush}" IsHitTestVisible="False" />
+                    <!-- 滑块：外圈白环 + 内圆强调色；hover 时外圈略放大、内圆略缩小 -->
+                    <Grid x:Name="ProgressThumb" Width="18" Height="18" HorizontalAlignment="Left"
+                          VerticalAlignment="Center" IsHitTestVisible="False">
+                        <Ellipse x:Name="ThumbOuter" Width="16" Height="16" Stroke="White" StrokeThickness="2.5"
+                                 Fill="Transparent" RenderTransformOrigin="0.5,0.5">
+                            <Ellipse.RenderTransform>
+                                <ScaleTransform x:Name="ThumbOuterScale" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse x:Name="ThumbInner" Width="10" Height="10"
+                                 Fill="{ThemeResource SystemControlHighlightAccentBrush}"
+                                 RenderTransformOrigin="0.5,0.5">
+                            <Ellipse.RenderTransform>
+                                <ScaleTransform x:Name="ThumbInnerScale" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                    </Grid>
+                    <Slider x:Name="ProgressSlider" Height="20" Opacity="0"
+                            UseSystemFocusVisuals="False" IsThumbToolTipEnabled="False"
+                            Minimum="0" Maximum="1" StepFrequency="1"
+                            ValueChanged="OnProgressValueChanged"
+                            PointerPressed="OnSliderPointerPressed"
+                            PointerReleased="OnSliderPointerReleased" />
+                </Grid>
+                <TextBlock x:Name="TotalTimeText" Grid.Column="2" Style="{StaticResource DurationText}" VerticalAlignment="Center" Text="0:00" />
+            </Grid>
+
+            <!-- 信息 + 控制行 -->
+            <Grid Grid.Row="2" ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <!-- 封面 badge（封面图由 code-behind 动态创建，复用 WinUI3 方式） -->
+                <Border x:Name="ArtBadge" Style="{StaticResource MediaBadge}">
+                    <Grid>
+                        <SymbolIcon x:Name="ArtIcon" Symbol="MusicInfo" Opacity="0.7"
+                                    HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Grid>
+                </Border>
+
+                <!-- 标题 / 艺术家：点击进出歌词页 -->
+                <Button x:Name="TitleButton" Grid.Column="1" HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Left" Background="Transparent"
+                        BorderThickness="0" Padding="0" VerticalAlignment="Center"
+                        Click="OnTitleClick">
+                    <StackPanel Spacing="1">
+                        <TextBlock x:Name="TitleText" FontWeight="SemiBold" FontSize="14"
+                                   TextTrimming="CharacterEllipsis" MaxLines="1" />
+                        <TextBlock x:Name="ArtistText" Style="{StaticResource SecondaryText}"
+                                   TextTrimming="CharacterEllipsis" MaxLines="1" />
+                    </StackPanel>
+                </Button>
+
+                <!-- 控制组 -->
+                <StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right"
+                            Spacing="2" VerticalAlignment="Center">
+                    <Button Style="{StaticResource PlayerButton}" Click="OnPrevClick">
+                        <SymbolIcon Symbol="Previous" />
+                    </Button>
+                    <Button x:Name="PlayPauseButton" Style="{StaticResource PrimaryPlayerButton}" Click="OnPlayPauseClick">
+                        <!-- 两图标常驻视觉树（不切 Visibility），状态切换时上下滑动交叠，复用 WinUI3 动画 -->
+                        <Grid x:Name="PlayPauseHost" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                            <SymbolIcon x:Name="PlayIcon" Symbol="Play" HorizontalAlignment="Center"
+                                        VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                                <SymbolIcon.RenderTransform>
+                                    <TranslateTransform x:Name="PlayIconTrans" />
+                                </SymbolIcon.RenderTransform>
+                            </SymbolIcon>
+                            <SymbolIcon x:Name="PauseIcon" Symbol="Pause" HorizontalAlignment="Center"
+                                        VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5" Opacity="0">
+                                <SymbolIcon.RenderTransform>
+                                    <TranslateTransform x:Name="PauseIconTrans" />
+                                </SymbolIcon.RenderTransform>
+                            </SymbolIcon>
+                        </Grid>
+                    </Button>
+                    <Button Style="{StaticResource PlayerButton}" Click="OnNextClick">
+                        <SymbolIcon Symbol="Next" />
+                    </Button>
+                    <Button x:Name="ModeButton" Style="{StaticResource PlayerButton}" Click="OnModeClick">
+                        <SymbolIcon x:Name="ModeIcon" Symbol="RepeatAll" Opacity="0.45" />
+                    </Button>
+                    <Button x:Name="SpeedButton" Style="{StaticResource PlayerButton}" Content="1.0×" FontSize="12"
+                            MinWidth="44">
+                        <Button.Flyout>
+                            <Flyout Opening="OnSpeedFlyoutOpening">
+                                <StackPanel Spacing="8" Padding="4" Width="230">
+                                    <Grid ColumnSpacing="8">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock x:Uid="Bar108" Text="倍速" FontWeight="SemiBold" FontSize="13" VerticalAlignment="Center" />
+                                        <TextBlock x:Name="SpeedValueLabel" Grid.Column="1" Style="{StaticResource SecondaryText}"
+                                                   Text="1.0×" VerticalAlignment="Center" />
+                                    </Grid>
+                                    <Slider x:Name="SpeedSlider" Minimum="0.5" Maximum="2.0" StepFrequency="0.05" Value="1.0"
+                                            ValueChanged="OnSpeedValueChanged" />
+                                    <StackPanel Orientation="Horizontal" Spacing="6">
+                                        <Button Content="0.5×" Click="OnSpeedPreset" Tag="0.5" />
+                                        <Button Content="1.0×" Click="OnSpeedPreset" Tag="1.0" />
+                                        <Button Content="1.5×" Click="OnSpeedPreset" Tag="1.5" />
+                                        <Button Content="2.0×" Click="OnSpeedPreset" Tag="2.0" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </Flyout>
+                        </Button.Flyout>
+                    </Button>
+                    <!-- 视频全屏（UWP 视频页暂为独立页，按钮折叠占位） -->
+                    <Button x:Name="FullscreenButton" Style="{StaticResource PlayerButton}" Click="OnFullscreenClick"
+                            Visibility="Collapsed">
+                        <SymbolIcon x:Name="FullscreenIcon" Symbol="FullScreen" />
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

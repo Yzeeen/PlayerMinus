@@ -1,0 +1,192 @@
+<!--
+  PlayerMinus
+  Copyright (C) 2026 Yzeeen
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<Page
+    x:Class="MediaPlayerPlus.Uwp.Views.LyricsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="Transparent">
+
+    <!-- 照搬 WinUI3 LyricsPage 外观：全页封面背景 + 顶部标题/封面 + 歌词主体（滚动/静态/空态） -->
+
+    <!-- Root 铺满全页，封面背景 / 渐变背景能铺满到边 -->
+    <Grid x:Name="RootGrid" Background="Transparent">
+        <Image x:Name="BackdropImage" Stretch="UniformToFill" Opacity="0.0" IsHitTestVisible="False" />
+        <Border x:Name="BackdropShade" Background="#66000000" Visibility="Collapsed" />
+
+        <Grid Padding="20,16,20,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- 顶部：歌名/艺术家 + 封面（封面占位永远保留，避免歌词跳位） -->
+            <StackPanel Grid.Row="0" Spacing="6">
+                <Grid ColumnSpacing="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0" Spacing="1" VerticalAlignment="Center">
+                        <TextBlock x:Name="TitleText" FontSize="16" FontWeight="SemiBold"
+                                   TextTrimming="CharacterEllipsis" Text="—" />
+                        <TextBlock x:Name="ArtistText" Style="{StaticResource SecondaryText}" Text="" />
+                    </StackPanel>
+                    <!-- 右侧竖排：在线歌词在上，评论在下（评论靠歌词功能，别抢首行） -->
+                    <StackPanel Grid.Column="1" Spacing="6" VerticalAlignment="Center" HorizontalAlignment="Right">
+                        <Button x:Name="CloudLyricsButton" Click="OnFetchCloudClick"
+                                HorizontalAlignment="Stretch" Padding="10,5" CornerRadius="6"
+                                Background="{ThemeResource ControlFillColorDefaultBrush}"
+                                BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
+                                BorderThickness="1" FontSize="13">
+                            <TextBlock x:Name="CloudLyricsButtonText" x:Uid="CloudLyricsButtonText" Text="获取在线歌词" HorizontalAlignment="Center" />
+                        </Button>
+                        <Button x:Name="CommentToggleButton" Click="OnToggleCommentsClick"
+                                HorizontalAlignment="Stretch" Padding="10,5" CornerRadius="6"
+                                Background="{ThemeResource ControlFillColorDefaultBrush}"
+                                BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
+                                BorderThickness="1" FontSize="13">
+                            <StackPanel Orientation="Horizontal" Spacing="5" HorizontalAlignment="Center">
+                                <FontIcon Glyph="&#xE90A;" FontSize="13" />
+                                <TextBlock x:Name="CommentToggleText" x:Uid="CommentToggleText" Text="评论" />
+                            </StackPanel>
+                        </Button>
+                    </StackPanel>
+                </Grid>
+
+                <!-- 封面卡：ShowCover 开启时显示；图片填满 tile，失败用 ♪ 占位，永不折叠 -->
+                <Border x:Name="CoverTile" Visibility="Collapsed" CornerRadius="10"
+                        Background="#1A101010"
+                        BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}" BorderThickness="1"
+                        HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Grid>
+                        <Image x:Name="CoverImage" Stretch="UniformToFill" ImageFailed="OnCoverFailed" />
+                        <TextBlock x:Name="CoverFallback" Text="♪" FontSize="44"
+                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Visibility="Collapsed" />
+                    </Grid>
+                </Border>
+            </StackPanel>
+
+            <!-- 主体 -->
+            <Grid Grid.Row="1" Margin="0,12,0,0">
+                <ProgressRing x:Name="LoadingRing" IsActive="False" Width="40" Height="40"
+                              HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+                <!-- 时间轴滚动歌词：当前行保持垂直居中 -->
+                <ScrollViewer x:Name="LyricsScroll" VerticalScrollBarVisibility="Auto" Visibility="Collapsed">
+                    <StackPanel x:Name="LyricsPanel" />
+                </ScrollViewer>
+
+                <!-- 无时间戳的纯文本内嵌歌词：静态显示，过长可滚动 -->
+                <ScrollViewer x:Name="StaticScroll" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+                    <TextBlock x:Name="StaticText" TextWrapping="Wrap" TextAlignment="Center"
+                               FontSize="17" HorizontalAlignment="Stretch" VerticalAlignment="Top" Padding="0,16" />
+                </ScrollViewer>
+
+                <StackPanel x:Name="EmptyPanel" Visibility="Collapsed" Spacing="8" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <TextBlock x:Name="EmptyText" FontSize="18" HorizontalAlignment="Center" />
+                    <TextBlock x:Name="EmptyHint" Style="{StaticResource SecondaryText}" TextAlignment="Center" />
+                </StackPanel>
+            </Grid>
+            <!-- 右侧评论栏：默认收起（宽度 0），展开时以 QuarticEase 非线性动画推入 340px -->
+            <Border x:Name="CommentsPane" Grid.Column="1" Grid.RowSpan="2" Width="0"
+                    Margin="12,0,0,0" Padding="12" CornerRadius="10" Visibility="Collapsed"
+                    Background="{ThemeResource MediaCardBackgroundBrush}"
+                    BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}" BorderThickness="1">
+                <Grid RowSpacing="8">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" ColumnSpacing="8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock x:Name="CommentsHeaderText" x:Uid="LyCommentsHeader" FontSize="15" FontWeight="SemiBold"
+                                   VerticalAlignment="Center" Text="评论" TextTrimming="CharacterEllipsis" />
+                        <Button x:Name="LikeButton" Grid.Column="1" Click="OnLikeClick" Padding="8,4" FontSize="12">
+                            <StackPanel Orientation="Horizontal" Spacing="4">
+                                <FontIcon x:Name="LikeIcon" Glyph="&#xEB52;" FontSize="12" />
+                                <TextBlock x:Name="LikeText" x:Uid="LyLikeText" Text="点赞" FontSize="12" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="CommentsRefreshButton" x:Uid="CommentsRefreshButton" Grid.Column="2" Click="OnRefreshCommentsClick"
+                                Padding="8,4" Content="刷新" FontSize="12" />
+                    </Grid>
+
+                    <TextBlock x:Name="CommentsStatusText" Grid.Row="1" Style="{StaticResource SecondaryText}"
+                               TextWrapping="Wrap" Visibility="Collapsed" />
+
+                    <ListView x:Name="CommentsList" Grid.Row="2" SelectionMode="None"
+                              HorizontalContentAlignment="Stretch" Visibility="Collapsed">
+                        <ListView.ItemContainerStyle>
+                            <Style TargetType="ListViewItem">
+                                <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                <Setter Property="Padding" Value="0" />
+                                <Setter Property="MinHeight" Value="0" />
+                            </Style>
+                        </ListView.ItemContainerStyle>
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Spacing="2" Margin="0,0,0,12">
+                                    <TextBlock Text="{Binding User}" FontSize="12" FontWeight="SemiBold"
+                                               Opacity="0.85" TextTrimming="CharacterEllipsis" />
+                                    <TextBlock Text="{Binding Content}" FontSize="13" TextWrapping="Wrap" />
+                                    <TextBlock Text="{Binding Subtitle}" FontSize="11" Opacity="0.5" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+
+                    <StackPanel Grid.Row="3" Spacing="6">
+                        <TextBlock x:Name="CommentsLoginHint" x:Uid="LyCommentsLoginHint" Style="{StaticResource SecondaryText}"
+                                   TextWrapping="Wrap" Visibility="Collapsed" Text="登录网易云后可发表评论" />
+                        <Grid x:Name="CommentInputRow" ColumnSpacing="6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox x:Name="CommentBox" x:Uid="CommentBox" Grid.Column="0" PlaceholderText="写评论…"
+                                     TextWrapping="Wrap" MaxHeight="88" />
+                            <Button x:Name="CommentSendButton" x:Uid="CommentSendButton" Grid.Column="1" Click="OnSendCommentClick"
+                                    Content="发送" VerticalAlignment="Bottom" MinWidth="64" />
+                        </Grid>
+                    </StackPanel>
+                </Grid>
+            </Border>        </Grid>
+
+        <!-- 歌词保存提示：写入同名 .lrc 或本地缓存后短暂显示，不打断操作 -->
+        <Border x:Name="ToastBar" Visibility="Collapsed" Opacity="0"
+                HorizontalAlignment="Center" VerticalAlignment="Top" Margin="16"
+                Padding="14,8" CornerRadius="8"
+                Background="{ThemeResource SystemControlBackgroundChromeMediumLowBrush}"
+                BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}" BorderThickness="1"
+                IsHitTestVisible="False">
+            <TextBlock x:Name="ToastText" FontSize="13" MaxWidth="540" TextTrimming="CharacterEllipsis" />
+        </Border>
+    </Grid>
+</Page>

@@ -1,0 +1,1644 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="Common.AppName" xml:space="preserve">
+    <value>PlayerMinus</value>
+  </data>
+  <data name="Sh50.Content" xml:space="preserve">
+    <value>音楽</value>
+  </data>
+  <data name="Sh53.Content" xml:space="preserve">
+    <value>動画</value>
+  </data>
+  <data name="Sh56.Content" xml:space="preserve">
+    <value>キュー</value>
+  </data>
+  <data name="Sh59.Content" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="Sh64.Content" xml:space="preserve">
+    <value>クラウド</value>
+  </data>
+  <data name="Stg25.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Stg32.Text" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="Stg34.Text" xml:space="preserve">
+    <value>既定の再生モード（起動時に再生エンジンへ適用）</value>
+  </data>
+  <data name="Stg36.Content" xml:space="preserve">
+    <value>順次再生</value>
+  </data>
+  <data name="Stg37.Content" xml:space="preserve">
+    <value>シャッフル</value>
+  </data>
+  <data name="Stg38.Content" xml:space="preserve">
+    <value>1曲リピート</value>
+  </data>
+  <data name="Stg39.Content" xml:space="preserve">
+    <value>全曲リピート</value>
+  </data>
+  <data name="RestoreSwitch.Header" xml:space="preserve">
+    <value>起動時に前回の再生を復元</value>
+  </data>
+  <data name="Stg44.Text" xml:space="preserve">
+    <value>最後の曲と再生位置を記憶し、次回起動時に一時停止状態で復元します。</value>
+  </data>
+  <data name="AutoAdvanceSwitch.Header" xml:space="preserve">
+    <value>自動で次の曲へ</value>
+  </data>
+  <data name="Stg49.Text" xml:space="preserve">
+    <value>オフにすると1曲終了で停止し、キューを自動進行しません（1曲リピートは有効）。</value>
+  </data>
+  <data name="Stg57.Text" xml:space="preserve">
+    <value>歌詞</value>
+  </data>
+  <data name="Stg59.Text" xml:space="preserve">
+    <value>オンライン歌詞の取得元（「歌詞を取得」とクラウド曲のフォールバック）</value>
+  </data>
+  <data name="Stg61.Content" xml:space="preserve">
+    <value>自動（曲の取得元による。ローカルはKuGou）</value>
+  </data>
+  <data name="Stg62.Content" xml:space="preserve">
+    <value>KuGou Music</value>
+  </data>
+  <data name="Stg63.Content" xml:space="preserve">
+    <value>NetEase Cloud Music</value>
+  </data>
+  <data name="Stg65.Text" xml:space="preserve">
+    <value>自動では同名の.lrcを先に探し、次に埋め込み歌詞を読みます。クラウド曲はオンラインにフォールバックします。</value>
+  </data>
+  <data name="CloudLyricsSwitch.Header" xml:space="preserve">
+    <value>オンライン歌詞を優先</value>
+  </data>
+  <data name="Stg70.Text" xml:space="preserve">
+    <value>クラウド曲はまずオンライン歌詞（逐次／翻訳付き）を取得し、失敗時はローカルに戻します。</value>
+  </data>
+  <data name="TranslationSwitch.Header" xml:space="preserve">
+    <value>翻訳を表示（歌詞追加）</value>
+  </data>
+  <data name="Stg75.Text" xml:space="preserve">
+    <value>オンライン提供元が翻訳を持つ場合、歌詞行の下に表示します。</value>
+  </data>
+  <data name="Stg78.Text" xml:space="preserve">
+    <value>歌詞の文字サイズ</value>
+  </data>
+  <data name="Stg80.Content" xml:space="preserve">
+    <value>小</value>
+  </data>
+  <data name="Stg81.Content" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Stg82.Content" xml:space="preserve">
+    <value>大</value>
+  </data>
+  <data name="Stg83.Content" xml:space="preserve">
+    <value>特大</value>
+  </data>
+  <data name="Stg86.Text" xml:space="preserve">
+    <value>行間</value>
+  </data>
+  <data name="Stg88.Content" xml:space="preserve">
+    <value>狭い</value>
+  </data>
+  <data name="Stg89.Content" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Stg90.Content" xml:space="preserve">
+    <value>広い</value>
+  </data>
+  <data name="Stg91.Content" xml:space="preserve">
+    <value>とても広い</value>
+  </data>
+  <data name="Stg93.Text" xml:space="preserve">
+    <value>値は各行下の追加余白（DIP）です。</value>
+  </data>
+  <data name="LyricsCoverSwitch.Header" xml:space="preserve">
+    <value>上部にカバーを表示</value>
+  </data>
+  <data name="CoverHintText.Text" xml:space="preserve">
+    <value>歌詞ページ上部に現在のカバーを表示します。</value>
+  </data>
+  <data name="Stg100.Text" xml:space="preserve">
+    <value>カバーサイズ</value>
+  </data>
+  <data name="Stg102.Content" xml:space="preserve">
+    <value>小</value>
+  </data>
+  <data name="Stg103.Content" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Stg104.Content" xml:space="preserve">
+    <value>大</value>
+  </data>
+  <data name="Stg105.Content" xml:space="preserve">
+    <value>特大</value>
+  </data>
+  <data name="Stg108.Text" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Stg110.Content" xml:space="preserve">
+    <value>単色</value>
+  </data>
+  <data name="Stg111.Content" xml:space="preserve">
+    <value>カバーぼかし</value>
+  </data>
+  <data name="Stg112.Content" xml:space="preserve">
+    <value>カバー基調グラデーション（仮）</value>
+  </data>
+  <data name="Stg114.Text" xml:space="preserve">
+    <value>ぼかしはカバーの主要色を淡く敷きます。グラデーションモードは仮実装で、現在は単色にフォールバックします。</value>
+  </data>
+  <data name="Stg122.Text" xml:space="preserve">
+    <value>ライブラリ</value>
+  </data>
+  <data name="Stg124.Text" xml:space="preserve">
+    <value>音楽ページの表示モード</value>
+  </data>
+  <data name="Stg126.Content" xml:space="preserve">
+    <value>リスト</value>
+  </data>
+  <data name="Stg127.Content" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Stg128.Content" xml:space="preserve">
+    <value>小アイコン</value>
+  </data>
+  <data name="Stg129.Content" xml:space="preserve">
+    <value>中アイコン</value>
+  </data>
+  <data name="Stg130.Content" xml:space="preserve">
+    <value>大アイコン</value>
+  </data>
+  <data name="Stg131.Content" xml:space="preserve">
+    <value>タイル</value>
+  </data>
+  <data name="Stg132.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Stg135.Text" xml:space="preserve">
+    <value>グループ化</value>
+  </data>
+  <data name="Stg137.Content" xml:space="preserve">
+    <value>グループなし</value>
+  </data>
+  <data name="Stg138.Content" xml:space="preserve">
+    <value>アルバム別</value>
+  </data>
+  <data name="Stg139.Content" xml:space="preserve">
+    <value>アーティスト別</value>
+  </data>
+  <data name="Stg140.Content" xml:space="preserve">
+    <value>頭文字でグループ化（A-Z）</value>
+  </data>
+  <data name="Stg141.Content" xml:space="preserve">
+    <value>日時順</value>
+  </data>
+  <data name="Stg142.Content" xml:space="preserve">
+    <value>サイズ順</value>
+  </data>
+  <data name="Stg151.Text" xml:space="preserve">
+    <value>ライブラリを再スキャン</value>
+  </data>
+  <data name="Stg152.Text" xml:space="preserve">
+    <value>システムの音楽ライブラリ・クラウド保存・追加フォルダを再スキャンします。</value>
+  </data>
+  <data name="Stg160.Text" xml:space="preserve">
+    <value>カスタムスキャンフォルダー</value>
+  </data>
+  <data name="Stg161.Text" xml:space="preserve">
+    <value>フォルダー選択で許可すると、そのフォルダーもスキャン対象になります（UWPサンドボックス外は許可が必要）。</value>
+  </data>
+  <data name="Stg163.Content" xml:space="preserve">
+    <value>フォルダーを追加…</value>
+  </data>
+  <data name="Stg186.Text" xml:space="preserve">
+    <value>クラウド</value>
+  </data>
+  <data name="Stg187.Text" xml:space="preserve">
+    <value>既定の検索プロバイダー（クラウドページの初期選択）</value>
+  </data>
+  <data name="Stg189.Content" xml:space="preserve">
+    <value>KuGou</value>
+  </data>
+  <data name="Stg190.Content" xml:space="preserve">
+    <value>NetEase</value>
+  </data>
+  <data name="CloudSearchAutoRestoreSwitch.Header" xml:space="preserve">
+    <value>戻ったときに前回のキーワードで再検索</value>
+  </data>
+  <data name="Stg195.Text" xml:space="preserve">
+    <value>オン時：クラウド検索後にページへ戻ると同じキーワードを自動で再実行します（履歴には追加しません）。</value>
+  </data>
+  <data name="CloudSearchRecordHistorySwitch.Header" xml:space="preserve">
+    <value>検索履歴を保存</value>
+  </data>
+  <data name="Stg200.Text" xml:space="preserve">
+    <value>オン時：直近10件のキーワードを検索バー下に表示し、タップで再検索。オフは一覧のみ非表示で、上の自動再検索には影響しません。</value>
+  </data>
+  <data name="ClearSearchHistoryBtn.Content" xml:space="preserve">
+    <value>検索履歴を消去</value>
+  </data>
+  <data name="Stg208.Text" xml:space="preserve">
+    <value>KuGouアカウント</value>
+  </data>
+  <data name="KuGouLoginBtn.Content" xml:space="preserve">
+    <value>QRコードでログイン</value>
+  </data>
+  <data name="KuGouLogoutBtn.Content" xml:space="preserve">
+    <value>ログアウト</value>
+  </data>
+  <data name="Stg219.Text" xml:space="preserve">
+    <value>電話番号コードでログイン</value>
+  </data>
+  <data name="KuGouPhone.PlaceholderText" xml:space="preserve">
+    <value>電話番号</value>
+  </data>
+  <data name="KuGouSendCodeBtn.Content" xml:space="preserve">
+    <value>コード送信</value>
+  </data>
+  <data name="KuGouSmsCode.PlaceholderText" xml:space="preserve">
+    <value>認証コード</value>
+  </data>
+  <data name="KuGouSmsLoginBtn.Content" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Stg237.Text" xml:space="preserve">
+    <value>ID・パスワードでログイン</value>
+  </data>
+  <data name="KuGouUsername.PlaceholderText" xml:space="preserve">
+    <value>KuGouアカウント</value>
+  </data>
+  <data name="KuGouPassword.PlaceholderText" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="KuGouPwdLoginBtn.Content" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Stg244.Text" xml:space="preserve">
+    <value>NetEaseアカウント</value>
+  </data>
+  <data name="NeteaseLoginBtn.Content" xml:space="preserve">
+    <value>QRコードでログイン</value>
+  </data>
+  <data name="NeteaseLogoutBtn.Content" xml:space="preserve">
+    <value>ログアウト</value>
+  </data>
+  <data name="Stg255.Text" xml:space="preserve">
+    <value>電話番号コードでログイン</value>
+  </data>
+  <data name="NeteasePhone.PlaceholderText" xml:space="preserve">
+    <value>電話番号</value>
+  </data>
+  <data name="NeteaseSendCodeBtn.Content" xml:space="preserve">
+    <value>コード送信</value>
+  </data>
+  <data name="NeteaseSmsCode.PlaceholderText" xml:space="preserve">
+    <value>認証コード</value>
+  </data>
+  <data name="NeteaseSmsLoginBtn.Content" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Stg273.Text" xml:space="preserve">
+    <value>ID・パスワードでログイン</value>
+  </data>
+  <data name="NeteaseUsername.PlaceholderText" xml:space="preserve">
+    <value>電話番号またはメール</value>
+  </data>
+  <data name="NeteasePassword.PlaceholderText" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="NeteasePwdLoginBtn.Content" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Stg284.Text" xml:space="preserve">
+    <value>診断</value>
+  </data>
+  <data name="Stg285.Text" xml:space="preserve">
+    <value>直近のアプリログ（クラッシュ情報を含む）を表示。コピーして報告に使えます。</value>
+  </data>
+  <data name="Stg286.Content" xml:space="preserve">
+    <value>直近ログを表示</value>
+  </data>
+  <data name="Stg293.Text" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="Stg294.Text" xml:space="preserve">
+    <value>アクリルは「設定 → 個人用設定 → 色 → 透明効果」が必要です。無効時は単色にフォールバックします。</value>
+  </data>
+  <data name="AcrylicSwitch.Header" xml:space="preserve">
+    <value>UIのアクリル</value>
+  </data>
+  <data name="Stg298.Text" xml:space="preserve">
+    <value>ウィンドウ背景・タイトルバー・カード・再生バーは同じアクリル素材を使用します。</value>
+  </data>
+  <data name="LyricsAcrylicSwitch.Header" xml:space="preserve">
+    <value>歌詞ページのアクリル</value>
+  </data>
+  <data name="Stg302.Text" xml:space="preserve">
+    <value>歌詞ページ専用の設定です。オフにすると従来のカバーぼかし／単色背景に戻ります。</value>
+  </data>
+  <data name="Stg305.Text" xml:space="preserve">
+    <value>アプリテーマ</value>
+  </data>
+  <data name="Stg308.Content" xml:space="preserve">
+    <value>システムテーマに従う</value>
+  </data>
+  <data name="Stg309.Content" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Stg310.Content" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="Stg312.Text" xml:space="preserve">
+    <value>テキスト・コントロール・システムのポップアップの明暗配色を制御します。</value>
+  </data>
+  <data name="Stg315.Text" xml:space="preserve">
+    <value>アクリル配色</value>
+  </data>
+  <data name="Stg318.Content" xml:space="preserve">
+    <value>システムテーマに従う</value>
+  </data>
+  <data name="Stg319.Content" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Stg320.Content" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="Stg322.Text" xml:space="preserve">
+    <value>ライトとダークは個別に保存されます。「システムに従う」では現在有効な側を調整します。</value>
+  </data>
+  <data name="Stg325.Text" xml:space="preserve">
+    <value>ティント層の不透明度</value>
+  </data>
+  <data name="Stg330.Text" xml:space="preserve">
+    <value>輝度レイヤーの不透明度</value>
+  </data>
+  <data name="Stg334.Text" xml:space="preserve">
+    <value>値が小さいほど透けます。変更は即時反映され、再起動は不要です。</value>
+  </data>
+  <data name="Stg342.Text" xml:space="preserve">
+    <value>スタートタイル</value>
+  </data>
+  <data name="Stg343.Text" xml:space="preserve">
+    <value>タイルは現在のカバーを全面に表示し、下部をグラデーションで暗くしてから曲名（太字）とアーティスト（細字）を重ねます。中・横長・大で個別に組版します。</value>
+  </data>
+  <data name="TileNowPlayingSwitch.Header" xml:space="preserve">
+    <value>タイルに再生中を表示</value>
+  </data>
+  <data name="Stg347.Text" xml:space="preserve">
+    <value>オフにするとタイルは静的なブランド画像に戻り、曲は配信されません。</value>
+  </data>
+  <data name="TileRefreshBtn.Content" xml:space="preserve">
+    <value>タイルを今すぐ更新</value>
+  </data>
+  <data name="LangSectionTitle.Text" xml:space="preserve">
+    <value>表示言語</value>
+  </data>
+  <data name="LangSectionHint.Text" xml:space="preserve">
+    <value>切り替え後はアプリを再起動してください。「システムに従う」ではシステム言語を使用します。</value>
+  </data>
+  <data name="LanguageCombo.Header" xml:space="preserve">
+    <value>表示言語</value>
+  </data>
+  <data name="Stg372.Text" xml:space="preserve">
+    <value>このアプリについて</value>
+  </data>
+  <data name="Stg374.Text" xml:space="preserve">
+    <value>© 2026 Yzeeen. 本アプリは GNU GPL v3.0（またはそれ以降）でオープンソース公開され、ソースコードも公開されています。同梱のオープンソースコンポーネントは各ライセンスに従います（下記リスト参照）。</value>
+  </data>
+  <data name="Stg376.Text" xml:space="preserve">
+    <value>UWPネイティブ Windows.Media.Playback.MediaPlayer エンジン · ローカル＋オンライン再生</value>
+  </data>
+  <data name="Stg378.Text" xml:space="preserve">
+    <value>システムトレイ・グローバルメディアキー・カバーのタグ書き戻しはUWPサンドボックスでは実現できません。</value>
+  </data>
+  <data name="Stg386.Text" xml:space="preserve">
+    <value>オープンソースライセンス</value>
+  </data>
+  <data name="Stg387.Text" xml:space="preserve">
+    <value>本アプリはUWPネイティブ実装で、サードパーティのUI／メディア部品は不使用です。以下は同梱ランタイムとビルド時ツールです。</value>
+  </data>
+  <data name="Mu251.Text" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="Mu254.Text" xml:space="preserve">
+    <value>カバーを追加</value>
+  </data>
+  <data name="Mu257.Text" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Mu260.Text" xml:space="preserve">
+    <value>プレイリストに追加</value>
+  </data>
+  <data name="Mu263.Text" xml:space="preserve">
+    <value>キューの末尾に追加</value>
+  </data>
+  <data name="Mu266.Text" xml:space="preserve">
+    <value>次に再生</value>
+  </data>
+  <data name="PageTitle.Text" xml:space="preserve">
+    <value>ライブラリ</value>
+  </data>
+  <data name="SubtitleText.Text" xml:space="preserve">
+    <value>スキャン中…</value>
+  </data>
+  <data name="Mu297.Content" xml:space="preserve">
+    <value>グループなし</value>
+  </data>
+  <data name="Mu298.Content" xml:space="preserve">
+    <value>アルバム別</value>
+  </data>
+  <data name="Mu299.Content" xml:space="preserve">
+    <value>アーティスト別</value>
+  </data>
+  <data name="Mu300.Content" xml:space="preserve">
+    <value>頭文字でグループ化（A-Z）</value>
+  </data>
+  <data name="Mu301.Content" xml:space="preserve">
+    <value>日時順</value>
+  </data>
+  <data name="Mu302.Content" xml:space="preserve">
+    <value>サイズ順</value>
+  </data>
+  <data name="Mu306.Content" xml:space="preserve">
+    <value>リスト</value>
+  </data>
+  <data name="Mu307.Content" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Mu308.Content" xml:space="preserve">
+    <value>小アイコン</value>
+  </data>
+  <data name="Mu309.Content" xml:space="preserve">
+    <value>中アイコン</value>
+  </data>
+  <data name="Mu310.Content" xml:space="preserve">
+    <value>大アイコン</value>
+  </data>
+  <data name="Mu311.Content" xml:space="preserve">
+    <value>タイル</value>
+  </data>
+  <data name="Mu312.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>曲名／アーティスト／アルバムを検索</value>
+  </data>
+  <data name="Cl18.Text" xml:space="preserve">
+    <value>クラウド</value>
+  </data>
+  <data name="Cl19.Text" xml:space="preserve">
+    <value>KuGou Concept（C#直接接続）とNetEaseのオンライン検索・ログイン・再生</value>
+  </data>
+  <data name="LoginButton.Content" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="SearchBox_2.PlaceholderText" xml:space="preserve">
+    <value>曲を検索（KuGou / NetEase）</value>
+  </data>
+  <data name="Cl36.Content" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Cl37.Content" xml:space="preserve">
+    <value>人気</value>
+  </data>
+  <data name="Cl41.Text" xml:space="preserve">
+    <value>最近の検索</value>
+  </data>
+  <data name="Cl59.Content" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="Cl103.Content" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="Cl113.Text" xml:space="preserve">
+    <value>曲を検索するか「人気」をタップして開始</value>
+  </data>
+  <data name="Cl114.Text" xml:space="preserve">
+    <value>オンライン再生はURLを解決後、同じ PlaybackRequest.FromRemote 経路で再生します。未ログインでも無料曲は再生でき、ログインで権利付き／VIP曲が解放されます。</value>
+  </data>
+  <data name="Vi12.Text" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Vi15.Text" xml:space="preserve">
+    <value>プレイリストに追加</value>
+  </data>
+  <data name="Vi18.Text" xml:space="preserve">
+    <value>キューの末尾に追加</value>
+  </data>
+  <data name="Vi21.Text" xml:space="preserve">
+    <value>次に再生</value>
+  </data>
+  <data name="PageTitle_2.Text" xml:space="preserve">
+    <value>動画ライブラリ</value>
+  </data>
+  <data name="SubtitleText_2.Text" xml:space="preserve">
+    <value>スキャン中…</value>
+  </data>
+  <data name="CloudLyricsButtonText.Text" xml:space="preserve">
+    <value>オンライン歌詞を取得</value>
+  </data>
+  <data name="Pl18.Text" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="Pl32.Text" xml:space="preserve">
+    <value>新しいプレイリスト</value>
+  </data>
+  <data name="Pl73.Text" xml:space="preserve">
+    <value>プレイリストがありません。左上から新規作成してください</value>
+  </data>
+  <data name="Pl98.Text" xml:space="preserve">
+    <value>名前を保存</value>
+  </data>
+  <data name="Pl107.Text" xml:space="preserve">
+    <value>すべて再生</value>
+  </data>
+  <data name="Pl115.Text" xml:space="preserve">
+    <value>曲を編集</value>
+  </data>
+  <data name="Pl123.Text" xml:space="preserve">
+    <value>プレイリストを削除</value>
+  </data>
+  <data name="Pl157.Text" xml:space="preserve">
+    <value>このプレイリストは空です。「曲を編集」から追加してください</value>
+  </data>
+  <data name="Pl172.Text" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="AddEmpty.Text" xml:space="preserve">
+    <value>ライブラリに音声がありません</value>
+  </data>
+  <data name="Qu18.Text" xml:space="preserve">
+    <value>再生キュー</value>
+  </data>
+  <data name="CountText.Text" xml:space="preserve">
+    <value>キューは空です</value>
+  </data>
+  <data name="RemoveButton.Content" xml:space="preserve">
+    <value>現在の曲を削除</value>
+  </data>
+  <data name="ClearButton.Content" xml:space="preserve">
+    <value>キューをクリア</value>
+  </data>
+  <data name="Qu30.Text" xml:space="preserve">
+    <value>キューが空です。ライブラリで曲を選んで再生してください</value>
+  </data>
+  <data name="Bar108.Text" xml:space="preserve">
+    <value>再生速度</value>
+  </data>
+  <data name="CsStg54" xml:space="preserve">
+    <value>Windows · UWP ネイティブ再生</value>
+  </data>
+  <data name="CsStg108" xml:space="preserve">
+    <value>システムに従う</value>
+  </data>
+  <data name="CsStg109" xml:space="preserve">
+    <value>簡体字中国語</value>
+  </data>
+  <data name="CsStg113" xml:space="preserve">
+    <value>日本語</value>
+  </data>
+  <data name="CsStg154" xml:space="preserve">
+    <value>「{0}」として保存しました。再起動後に反映されます。現在の表示言語：{1}</value>
+  </data>
+  <data name="CsStg155" xml:space="preserve">
+    <value>現在の表示言語：{0}（設定と一致、再起動不要）</value>
+  </data>
+  <data name="CsStg162" xml:space="preserve">
+    <value>システムに従う</value>
+  </data>
+  <data name="CsTone.Light" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="CsTone.Dark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="CsStg174" xml:space="preserve">
+    <value>C#、基本クラス ライブラリ、スレッド／非同期処理を提供するマネージド ランタイム。</value>
+  </data>
+  <data name="CsStg182" xml:space="preserve">
+    <value>C# から WinRT API を呼ぶための相互運用プロジェクション層（WinRT.Runtime.dll を同梱）。</value>
+  </data>
+  <data name="CsStg190" xml:space="preserve">
+    <value>Windows SDK の .NET プロジェクション（CsWinRT による自動生成、Microsoft.Windows.SDK.NET.dll）。</value>
+  </data>
+  <data name="CsStg196" xml:space="preserve">
+    <value>Microsoft（Windows SDK に付属）</value>
+  </data>
+  <data name="CsStg198" xml:space="preserve">
+    <value>ページとコントロール用の UWP XAML マネージド プロジェクション（Microsoft.Windows.UI.Xaml.dll）。</value>
+  </data>
+  <data name="CsStg206" xml:space="preserve">
+    <value>ビルド時の Windows SDK ツール（MakeAppx、SignTool など）。アプリには含まれません。</value>
+  </data>
+  <data name="CsStg214" xml:space="preserve">
+    <value>ビルド時の MSIX パッケージ ツールチェーン。アプリには含まれません。</value>
+  </data>
+  <data name="CsStg281" xml:space="preserve">
+    <value>再起動が必要です</value>
+  </data>
+  <data name="CsStg282" xml:space="preserve">
+    <value>アクリル外観を保存しました。読み込み済みのカード、再生バー、タイトル バーは再起動後に完全に更新されます。</value>
+  </data>
+  <data name="CsStg283" xml:space="preserve">
+    <value>了解</value>
+  </data>
+  <data name="CsStg314" xml:space="preserve">
+    <value>タイルの現在：固定ブランド画像</value>
+  </data>
+  <data name="CsStg319" xml:space="preserve">
+    <value>有効。現在再生なし（タイルはブランド画像のまま）</value>
+  </data>
+  <data name="CsStg320" xml:space="preserve">
+    <value>更新済み：{0}</value>
+  </data>
+  <data name="CsStg356" xml:space="preserve">
+    <value>現在 {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg389" xml:space="preserve">
+    <value>現在 {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg390" xml:space="preserve">
+    <value>現在 {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg440" xml:space="preserve">
+    <value>スキャン中…</value>
+  </data>
+  <data name="CsStg449" xml:space="preserve">
+    <value>スキャンに失敗しました</value>
+  </data>
+  <data name="CsStg452" xml:space="preserve">
+    <value>スキャン完了：音楽 {0} 曲、ビデオ {1} 本</value>
+  </data>
+  <data name="CsStg525" xml:space="preserve">
+    <value>自動再検索：オン</value>
+  </data>
+  <data name="CsStg526" xml:space="preserve">
+    <value>履歴リスト：オン（{0} 件）</value>
+  </data>
+  <data name="CsStg528" xml:space="preserve">
+    <value>両方オフ：検索履歴を保存しません</value>
+  </data>
+  <data name="CsStg537" xml:space="preserve">
+    <value>ログイン済み（userid={0}）</value>
+  </data>
+  <data name="CsStg538" xml:space="preserve">
+    <value>未ログイン。ログイン後にライセンス済み／VIP 曲を再生できます。</value>
+  </data>
+  <data name="CsStg540" xml:space="preserve">
+    <value>再スキャン</value>
+  </data>
+  <data name="CsStg544" xml:space="preserve">
+    <value>ログイン済み（userid={0}）</value>
+  </data>
+  <data name="CsStg545" xml:space="preserve">
+    <value>ログイン済み：{0}</value>
+  </data>
+  <data name="CsStg546" xml:space="preserve">
+    <value>未ログイン。ログイン後にライセンス済み／VIP 曲を再生できます。</value>
+  </data>
+  <data name="CsStg548" xml:space="preserve">
+    <value>再スキャン</value>
+  </data>
+  <data name="CsStg564" xml:space="preserve">
+    <value>KuGou</value>
+  </data>
+  <data name="CsStg580" xml:space="preserve">
+    <value>QR コードの取得に失敗しました。ネットワークを確認してください。</value>
+  </data>
+  <data name="CsStg587" xml:space="preserve">
+    <value>スマートフォンで QR コードを読み取ってログインしてください</value>
+  </data>
+  <data name="CsStg595" xml:space="preserve">
+    <value>{0} QR ログイン</value>
+  </data>
+  <data name="CsStg597" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="CsStg608" xml:space="preserve">
+    <value>ログイン成功（{0}）</value>
+  </data>
+  <data name="CsStg615" xml:space="preserve">
+    <value>ログイン成功：{0}</value>
+  </data>
+  <data name="CsStg620" xml:space="preserve">
+    <value>ネットワーク エラー。しばらくしてから再試行してください。</value>
+  </data>
+  <data name="CsStg671" xml:space="preserve">
+    <value>正しい電話番号を入力してください</value>
+  </data>
+  <data name="CsStg673" xml:space="preserve">
+    <value>認証コードを送信中…</value>
+  </data>
+  <data name="CsStg686" xml:space="preserve">
+    <value>ログイン中…</value>
+  </data>
+  <data name="CsStg701" xml:space="preserve">
+    <value>ログイン中…</value>
+  </data>
+  <data name="CsStg712" xml:space="preserve">
+    <value>正しい電話番号を入力してください</value>
+  </data>
+  <data name="CsStg714" xml:space="preserve">
+    <value>認証コードを送信中…</value>
+  </data>
+  <data name="CsStg727" xml:space="preserve">
+    <value>ログイン中…</value>
+  </data>
+  <data name="CsStg742" xml:space="preserve">
+    <value>ログイン中…</value>
+  </data>
+  <data name="CsStg764" xml:space="preserve">
+    <value>すべてコピー</value>
+  </data>
+  <data name="CsStg772" xml:space="preserve">
+    <value>コピーしました</value>
+  </data>
+  <data name="CsStg779" xml:space="preserve">
+    <value>最近のログ（{0} 件）</value>
+  </data>
+  <data name="CsStg781" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="CsMu163" xml:space="preserve">
+    <value>{0} 曲</value>
+  </data>
+  <data name="CsMu175" xml:space="preserve">
+    <value>スキャン中…</value>
+  </data>
+  <data name="CsMu187" xml:space="preserve">
+    <value>音楽はありません</value>
+  </data>
+  <data name="CsMu188" xml:space="preserve">
+    <value>システムの音楽ライブラリにオーディオがありません</value>
+  </data>
+  <data name="CsMu345" xml:space="preserve">
+    <value>不明なアルバム</value>
+  </data>
+  <data name="CsMu346" xml:space="preserve">
+    <value>不明なアーティスト</value>
+  </data>
+  <data name="CsMu386" xml:space="preserve">
+    <value>不明なアルバム</value>
+  </data>
+  <data name="CsMu387" xml:space="preserve">
+    <value>不明なアーティスト</value>
+  </data>
+  <data name="CsMu824" xml:space="preserve">
+    <value>新しいファイル名（拡張子なし）</value>
+  </data>
+  <data name="CsMu829" xml:space="preserve">
+    <value>名前の変更</value>
+  </data>
+  <data name="CsMu831" xml:space="preserve">
+    <value>名前の変更</value>
+  </data>
+  <data name="CsMu832" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="CsMu843" xml:space="preserve">
+    <value>ファイル名に使用できない文字が含まれています。</value>
+  </data>
+  <data name="CsMu880" xml:space="preserve">
+    <value>名前の変更に失敗しました：</value>
+  </data>
+  <data name="CsMu905" xml:space="preserve">
+    <value>画像の読み込みに失敗しました：</value>
+  </data>
+  <data name="CsMu910" xml:space="preserve">
+    <value>この画像は空です。</value>
+  </data>
+  <data name="CsMu915" xml:space="preserve">
+    <value>画像が 8 MB を超えています。小さい画像を選んでください。</value>
+  </data>
+  <data name="CsMu923" xml:space="preserve">
+    <value>オーディオの読み込みに失敗しました：</value>
+  </data>
+  <data name="CsMu931" xml:space="preserve">
+    <value>カバー書き込みは MP3 と FLAC のみ対応（M4A/WMA/APE はコンテナ解析が別途必要）。</value>
+  </data>
+  <data name="CsMu941" xml:space="preserve">
+    <value>書き込みに失敗しました（再生中またはロック中の可能性）：</value>
+  </data>
+  <data name="CsMu976" xml:space="preserve">
+    <value>お知らせ</value>
+  </data>
+  <data name="CsMu978" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsMu991" xml:space="preserve">
+    <value>曲を削除</value>
+  </data>
+  <data name="CsMu992" xml:space="preserve">
+    <value>「{0}」を削除しますか？（UWP サンドボックス内では完全削除、ごみ箱には入りません）</value>
+  </data>
+  <data name="CsMu993" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="CsMu994" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="CsCl63" xml:space="preserve">
+    <value>利用可能なクラウド サービスがありません</value>
+  </data>
+  <data name="CsCl92" xml:space="preserve">
+    <value>検索履歴を消去しました</value>
+  </data>
+  <data name="CsCl129" xml:space="preserve">
+    <value>ログイン済み</value>
+  </data>
+  <data name="CsCl136" xml:space="preserve">
+    <value>人気曲を読み込み中…</value>
+  </data>
+  <data name="CsCl144" xml:space="preserve">
+    <value>人気曲の読み込みに失敗しました</value>
+  </data>
+  <data name="CsCl178" xml:space="preserve">
+    <value>先にクラウド サービスを選択してください</value>
+  </data>
+  <data name="CsCl186" xml:space="preserve">
+    <value>入力に不正な文字が含まれていたため無視しました</value>
+  </data>
+  <data name="CsCl189" xml:space="preserve">
+    <value>検索中：{0}…</value>
+  </data>
+  <data name="CsCl202" xml:space="preserve">
+    <value>検索に失敗しました。しばらくしてから再試行してください。</value>
+  </data>
+  <data name="CsCl221" xml:space="preserve">
+    <value>結果が見つかりません</value>
+  </data>
+  <data name="CsCl222" xml:space="preserve">
+    <value>全 {0} 曲</value>
+  </data>
+  <data name="CsCl229" xml:space="preserve">
+    <value>再生 URL を解析中：{0}…</value>
+  </data>
+  <data name="CsCl235" xml:space="preserve">
+    <value>この曲は再生できません（ログインまたはライセンス制限の可能性）</value>
+  </data>
+  <data name="CsCl244" xml:space="preserve">
+    <value>再生中：{0}</value>
+  </data>
+  <data name="CsCl248" xml:space="preserve">
+    <value>再生 URL の解析に失敗しました</value>
+  </data>
+  <data name="CsCl260" xml:space="preserve">
+    <value>ダウンロード中：{0}…</value>
+  </data>
+  <data name="CsCl265" xml:space="preserve">
+    <value>ダウンロード失敗：{0}（ログインまたはライセンス制限の可能性）</value>
+  </data>
+  <data name="CsCl266" xml:space="preserve">
+    <value>ダウンロード完了：{0} → {1}</value>
+  </data>
+  <data name="CsCl270" xml:space="preserve">
+    <value>ダウンロード失敗：{0}</value>
+  </data>
+  <data name="CsCl296" xml:space="preserve">
+    <value>先にクラウド サービスを選択してください</value>
+  </data>
+  <data name="CsCl302" xml:space="preserve">
+    <value>QR コードの取得に失敗しました。ネットワークを確認してください。</value>
+  </data>
+  <data name="CsCl327" xml:space="preserve">
+    <value>スマートフォンで QR コードを読み取ってログインしてください</value>
+  </data>
+  <data name="CsCl335" xml:space="preserve">
+    <value>{0} QR ログイン</value>
+  </data>
+  <data name="CsCl337" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="CsCl347" xml:space="preserve">
+    <value>ログイン成功（{0}）</value>
+  </data>
+  <data name="CsCl379" xml:space="preserve">
+    <value>サービスが未選択です</value>
+  </data>
+  <data name="CsLy122" xml:space="preserve">
+    <value>歌詞を曲と同じフォルダーに保存しました：{0}</value>
+  </data>
+  <data name="CsLy123" xml:space="preserve">
+    <value>曲フォルダーに書き込めないため、歌詞をローカルにキャッシュしました（{0}）</value>
+  </data>
+  <data name="CsLy247" xml:space="preserve">
+    <value>再生中の曲はありません</value>
+  </data>
+  <data name="CsLy265" xml:space="preserve">
+    <value>歌詞が見つかりません</value>
+  </data>
+  <data name="CsLy267" xml:space="preserve">
+    <value>右上の「オンライン歌詞を取得」からクラウド取得できます</value>
+  </data>
+  <data name="CsLy268" xml:space="preserve">
+    <value>同名の .lrc を曲と同じ場所に置くか、右上の「オンライン歌詞を取得」で検索できます</value>
+  </data>
+  <data name="CsLy272" xml:space="preserve">
+    <value>歌詞の読み込みに失敗しました</value>
+  </data>
+  <data name="CsLy521" xml:space="preserve">
+    <value>オンライン歌詞</value>
+  </data>
+  <data name="CsLy526" xml:space="preserve">
+    <value>取得中…</value>
+  </data>
+  <data name="CsLy538" xml:space="preserve">
+    <value>オンライン歌詞</value>
+  </data>
+  <data name="CsLy539" xml:space="preserve">
+    <value>この曲に利用可能なオンライン歌詞はありません。</value>
+  </data>
+  <data name="CsLy540" xml:space="preserve">
+    <value>一致するオンライン歌詞がありません。設定で別のソースを試してください。</value>
+  </data>
+  <data name="CsLy545" xml:space="preserve">
+    <value>オンライン歌詞</value>
+  </data>
+  <data name="CsLy549" xml:space="preserve">
+    <value>オンライン歌詞を取得</value>
+  </data>
+  <data name="CsLy562" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsVi136" xml:space="preserve">
+    <value>ビデオ ライブラリをスキャン中…</value>
+  </data>
+  <data name="CsVi148" xml:space="preserve">
+    <value>ビデオはありません</value>
+  </data>
+  <data name="CsVi149" xml:space="preserve">
+    <value>システムのビデオ ライブラリにビデオがありません</value>
+  </data>
+  <data name="CsVi154" xml:space="preserve">
+    <value>全 {0} 本</value>
+  </data>
+  <data name="CsVi244" xml:space="preserve">
+    <value>ビデオを削除</value>
+  </data>
+  <data name="CsVi245" xml:space="preserve">
+    <value>「{0}」を削除しますか？（UWP サンドボックス内では完全削除、ごみ箱には入りません）</value>
+  </data>
+  <data name="CsVi246" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="CsVi247" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="CsPl47" xml:space="preserve">
+    <value>プレイリストはありません</value>
+  </data>
+  <data name="CsPl48" xml:space="preserve">
+    <value>全 {0} 件のプレイリスト</value>
+  </data>
+  <data name="CsPl65" xml:space="preserve">
+    <value>全 {0} 曲</value>
+  </data>
+  <data name="CsPl76" xml:space="preserve">
+    <value>曲を編集 — {0}</value>
+  </data>
+  <data name="CsPl101" xml:space="preserve">
+    <value>ライブラリに {0} 曲。チェックで追加（解除で削除）</value>
+  </data>
+  <data name="CsPl112" xml:space="preserve">
+    <value>プレイリスト {0}</value>
+  </data>
+  <data name="CsBar165" xml:space="preserve">
+    <value>再生していません</value>
+  </data>
+  <data name="CsBar325" xml:space="preserve">
+    <value>シャッフル</value>
+  </data>
+  <data name="CsBar326" xml:space="preserve">
+    <value>1 曲リピート</value>
+  </data>
+  <data name="CsBar327" xml:space="preserve">
+    <value>全曲リピート</value>
+  </data>
+  <data name="CsBar328" xml:space="preserve">
+    <value>順番に再生（リピートなし）</value>
+  </data>
+  <data name="CsQu58b" xml:space="preserve">
+    <value>キューは空です</value>
+  </data>
+  <data name="CsStg.NeedPwd" xml:space="preserve">
+    <value>アカウントとパスワードを入力してください</value>
+  </data>
+  <data name="CsStg.NoLog" xml:space="preserve">
+    <value>ログはありません。</value>
+  </data>
+  <data name="CsStg.NeedCode" xml:space="preserve">
+    <value>電話番号と認証コードを入力してください</value>
+  </data>
+  <data name="CsSvc.NetErr" xml:space="preserve">
+    <value>ネットワーク エラー</value>
+  </data>
+  <data name="CsSvc.NoLoginInfo" xml:space="preserve">
+    <value>ログイン情報を取得できませんでした。再試行してください</value>
+  </data>
+  <data name="CsSvc.LoginOk" xml:space="preserve">
+    <value>ログイン成功</value>
+  </data>
+  <data name="CsSvc.QrExpired" xml:space="preserve">
+    <value>QR コードの有効期限が切れました。更新してください</value>
+  </data>
+  <data name="CsSvc.WaitScan" xml:space="preserve">
+    <value>スキャン待ち…</value>
+  </data>
+  <data name="CsSvc.ScanConfirm" xml:space="preserve">
+    <value>スキャン済み。スマートフォンで確認してください</value>
+  </data>
+  <data name="CsSvc.ScanSuccess" xml:space="preserve">
+    <value>スキャン成功。ログイン中…</value>
+  </data>
+  <data name="CsSvc.SmsSendFail" xml:space="preserve">
+    <value>ネットワーク エラー。認証コードを送信できませんでした</value>
+  </data>
+  <data name="CsSvc.SmsSent" xml:space="preserve">
+    <value>認証コードを送信しました</value>
+  </data>
+  <data name="CsSvc.SendFail" xml:space="preserve">
+    <value>送信に失敗しました</value>
+  </data>
+  <data name="CsSvc.NoCookie" xml:space="preserve">
+    <value>ログイン cookie を取得できませんでした。再試行してください</value>
+  </data>
+  <data name="CsSvc.UnknownSong" xml:space="preserve">
+    <value>不明な曲</value>
+  </data>
+  <data name="CsSvc.UnknownTrack" xml:space="preserve">
+    <value>不明なトラック</value>
+  </data>
+  <data name="CsSvc.UnknownArtist" xml:space="preserve">
+    <value>不明なアーティスト</value>
+  </data>
+  <data name="CsSvc.LoginFailCode" xml:space="preserve">
+    <value>ログイン失敗（code={0}）</value>
+  </data>
+  <data name="CsSvc.LoginOkUid" xml:space="preserve">
+    <value>{0} 成功 userid={1}</value>
+  </data>
+  <data name="CsSvc.LoginOkNick" xml:space="preserve">
+    <value>{0} 成功：{1}</value>
+  </data>
+  <data name="Sh70.Content" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Sh67.Content" xml:space="preserve">
+    <value>再生統計</value>
+  </data>
+  <data name="Sa51.Text" xml:space="preserve">
+    <value>再生統計</value>
+  </data>
+  <data name="Sa54.Content" xml:space="preserve">
+    <value>再生回数順</value>
+  </data>
+  <data name="Sa55.Content" xml:space="preserve">
+    <value>曲名順（A-Z）</value>
+  </data>
+  <data name="Sa56.Content" xml:space="preserve">
+    <value>総再生時間順</value>
+  </data>
+  <data name="Sa62.Text" xml:space="preserve">
+    <value>再生履歴はまだありません</value>
+  </data>
+  <data name="CsSt91" xml:space="preserve">
+    <value>統計を消去</value>
+  </data>
+  <data name="CsSt92" xml:space="preserve">
+    <value>不明な曲</value>
+  </data>
+  <data name="CsSt93" xml:space="preserve">
+    <value>{0} 回</value>
+  </data>
+  <data name="CsSt94" xml:space="preserve">
+    <value>{0} 曲 · 計 {1} 回 · {2}</value>
+  </data>
+  <data name="CsSt95" xml:space="preserve">
+    <value>記録なし</value>
+  </data>
+  <data name="CsSt96" xml:space="preserve">
+    <value>再生統計を消去</value>
+  </data>
+  <data name="CsSt97" xml:space="preserve">
+    <value>再生回数と再生時間の記録はすべて削除され、元に戻せません。</value>
+  </data>
+  <data name="CsSt98" xml:space="preserve">
+    <value>消去</value>
+  </data>
+  <data name="CsSt99" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="CsSt100" xml:space="preserve">
+    <value>再起動が必要です</value>
+  </data>
+  <data name="CsSt101" xml:space="preserve">
+    <value>表示言語は起動時に読み込まれるため、再起動後に切り替わります。</value>
+  </data>
+  <data name="CsSt102" xml:space="preserve">
+    <value>今すぐ再起動</value>
+  </data>
+  <data name="CsSt103" xml:space="preserve">
+    <value>後で</value>
+  </data>
+  <data name="Sd01.Text" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Sd02.Text" xml:space="preserve">
+    <value>再生回数</value>
+  </data>
+  <data name="Sd03.Text" xml:space="preserve">
+    <value>合計再生時間</value>
+  </data>
+  <data name="Sd04.Text" xml:space="preserve">
+    <value>1回あたり</value>
+  </data>
+  <data name="Sd05.Text" xml:space="preserve">
+    <value>初回再生</value>
+  </data>
+  <data name="Sd06.Text" xml:space="preserve">
+    <value>最終再生</value>
+  </data>
+  <data name="StgAud.Content" xml:space="preserve">
+    <value>Audius</value>
+  </data>
+  <data name="CsClAudNoLogin" xml:space="preserve">
+    <value>Audius はログイン不要です。検索するか人気を開いてください</value>
+  </data>
+  <data name="CsClAudNone" xml:space="preserve">
+    <value>ログイン不要</value>
+  </data>
+  <data name="CsCm1" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="CsCm2" xml:space="preserve">
+    <value>再生中の曲がありません</value>
+  </data>
+  <data name="CsCm3" xml:space="preserve">
+    <value>KuGou のコメントは未対応です</value>
+  </data>
+  <data name="CsCm4" xml:space="preserve">
+    <value>ローカルまたは未対応のソース</value>
+  </data>
+  <data name="CsCm5" xml:space="preserve">
+    <value>コメントを読み込み中...</value>
+  </data>
+  <data name="CsCm6" xml:space="preserve">
+    <value>読み込みに失敗しました。後でもう一度お試しください</value>
+  </data>
+  <data name="CsCm7" xml:space="preserve">
+    <value>コメントはまだありません</value>
+  </data>
+  <data name="CsCm8" xml:space="preserve">
+    <value>送信に失敗しました。後でもう一度お試しください</value>
+  </data>
+  <data name="CsCmRefresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="CsCmLoginHint" xml:space="preserve">
+    <value>Netease にログインするとコメントできます</value>
+  </data>
+  <data name="CsCmSend" xml:space="preserve">
+    <value>送信</value>
+  </data>
+  <data name="CsCmPlaceholder" xml:space="preserve">
+    <value>コメントを書く...</value>
+  </data>
+  <data name="CommentToggleText.Text" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="CommentsRefreshButton.Content" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="CommentSendButton.Content" xml:space="preserve">
+    <value>送信</value>
+  </data>
+  <data name="CommentBox.PlaceholderText" xml:space="preserve">
+    <value>コメントを書く...</value>
+  </data>
+  <data name="Cf01.Text" xml:space="preserve">
+    <value>クラウドお気に入り</value>
+  </data>
+  <data name="Cf03.Content" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Cf07.Text" xml:space="preserve">
+    <value>まだお気に入りがありません。歌詞ページでいいねしてください</value>
+  </data>
+  <data name="Cf10" xml:space="preserve">
+    <value>Netease にログインしてください</value>
+  </data>
+  <data name="Cf11" xml:space="preserve">
+    <value>お気に入りを読み込み中...</value>
+  </data>
+  <data name="Cf12" xml:space="preserve">
+    <value>{0} 曲</value>
+  </data>
+  <data name="Cf13" xml:space="preserve">
+    <value>お気に入りなし</value>
+  </data>
+  <data name="Cf14" xml:space="preserve">
+    <value>読み込みに失敗しました。後でもう一度お試しください</value>
+  </data>
+  <data name="Cf20" xml:space="preserve">
+    <value>再生 URL を解析中：{0}...</value>
+  </data>
+  <data name="Cf21" xml:space="preserve">
+    <value>この曲は再生できません（ログインまたは権利制限）</value>
+  </data>
+  <data name="Cf22" xml:space="preserve">
+    <value>再生中：{0}</value>
+  </data>
+  <data name="Cf23" xml:space="preserve">
+    <value>再生 URL の解析に失敗しました</value>
+  </data>
+  <data name="CsCm10" xml:space="preserve">
+    <value>いいね</value>
+  </data>
+  <data name="CsCm9" xml:space="preserve">
+    <value>いいね済み</value>
+  </data>
+  <data name="Sh68.Content" xml:space="preserve">
+    <value>クラウドお気に入り</value>
+  </data>
+  <data name="Cf30.Content" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Cf31.Content" xml:space="preserve">
+    <value>Netease</value>
+  </data>
+  <data name="Cf32.Content" xml:space="preserve">
+    <value>Kugou</value>
+  </data>
+  <data name="Cf33" xml:space="preserve">
+    <value>Netease Music</value>
+  </data>
+  <data name="Cf34" xml:space="preserve">
+    <value>Kugou のお気に入りは未対応です</value>
+  </data>
+  <data name="VideoBackdropSwitch.Header" xml:space="preserve">
+    <value>動画背景</value>
+  </data>
+  <data name="VideoBackdropPickButton.Content" xml:space="preserve">
+    <value>動画を選択…</value>
+  </data>
+  <data name="VideoBackdropOpacityHeader.Text" xml:space="preserve">
+    <value>動画の不透明度</value>
+  </data>
+  <data name="CsStgVb3" xml:space="preserve">
+    <value>現在 {0:0}%</value>
+  </data>
+  <data name="CsStgVb4" xml:space="preserve">
+    <value>動画が未選択です</value>
+  </data>
+  <data name="CsStgVb5" xml:space="preserve">
+    <value>先に動画ファイルを選んでください</value>
+  </data>
+  <data name="SpectrumSwitch.Header" xml:space="preserve">
+    <value>オーディオスペクトラム</value>
+  </data>
+  <data name="SpectrumStyleHeader.Text" xml:space="preserve">
+    <value>スペクトル スタイル</value>
+  </data>
+  <data name="SpectrumStyleBars.Content" xml:space="preserve">
+    <value>バー</value>
+  </data>
+  <data name="SpectrumStyleThin.Content" xml:space="preserve">
+    <value>細線</value>
+  </data>
+  <data name="SpectrumStyleMirror.Content" xml:space="preserve">
+    <value>ミラー</value>
+  </data>
+  <data name="SpectrumColorButton.Content" xml:space="preserve">
+    <value>スペクトル色</value>
+  </data>
+  <data name="SpectrumColorAccent" xml:space="preserve">
+    <value>アクセント色に従う</value>
+  </data>
+  <data name="SpectrumHeightHeader.Text" xml:space="preserve">
+    <value>スペクトル高さ</value>
+  </data>
+  <data name="CloudQualityHeader.Text" xml:space="preserve">
+    <value>音質</value>
+  </data>
+  <data name="CloudQualityAuto.Content" xml:space="preserve">
+    <value>自動</value>
+  </data>
+  <data name="CloudQualityStd.Content" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="CloudQualityHigh.Content" xml:space="preserve">
+    <value>高音質</value>
+  </data>
+  <data name="CloudQualityLossless.Content" xml:space="preserve">
+    <value>ロスレス</value>
+  </data>
+  <data name="CloudLoginAction" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="StlBkDoImport" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="StlBkImport" xml:space="preserve">
+    <value>プレイリストを復元</value>
+  </data>
+  <data name="StlBkExport" xml:space="preserve">
+    <value>プレイリストをバックアップ</value>
+  </data>
+  <data name="StlBkEmptyTitle" xml:space="preserve">
+    <value>バックアップする項目がありません</value>
+  </data>
+  <data name="StlBkImported" xml:space="preserve">
+    <value>{0} 件を読み込み、重複 {1} 件をスキップしました。</value>
+  </data>
+  <data name="StlBkDone" xml:space="preserve">
+    <value>{0} 件のプレイリストを書き出しました。</value>
+  </data>
+  <data name="StlBkEmpty" xml:space="preserve">
+    <value>自作プレイリストはまだありません。</value>
+  </data>
+  <data name="StlBkOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="StlBkFailTitle" xml:space="preserve">
+    <value>操作に失敗しました</value>
+  </data>
+  <data name="StlBkConfirm" xml:space="preserve">
+    <value>ID でマージして読み込みます。既存のリストはスキップされ、上書きされません。</value>
+  </data>
+  <data name="StlBkFail" xml:space="preserve">
+    <value>操作に失敗しました: {0}</value>
+  </data>
+  <data name="StlBkDoneTitle" xml:space="preserve">
+    <value>バックアップ完了</value>
+  </data>
+  <data name="CsVi248" xml:space="preserve">
+    <value>再生できません</value>
+  </data>
+  <data name="CsVi249" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsVi250" xml:space="preserve">
+    <value>この動画を開けませんでした。ファイルが壊れているか、対応していない形式の可能性があります。</value>
+  </data>
+  <data name="CsVi251" xml:space="preserve">
+    <value>プレイヤー エンジンを初期化できませんでした。アプリを開き直してください。</value>
+  </data>
+  <data name="Sh80.Content" xml:space="preserve">
+    <value>イコライザー</value>
+  </data>
+  <data name="EqTitle.Text" xml:space="preserve">
+    <value>イコライザー</value>
+  </data>
+  <data name="EqSubtitle.Text" xml:space="preserve">
+    <value>31バンド 1/3 オクターブ イコライザー（ローカル音声ファイルのみに適用）</value>
+  </data>
+  <data name="EqPresetLabel.Text" xml:space="preserve">
+    <value>プリセット</value>
+  </data>
+  <data name="EqHint.Text" xml:space="preserve">
+    <value>イコライザーはローカルの音声ファイルにのみ作用します。オンライン楽曲（KuGou/NetEase）と動画はシステム デコードのままで影響を受けません。有効時のバックグラウンド再生の挙動は AudioGraph に依存します。</value>
+  </data>
+  <data name="EqEnableSwitch.OnContent" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="EqEnableSwitch.OffContent" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="EqResetButton.Content" xml:space="preserve">
+    <value>フラットに戻す</value>
+  </data>
+  <data name="EqEffectsTitle.Text" xml:space="preserve">
+    <value>高度なエフェクト</value>
+  </data>
+  <data name="EqEffectsDesc.Text" xml:space="preserve">
+    <value>同じくローカル音声ファイルにのみ作用します。イコライザーとは別々にオン/オフできます。</value>
+  </data>
+  <data name="EqReverbTitle.Text" xml:space="preserve">
+    <value>リバーブ</value>
+  </data>
+  <data name="EqReverbDesc.Text" xml:space="preserve">
+    <value>部屋の広さとウェット音の割合を調整できます。ウェットを上げすぎると明瞭度が下がります。</value>
+  </data>
+  <data name="EqReverbSwitch.OnContent" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="EqReverbSwitch.OffContent" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="EqReverbRoom.Text" xml:space="preserve">
+    <value>ルーム</value>
+  </data>
+  <data name="EqReverbWet.Text" xml:space="preserve">
+    <value>ウェット</value>
+  </data>
+  <data name="LyCommentsHeader.Text" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="LyLikeText.Text" xml:space="preserve">
+    <value>いいね</value>
+  </data>
+  <data name="LyCommentsLoginHint.Text" xml:space="preserve">
+    <value>NetEase にログインするとコメントを投稿できます</value>
+  </data>
+  <data name="LyCommentTip" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="LyLikeTip" xml:space="preserve">
+    <value>いいね</value>
+  </data>
+  <data name="PlTrackPlay.Text" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="PlTrackMoveUp.Text" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="PlTrackMoveDown.Text" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="PlTrackRemove.Text" xml:space="preserve">
+    <value>リストから削除</value>
+  </data>
+  <data name="PlSelectAll.Content" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="PlSelectNone.Content" xml:space="preserve">
+    <value>すべて解除</value>
+  </data>
+  <data name="PlAddSearchBox.PlaceholderText" xml:space="preserve">
+    <value>タイトル / アーティスト / アルバムを検索</value>
+  </data>
+  <data name="Cl59Tip" xml:space="preserve">
+    <value>最近の検索履歴を消去</value>
+  </data>
+  <data name="Cl103Tip" xml:space="preserve">
+    <value>ライブラリの「Cloud Downloads」フォルダーにダウンロード</value>
+  </data>
+  <data name="MuReverseTip" xml:space="preserve">
+    <value>逆順に並べ替え（もう一度押すと元に戻る）</value>
+  </data>
+  <data name="EqPresetCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="EqPresetFlat" xml:space="preserve">
+    <value>フラット</value>
+  </data>
+  <data name="EqPresetPop" xml:space="preserve">
+    <value>ポップ</value>
+  </data>
+  <data name="EqPresetRock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="EqPresetJazz" xml:space="preserve">
+    <value>ジャズ</value>
+  </data>
+  <data name="EqPresetClassical" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="EqPresetVocal" xml:space="preserve">
+    <value>ボーカル</value>
+  </data>
+  <data name="EqPresetBass" xml:space="preserve">
+    <value>低音強調</value>
+  </data>
+  <data name="EqPresetTreble" xml:space="preserve">
+    <value>高音強調</value>
+  </data>
+  <data name="EqPresetLoudness" xml:space="preserve">
+    <value>ラウドネス</value>
+  </data>
+  <data name="EqPresetNight" xml:space="preserve">
+    <value>ナイト</value>
+  </data>
+  <data name="EqDspReady" xml:space="preserve">
+    <value>独自の 31 バンド DSP（20 Hz – 20 kHz、1/3 オクターブ）。各バンドが独立して効き、ドラッグするとすぐに変化が聴こえます。</value>
+  </data>
+  <data name="EqDspPending" xml:space="preserve">
+    <value>実際のバンド数は初回再生後に決まります。システムの 4 バンドにフォールバックした場合、隣り合うスライダーは平均で統合されます。</value>
+  </data>
+  <data name="EqBandCountCur" xml:space="preserve">
+    <value>現在 {0} バンド：{1} Hz</value>
+  </data>
+  <data name="EqBandCountFallback" xml:space="preserve">
+    <value>システム デコーダーは {0} バンド（{1} Hz）しか提供しないため、独自 DSP を有効にできません。隣り合うスライダーは平均で統合されます。</value>
+  </data>
+  <data name="CsSocKgUnsupported" xml:space="preserve">
+    <value>KuGou のいいねはまだ対応していません</value>
+  </data>
+  <data name="CsSocKgUnsupported2" xml:space="preserve">
+    <value>KuGou のコメントはまだ対応していません</value>
+  </data>
+  <data name="CsSocNeedLogin" xml:space="preserve">
+    <value>先にログインしてください</value>
+  </data>
+  <data name="CsSocBadId" xml:space="preserve">
+    <value>曲情報が不正です</value>
+  </data>
+  <data name="CsSocLiked" xml:space="preserve">
+    <value>いいねしました</value>
+  </data>
+  <data name="CsSocUnliked" xml:space="preserve">
+    <value>いいねを取り消しました</value>
+  </data>
+  <data name="CsSocLikeFail" xml:space="preserve">
+    <value>操作に失敗しました（未ログイン、または著作権制限の可能性があります）</value>
+  </data>
+  <data name="CsSocEmpty" xml:space="preserve">
+    <value>コメントが空です</value>
+  </data>
+  <data name="CsSocPosted" xml:space="preserve">
+    <value>コメントを投稿しました</value>
+  </data>
+  <data name="CsSocPostFail" xml:space="preserve">
+    <value>投稿に失敗しました（未ログイン、またはレート制限の可能性があります）</value>
+  </data>
+  <data name="CsPl35" xml:space="preserve">
+    <value>{0} 曲</value>
+  </data>
+  <data name="CsPl66" xml:space="preserve">
+    <value>空のリスト</value>
+  </data>
+  <data name="CsPl106" xml:space="preserve">
+    <value>一致する曲がありません</value>
+  </data>
+  <data name="CsPl105" xml:space="preserve">
+    <value>{0} / {1} 曲を表示 · {2} 曲選択中</value>
+  </data>
+  <data name="CsPl124" xml:space="preserve">
+    <value>プレイリストを削除</value>
+  </data>
+  <data name="CsPl125" xml:space="preserve">
+    <value>「{0}」を削除しますか？{1} 曲がリストから削除されます（ファイルは削除されません）。</value>
+  </data>
+  <data name="CsPl126" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="CsPl127" xml:space="preserve">
+    <value>名前は空にできません</value>
+  </data>
+  <data name="CsPl128" xml:space="preserve">
+    <value>{0} 曲が無効になったためスキップしました。</value>
+  </data>
+  <data name="CsPl129" xml:space="preserve">
+    <value>すべての曲が無効です</value>
+  </data>
+  <data name="CsPl130" xml:space="preserve">
+    <value>「{0}」の {1} 曲を開けません（ファイルが移動または削除された可能性があります）。このリストを空にしますか？</value>
+  </data>
+  <data name="CsPl131" xml:space="preserve">
+    <value>リストを空にする</value>
+  </data>
+  <data name="CsPl132" xml:space="preserve">
+    <value>保持</value>
+  </data>
+  <data name="CsPl133" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="CsPl134" xml:space="preserve">
+    <value>わかりました</value>
+  </data>
+  <data name="Qu58" xml:space="preserve">
+    <value>{0} 曲</value>
+  </data>
+  <data name="CsUnknownTrack" xml:space="preserve">
+    <value>不明な曲</value>
+  </data>
+  <data name="CsSvc.KgSmsLoginOk" xml:space="preserve">
+    <value>SMS ログイン成功 userid={0}</value>
+  </data>
+  <data name="CsSvc.KgPwdLoginOk" xml:space="preserve">
+    <value>パスワード ログイン成功 userid={0}</value>
+  </data>
+  <data name="CsSvc.KgTokenParseFail" xml:space="preserve">
+    <value>ログイン トークンの解析に失敗しました</value>
+  </data>
+  <data name="CsSvc.KgLoginFail" xml:space="preserve">
+    <value>ログインに失敗しました</value>
+  </data>
+  <data name="CsSvc.ReqFail" xml:space="preserve">
+    <value>リクエストに失敗しました</value>
+  </data>
+  <data name="CsSvc.NeSmsLogin" xml:space="preserve">
+    <value>SMS ログイン</value>
+  </data>
+  <data name="CsSvc.NePwdLogin" xml:space="preserve">
+    <value>アカウント ログイン</value>
+  </data>
+  <data name="CsPlayFail" xml:space="preserve">
+    <value>このファイルを再生できません</value>
+  </data>
+  <data name="CsPlUntitled" xml:space="preserve">
+    <value>無題のリスト</value>
+  </data>
+  <data name="CsTileCloudMusic" xml:space="preserve">
+    <value>クラウド ミュージック</value>
+  </data>
+  <data name="CsProviderKuGou" xml:space="preserve">
+    <value>KuGou</value>
+  </data>
+  <data name="CsProviderNetease" xml:space="preserve">
+    <value>NetEase</value>
+  </data>
+</root>

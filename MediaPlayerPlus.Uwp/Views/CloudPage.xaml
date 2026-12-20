@@ -1,0 +1,135 @@
+<!--
+  PlayerMinus
+  Copyright (C) 2026 Yzeeen
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<Page
+    x:Class="MediaPlayerPlus.Uwp.Views.CloudPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="Transparent">
+
+    <!-- 云音乐页（照搬 WinUI3 CloudMusicPage 交互：Provider 选择 + 搜索/热门 + 结果列表 + 登录） -->
+
+    <Grid Padding="20,16,20,20" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="2">
+            <TextBlock x:Uid="Cl18" Text="云音乐" Style="{StaticResource PageTitleText}" />
+            <TextBlock x:Uid="Cl19" Text="酷狗概念版（C# 直连）与网易云在线搜索、登录与播放"
+                        Style="{StaticResource PageSubtitleText}" />
+        </StackPanel>
+
+        <!-- 搜索栏 + 最近搜索 -->
+        <StackPanel Grid.Row="1" Spacing="6">
+            <Grid ColumnSpacing="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <ComboBox x:Name="ProviderBox" Grid.Column="0" MinWidth="130" SelectionChanged="OnProviderChanged" />
+                <Button x:Name="LoginButton" Grid.Column="1" Click="OnLoginClick" x:Uid="LoginButton" Content="登录" MinWidth="60" />
+                <TextBox x:Name="SearchBox" Grid.Column="2" x:Uid="SearchBox_2" PlaceholderText="搜索歌曲（酷狗 / 网易云）" TextChanged="OnSearchTextChanged" />
+                <Button Grid.Column="3" Click="OnSearchClick" x:Uid="Cl36" Content="搜索" />
+                <Button Grid.Column="4" Click="OnHotClick" x:Uid="Cl37" Content="热门" />
+            </Grid>
+
+            <StackPanel x:Name="HistoryPanel" Orientation="Horizontal" Spacing="6" Visibility="Collapsed">
+                <TextBlock x:Uid="Cl41" Text="最近搜索" Style="{StaticResource SecondaryText}" VerticalAlignment="Center" Opacity="0.7" />
+                <ScrollViewer HorizontalScrollBarVisibility="Hidden" HorizontalScrollMode="Enabled"
+                              VerticalScrollBarVisibility="Disabled" VerticalScrollMode="Disabled"
+                              MaxWidth="620" HorizontalAlignment="Left">
+                    <ItemsControl x:Name="HistoryList">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel Orientation="Horizontal" Spacing="6" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Content="{Binding}" Tag="{Binding}" Click="OnHistoryItemClick"
+                                        Padding="10,3" FontSize="12" CornerRadius="12" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+                <Button x:Name="ClearHistoryButton" x:Uid="Cl59" Content="清空" Click="OnClearHistoryClick" Padding="10,3" FontSize="12" />
+            </StackPanel>
+        </StackPanel>
+
+        <!-- 状态 + 加载 -->
+        <Grid Grid.Row="2" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <ProgressRing x:Name="LoadingRing" Grid.Column="0" IsActive="False" Width="18" Height="18" />
+            <TextBlock x:Name="StatusText" Grid.Column="1" Style="{StaticResource SecondaryText}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+        </Grid>
+
+        <!-- 结果列表 -->
+        <Grid Grid.Row="3">
+            <ListView x:Name="ResultsList" IsItemClickEnabled="True" ItemClick="OnItemClick" SelectionMode="None">
+                <ListView.ItemContainerStyle>
+                    <Style TargetType="ListViewItem">
+                        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                        <Setter Property="Padding" Value="0" />
+                    </Style>
+                </ListView.ItemContainerStyle>
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Style="{StaticResource MediaCard}" Padding="8" Margin="0,2" CornerRadius="8">
+                            <Grid ColumnSpacing="10">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Width="46" Height="46" CornerRadius="6" BorderThickness="1"
+                                        BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                                        Background="#1A101010">
+                                    <Image Width="46" Height="46" Stretch="UniformToFill" Source="{Binding CoverImage}" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                                    <TextBlock Text="{Binding Title}" FontWeight="SemiBold" FontSize="14"
+                                               TextTrimming="CharacterEllipsis" />
+                                    <TextBlock Text="{Binding Subtitle}" Style="{StaticResource SecondaryText}"
+                                               Opacity="0.7" FontSize="12" TextTrimming="CharacterEllipsis" />
+                                </StackPanel>
+                                <Button Grid.Column="2" Tag="{Binding}" Click="OnDownloadClick" Loaded="OnDownloadButtonLoaded"
+                                        x:Uid="Cl103" Content="下载" Padding="10,4" VerticalAlignment="Center" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <StackPanel x:Name="EmptyPanel" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+                <SymbolIcon Symbol="World" Opacity="0.4" HorizontalAlignment="Center" />
+                <TextBlock x:Uid="Cl113" Text="搜索歌曲或点击「热门」开始" Style="{StaticResource EmptyStateText}" TextWrapping="Wrap" />
+                <TextBlock x:Uid="Cl114" Text="在线播放解析出 URL 后走 PlaybackRequest.FromRemote 同一条播放链路；未登录可播免费曲目，登录解锁已授权/VIP。"
+                           TextWrapping="Wrap" TextAlignment="Center" Opacity="0.5" FontSize="12" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>

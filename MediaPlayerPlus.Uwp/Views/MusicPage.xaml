@@ -1,0 +1,420 @@
+<!--
+  PlayerMinus
+  Copyright (C) 2026 Yzeeen
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<Page
+    x:Class="MediaPlayerPlus.Uwp.Views.MusicPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:models="using:MediaPlayerPlus.Uwp.Models"
+    xmlns:views="using:MediaPlayerPlus.Uwp.Views"
+    Background="Transparent">
+
+    <!-- 复用 WinUI3 MusicPage 布局；WinUI3 独有资源由 App.xaml 同名提供，
+         封面直接绑定 MediaItem.AlbumArt（BitmapImage），云功能右键项省略 -->
+
+    <Page.Resources>
+
+        <!-- 减弱歌曲卡片悬停高光（默认高光过亮） -->
+        <SolidColorBrush x:Key="ListViewItemBackgroundPointerOver" Color="#12808080" />
+        <SolidColorBrush x:Key="GridViewItemBackgroundPointerOver" Color="#12808080" />
+        <SolidColorBrush x:Key="ListViewItemBackgroundPressed" Color="#20808080" />
+        <SolidColorBrush x:Key="GridViewItemBackgroundPressed" Color="#20808080" />
+        <SolidColorBrush x:Key="ListViewItemBackgroundSelected" Color="#330A84FF" />
+        <SolidColorBrush x:Key="GridViewItemBackgroundSelected" Color="#330A84FF" />
+
+        <DataTemplate x:Key="MusicListTemplate" x:DataType="models:MediaItem">
+            <Border Style="{StaticResource MediaCard}" Margin="0,0,0,8" HorizontalAlignment="Stretch" ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid ColumnSpacing="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Border Style="{StaticResource MediaBadge}">
+                        <Grid>
+                            <SymbolIcon Symbol="MusicInfo" Opacity="0.7" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            <Image Stretch="UniformToFill" Source="{x:Bind AlbumArt, Mode=OneWay}" ImageFailed="OnCoverFailed" />
+                        </Grid>
+                    </Border>
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                        <TextBlock Text="{x:Bind DisplayTitle}" FontWeight="SemiBold" FontSize="15" TextTrimming="CharacterEllipsis" />
+                        <TextBlock Text="{x:Bind Subtitle}" Style="{StaticResource SecondaryText}" />
+                    </StackPanel>
+                    <TextBlock Grid.Column="2" Text="{x:Bind DurationText}" Style="{StaticResource DurationText}" VerticalAlignment="Center" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="MusicDetailsTemplate" x:DataType="models:MediaItem">
+            <Border Style="{StaticResource MediaCard}" Margin="0,0,0,6" HorizontalAlignment="Stretch" ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid ColumnSpacing="16">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="{x:Bind DisplayTitle}" FontWeight="SemiBold" FontSize="14" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="1" Text="{x:Bind Artist}" Style="{StaticResource SecondaryText}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="2" Text="{x:Bind Album}" Style="{StaticResource SecondaryText}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="3" Text="{x:Bind DurationText}" Style="{StaticResource DurationText}" VerticalAlignment="Center" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="MusicContentTemplate" x:DataType="models:MediaItem">
+            <Border Style="{StaticResource MediaCard}" Margin="0,0,0,8" HorizontalAlignment="Stretch" ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid ColumnSpacing="14">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Border Style="{StaticResource MediaBadge}">
+                        <Grid>
+                            <SymbolIcon Symbol="MusicInfo" Opacity="0.7" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            <Image Stretch="UniformToFill" Source="{x:Bind AlbumArt, Mode=OneWay}" ImageFailed="OnCoverFailed" />
+                        </Grid>
+                    </Border>
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                        <TextBlock Text="{x:Bind DisplayTitle}" FontWeight="SemiBold" FontSize="16" TextTrimming="CharacterEllipsis" />
+                        <TextBlock Text="{x:Bind Subtitle}" Style="{StaticResource SecondaryText}" TextTrimming="CharacterEllipsis" />
+                        <TextBlock Text="{x:Bind Album}" Style="{StaticResource SecondaryText}" Opacity="0.5" TextTrimming="CharacterEllipsis" />
+                    </StackPanel>
+                    <TextBlock Grid.Column="2" Text="{x:Bind DurationText}" Style="{StaticResource DurationText}" VerticalAlignment="Center" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="MusicSmallTemplate" x:DataType="models:MediaItem">
+            <Border Width="124" Height="124" CornerRadius="8" Padding="6"
+                    Background="#1A101010"
+                    ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid RowSpacing="4">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid Width="64" Height="64" HorizontalAlignment="Center">
+                        <SymbolIcon Symbol="MusicInfo" Width="24" Height="24" Opacity="0.7" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        <Image Width="64" Height="64" Stretch="UniformToFill" Source="{x:Bind AlbumArt, Mode=OneWay}" ImageFailed="OnCoverFailed" />
+                    </Grid>
+                    <TextBlock Grid.Row="1" Text="{x:Bind DisplayTitle}" TextAlignment="Center" TextTrimming="CharacterEllipsis"
+                               FontSize="13" FontWeight="SemiBold" Margin="0,4,0,0" MaxLines="1" />
+                    <TextBlock Grid.Row="2" Text="{x:Bind Subtitle}" TextAlignment="Center" TextTrimming="CharacterEllipsis"
+                               Style="{StaticResource SecondaryText}" MaxLines="1" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="MusicMediumTemplate" x:DataType="models:MediaItem">
+            <Border Width="168" Height="168" CornerRadius="8" Padding="8"
+                    Background="#1A101010"
+                    ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid RowSpacing="6">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid Width="92" Height="92" HorizontalAlignment="Center">
+                        <SymbolIcon Symbol="MusicInfo" Width="34" Height="34" Opacity="0.7" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        <Image Width="92" Height="92" Stretch="UniformToFill" Source="{x:Bind AlbumArt, Mode=OneWay}" ImageFailed="OnCoverFailed" />
+                    </Grid>
+                    <TextBlock Grid.Row="1" Text="{x:Bind DisplayTitle}" TextAlignment="Center" TextTrimming="CharacterEllipsis"
+                               FontSize="14" FontWeight="SemiBold" Margin="0,6,0,0" MaxLines="1" />
+                    <TextBlock Grid.Row="2" Text="{x:Bind Subtitle}" TextAlignment="Center" TextTrimming="CharacterEllipsis"
+                               Style="{StaticResource SecondaryText}" MaxLines="1" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="MusicLargeTemplate" x:DataType="models:MediaItem">
+            <Border Width="208" Height="208" CornerRadius="10" Padding="10"
+                    Background="#1A101010"
+                    ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid RowSpacing="8">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid Width="120" Height="120" HorizontalAlignment="Center">
+                        <SymbolIcon Symbol="MusicInfo" Width="44" Height="44" Opacity="0.7" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        <Image Width="120" Height="120" Stretch="UniformToFill" Source="{x:Bind AlbumArt, Mode=OneWay}" ImageFailed="OnCoverFailed" />
+                    </Grid>
+                    <TextBlock Grid.Row="1" Text="{x:Bind DisplayTitle}" TextAlignment="Center" TextTrimming="CharacterEllipsis"
+                               FontSize="16" FontWeight="SemiBold" Margin="0,8,0,0" MaxLines="1" />
+                    <TextBlock Grid.Row="2" Text="{x:Bind Subtitle}" TextAlignment="Center" TextTrimming="CharacterEllipsis"
+                               Style="{StaticResource SecondaryText}" MaxLines="1" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="MusicTileTemplate" x:DataType="models:MediaItem">
+            <Border Width="250" Height="92" CornerRadius="8" Padding="10"
+                    Background="#1A101010"
+                    ContextFlyout="{StaticResource MusicContextMenu}">
+                <Grid ColumnSpacing="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid Width="72" Height="72" VerticalAlignment="Center">
+                        <SymbolIcon Symbol="MusicInfo" Width="30" Height="30" Opacity="0.7" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        <Image Width="72" Height="72" Stretch="UniformToFill" Source="{x:Bind AlbumArt, Mode=OneWay}" ImageFailed="OnCoverFailed" />
+                    </Grid>
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="3">
+                        <TextBlock Text="{x:Bind DisplayTitle}" TextTrimming="CharacterEllipsis" FontSize="14" FontWeight="SemiBold" MaxLines="1" />
+                        <TextBlock Text="{x:Bind Subtitle}" TextTrimming="CharacterEllipsis" Style="{StaticResource SecondaryText}" MaxLines="1" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="GroupHeaderTemplate" x:DataType="models:GroupHeader">
+            <TextBlock Text="{x:Bind Title}" FontSize="15" FontWeight="SemiBold" Margin="2,14,0,6" Opacity="0.9"
+                       Tapped="OnGroupHeaderTapped" />
+        </DataTemplate>
+
+        <!-- 倒序按钮：蓝色圆形、白色图标，自带极简模板避免默认灰底 -->
+        <Style x:Key="RoundAccentToggle" TargetType="ToggleButton">
+            <Setter Property="Width" Value="36" />
+            <Setter Property="Height" Value="36" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Grid x:Name="RootGrid" Background="Transparent">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualState x:Name="Normal" />
+                                    <VisualState x:Name="PointerOver">
+                                        <VisualState.Setters>
+                                            <Setter Target="HoverLayer.Opacity" Value="0.14" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="Pressed">
+                                        <VisualState.Setters>
+                                            <Setter Target="HoverLayer.Opacity" Value="0.24" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="Disabled">
+                                        <VisualState.Setters>
+                                            <Setter Target="RootGrid.Opacity" Value="0.4" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="CheckStates">
+                                    <VisualState x:Name="Checked" />
+                                    <VisualState x:Name="Unchecked" />
+                                    <VisualState x:Name="Indeterminate" />
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Border Background="#FF0A84FF" CornerRadius="18" />
+                            <Border x:Name="HoverLayer" Background="White" Opacity="0" CornerRadius="18" />
+                            <!-- 两个独立方向箭头：切换时上下滑动显隐 -->
+                            <Grid Width="36" Height="36" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                <Grid.Clip>
+                                    <RectangleGeometry Rect="0,0,36,36" />
+                                </Grid.Clip>
+                                <StackPanel x:Name="ArrowStack" Width="36" Height="72">
+                                    <StackPanel.RenderTransform>
+                                        <CompositeTransform TranslateY="0" />
+                                    </StackPanel.RenderTransform>
+                                    <Grid Width="36" Height="36">
+                                        <FontIcon Glyph="&#xE70E;" FontSize="14" Foreground="White"
+                                                  HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                    </Grid>
+                                    <Grid Width="36" Height="36">
+                                        <FontIcon Glyph="&#xE70D;" FontSize="14" Foreground="White"
+                                                  HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                    </Grid>
+                                </StackPanel>
+                            </Grid>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- 字母序号选择界面里的平铺按钮（无边框，仅文字） -->
+        <DataTemplate x:Key="LetterPickerTemplate" x:DataType="models:GroupHeader">
+            <Border MinWidth="96" Height="56" Padding="16,0" Background="Transparent" Margin="2">
+                <TextBlock Text="{x:Bind Title}" FontSize="16" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+        </DataTemplate>
+
+        <!-- 右键菜单（UWP 无 CoverInjector/云歌词，省略"查找封面/获取歌词"，保留其余） -->
+        <MenuFlyout x:Key="MusicContextMenu" Opening="OnContextMenuOpening">
+            <MenuFlyoutItem Click="OnMenuRenameClick" x:Uid="Mu251" Text="重命名">
+                <MenuFlyoutItem.Icon><SymbolIcon Symbol="Rename" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+            <MenuFlyoutItem Click="OnMenuCoverClick" x:Uid="Mu254" Text="添加封面">
+                <MenuFlyoutItem.Icon><SymbolIcon Symbol="Pictures" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+            <MenuFlyoutItem Click="OnMenuDeleteClick" x:Uid="Mu257" Text="删除">
+                <MenuFlyoutItem.Icon><SymbolIcon Symbol="Delete" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+            <MenuFlyoutSubItem x:Uid="Mu260" Text="添加到播放列表">
+                <MenuFlyoutSubItem.Icon><SymbolIcon Symbol="Folder" /></MenuFlyoutSubItem.Icon>
+            </MenuFlyoutSubItem>
+            <MenuFlyoutItem Click="OnMenuQueueEndClick" x:Uid="Mu263" Text="加入队列末尾">
+                <MenuFlyoutItem.Icon><SymbolIcon Symbol="Add" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+            <MenuFlyoutItem Click="OnMenuPlayNextClick" x:Uid="Mu266" Text="下一首播放">
+                <MenuFlyoutItem.Icon><SymbolIcon Symbol="Forward" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+        </MenuFlyout>
+    </Page.Resources>
+
+    <Grid Padding="20,16,20,20" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Grid Grid.Row="0" ColumnSpacing="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Spacing="2">
+                <TextBlock x:Name="PageTitle" x:Uid="PageTitle" Text="音乐库" Style="{StaticResource PageTitleText}" />
+                <TextBlock x:Name="SubtitleText" x:Uid="SubtitleText" Text="正在扫描…" Style="{StaticResource PageSubtitleText}" />
+            </StackPanel>
+            <ToggleButton x:Name="ReverseButton" Grid.Column="1" VerticalAlignment="Center"
+                          Style="{StaticResource RoundAccentToggle}"
+                          Click="OnReverseClick" />
+            <ComboBox x:Name="GroupBox" Grid.Column="2" VerticalAlignment="Center" MinWidth="96"
+                      SelectionChanged="OnGroupChanged">
+                <ComboBoxItem x:Uid="Mu297" Content="不分组" />
+                <ComboBoxItem x:Uid="Mu298" Content="按专辑" />
+                <ComboBoxItem x:Uid="Mu299" Content="按艺术家" />
+                <ComboBoxItem x:Uid="Mu300" Content="按字母分组（A-Z）" />
+                <ComboBoxItem x:Uid="Mu301" Content="按时间排序" />
+                <ComboBoxItem x:Uid="Mu302" Content="按大小排序" />
+            </ComboBox>
+            <ComboBox x:Name="ModeBox" Grid.Column="3" VerticalAlignment="Center" MinWidth="128"
+                      SelectionChanged="OnModeChanged">
+                <ComboBoxItem x:Uid="Mu306" Content="列表" />
+                <ComboBoxItem x:Uid="Mu307" Content="详细信息" />
+                <ComboBoxItem x:Uid="Mu308" Content="小图标" />
+                <ComboBoxItem x:Uid="Mu309" Content="中图标" />
+                <ComboBoxItem x:Uid="Mu310" Content="大图标" />
+                <ComboBoxItem x:Uid="Mu311" Content="平铺" />
+                <ComboBoxItem x:Uid="Mu312" Content="内容" />
+            </ComboBox>
+            <Button x:Name="RefreshButton" Grid.Column="4" Click="OnRefreshClick"
+                    VerticalAlignment="Center" Style="{StaticResource PlayerButton}">
+                <SymbolIcon Symbol="Refresh" />
+            </Button>
+        </Grid>
+
+        <!-- 本地搜索 -->
+        <Grid Grid.Row="1" ColumnSpacing="8" VerticalAlignment="Center">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBox x:Name="SearchBox" Grid.Column="0" TextChanged="OnSearchChanged"
+                     x:Uid="SearchBox" PlaceholderText="搜索标题 / 艺术家 / 专辑" VerticalAlignment="Center" />
+            <Button Grid.Column="1" Click="OnClearSearch" VerticalAlignment="Center"
+                    Style="{StaticResource PlayerButton}">
+                <SymbolIcon Symbol="Cancel" />
+            </Button>
+        </Grid>
+
+        <!-- 加载 -->
+        <ProgressRing x:Name="LoadingRing" Grid.Row="2" Width="32" Height="32" IsActive="False"
+                      HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+        <!-- 空态 -->
+        <StackPanel x:Name="EmptyPanel" Grid.Row="2" Visibility="Collapsed"
+                    HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+            <SymbolIcon Symbol="MusicInfo" Opacity="0.4" HorizontalAlignment="Center" />
+            <TextBlock x:Name="EmptyText" Style="{StaticResource EmptyStateText}" />
+        </StackPanel>
+
+        <!-- 列表类视图（列表 / 详细信息 / 内容） -->
+        <ListView x:Name="MusicList" Grid.Row="2"
+                  IsItemClickEnabled="True" ItemClick="OnMusicItemClick"
+                  SelectionMode="None" Visibility="Collapsed"
+                  HorizontalContentAlignment="Stretch">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                    <Setter Property="Padding" Value="0" />
+                </Style>
+            </ListView.ItemContainerStyle>
+        </ListView>
+
+        <!-- 图标类视图（小 / 中 / 大 / 平铺）：分组时使用原生分组，组内横向排列 -->
+        <GridView x:Name="MusicGrid" Grid.Row="2"
+                  IsItemClickEnabled="True" ItemClick="OnMusicItemClick"
+                  SelectionMode="None" Visibility="Collapsed">
+            <GridView.GroupStyle>
+                <GroupStyle>
+                    <GroupStyle.HeaderTemplate>
+                        <DataTemplate x:DataType="views:MediaGroup">
+                            <TextBlock Text="{x:Bind Title}" FontSize="15" FontWeight="SemiBold"
+                                       Margin="2,14,0,6" Opacity="0.9" Tapped="OnGroupHeaderTapped" />
+                        </DataTemplate>
+                    </GroupStyle.HeaderTemplate>
+                </GroupStyle>
+            </GridView.GroupStyle>
+        </GridView>
+
+        <!-- 分组标题吸顶：分组滚动时显示当前组的序号头 -->
+        <Border x:Name="StickyHeader" Grid.Row="2" VerticalAlignment="Top" Height="36"
+                Visibility="Collapsed" Padding="2,0,0,0" Background="#73181818"
+                Tapped="OnStickyHeaderTapped">
+            <TextBlock x:Name="StickyHeaderText" FontSize="15" FontWeight="SemiBold"
+                       VerticalAlignment="Center" Opacity="0.9" />
+        </Border>
+
+        <!-- 全页（不含侧边栏）式字母序号选择界面：平铺所有已有序号 -->
+        <Grid x:Name="LetterPickerHost" Grid.Row="0" Grid.RowSpan="3"
+              Margin="-20,-16,-20,-20" Visibility="Collapsed">
+            <Border x:Name="LetterPickerBackdrop" Background="#8C181818"
+                    Tapped="OnLetterPickerBackdropTapped" />
+            <GridView x:Name="LetterPickerGrid" Padding="32,24,32,24"
+                      VerticalAlignment="Center" HorizontalAlignment="Stretch"
+                      ItemTemplate="{StaticResource LetterPickerTemplate}"
+                      IsItemClickEnabled="True" ItemClick="OnLetterPickerItemClick"
+                      SelectionMode="None" Visibility="Collapsed">
+                <GridView.RenderTransform>
+                    <CompositeTransform x:Name="LetterPickerTransform" TranslateY="12" />
+                </GridView.RenderTransform>
+                <GridView.ItemContainerTransitions>
+                    <TransitionCollection>
+                        <AddDeleteThemeTransition />
+                    </TransitionCollection>
+                </GridView.ItemContainerTransitions>
+            </GridView>
+        </Grid>
+    </Grid>
+</Page>

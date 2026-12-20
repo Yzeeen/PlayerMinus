@@ -1,0 +1,57 @@
+<!--
+  PlayerMinus
+  Copyright (C) 2026 Yzeeen
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<Page
+    x:Class="MediaPlayerPlus.Uwp.Views.VideoPlayerPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="Black">
+
+    <!-- 独立视频播放页（不进侧栏）：只负责画面、缩放与错误退场。
+         列表搜索、右键菜单等留在 VideoPage，两边职责不混。 -->
+
+    <Grid x:Name="RootGrid" Background="Black">
+        <!-- 交换链画面不吃 XAML 缩放，放大靠改元素实际布局尺寸，平移用 TranslateTransform -->
+        <Grid x:Name="VideoZoomHost" Background="Black"
+              SizeChanged="OnVideoZoomHostSizeChanged"
+              PointerWheelChanged="OnVideoPointerWheel">
+            <MediaPlayerElement x:Name="VideoHost" AutoPlay="False" AreTransportControlsEnabled="False"
+                                Stretch="Uniform" HorizontalAlignment="Center" VerticalAlignment="Center"
+                                RenderTransformOrigin="0.5,0.5"
+                                ManipulationMode="Scale,TranslateX,TranslateY"
+                                ManipulationStarting="OnVideoManipulationStarting"
+                                ManipulationDelta="OnVideoManipulationDelta"
+                                ManipulationCompleted="OnVideoManipulationCompleted">
+                <MediaPlayerElement.RenderTransform>
+                    <TranslateTransform x:Name="VideoPan" />
+                </MediaPlayerElement.RenderTransform>
+            </MediaPlayerElement>
+        </Grid>
+
+        <ProgressRing x:Name="LoadingRing" Width="32" Height="32" IsActive="True"
+                      HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+        <!-- 画面没有播放栏可点，留一个低调的返回入口，避免只剩侧栏一条路 -->
+        <Button x:Name="BackButton" Click="OnBackClick"
+                HorizontalAlignment="Left" VerticalAlignment="Top" Margin="12"
+                Width="36" Height="36" Padding="0" CornerRadius="18"
+                Background="#66000000" Foreground="White" BorderThickness="0"
+                Opacity="0.55">
+            <SymbolIcon Symbol="Back" />
+        </Button>
+    </Grid>
+</Page>

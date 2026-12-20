@@ -1,0 +1,590 @@
+{
+  "EqTitle.Text": {
+    "zh": "均衡器",
+    "en": "Equalizer",
+    "fr": "Égaliseur",
+    "de": "Equalizer",
+    "ja": "イコライザー"
+  },
+  "EqSubtitle.Text": {
+    "zh": "31 段 1/3 倍频程均衡，仅对本地音频文件生效",
+    "en": "31-band 1/3-octave equalizer, applies to local audio files only",
+    "fr": "Égaliseur 31 bandes 1/3 d'octave, actif uniquement sur les fichiers audio locaux",
+    "de": "31-Band-1/3-Oktav-Equalizer, gilt nur für lokale Audiodateien",
+    "ja": "31バンド 1/3 オクターブ イコライザー（ローカル音声ファイルのみに適用）"
+  },
+  "EqPresetLabel.Text": {
+    "zh": "预设",
+    "en": "Preset",
+    "fr": "Préréglage",
+    "de": "Voreinstellung",
+    "ja": "プリセット"
+  },
+  "EqHint.Text": {
+    "zh": "均衡器只作用于本地音频文件；在线歌曲（酷狗/网易云）与视频仍走系统解码，不受影响。开启后后台播放的行为由 AudioGraph 决定。",
+    "en": "The equalizer only affects local audio files; online songs (KuGou/NetEase) and videos still use system decoding and are unaffected. Background playback behaviour when enabled depends on AudioGraph.",
+    "fr": "L'égaliseur ne s'applique qu'aux fichiers audio locaux ; les morceaux en ligne (KuGou/NetEase) et les vidéos restent décodés par le système et ne sont pas affectés. En lecture en arrière-plan, le comportement dépend d'AudioGraph.",
+    "de": "Der Equalizer wirkt nur auf lokale Audiodateien; Online-Titel (KuGou/NetEase) und Videos werden weiterhin vom System dekodiert und bleiben unberührt. Das Verhalten bei der Wiedergabe im Hintergrund hängt von AudioGraph ab.",
+    "ja": "イコライザーはローカルの音声ファイルにのみ作用します。オンライン楽曲（KuGou/NetEase）と動画はシステム デコードのままで影響を受けません。有効時のバックグラウンド再生の挙動は AudioGraph に依存します。"
+  },
+  "EqEnableSwitch.OnContent": {
+    "zh": "开启",
+    "en": "On",
+    "fr": "Activé",
+    "de": "Ein",
+    "ja": "オン"
+  },
+  "EqEnableSwitch.OffContent": {
+    "zh": "关闭",
+    "en": "Off",
+    "fr": "Désactivé",
+    "de": "Aus",
+    "ja": "オフ"
+  },
+  "EqResetButton.Content": {
+    "zh": "重置为平坦",
+    "en": "Reset to flat",
+    "fr": "Rétablir plat",
+    "de": "Auf flach zurücksetzen",
+    "ja": "フラットに戻す"
+  },
+  "EqEffectsTitle.Text": {
+    "zh": "高级效果",
+    "en": "Advanced effects",
+    "fr": "Effets avancés",
+    "de": "Erweiterte Effekte",
+    "ja": "高度なエフェクト"
+  },
+  "EqEffectsDesc.Text": {
+    "zh": "同样只对本地音频文件生效；与均衡器可分别开关，互不影响。",
+    "en": "Also applies to local audio files only; can be switched on or off independently of the equalizer.",
+    "fr": "S'applique également aux seuls fichiers audio locaux ; peut être activé indépendamment de l'égaliseur.",
+    "de": "Gilt ebenfalls nur für lokale Audiodateien; unabhängig vom Equalizer schaltbar.",
+    "ja": "同じくローカル音声ファイルにのみ作用します。イコライザーとは別々にオン/オフできます。"
+  },
+  "EqReverbTitle.Text": {
+    "zh": "混响",
+    "en": "Reverb",
+    "fr": "Réverbération",
+    "de": "Hall",
+    "ja": "リバーブ"
+  },
+  "EqReverbDesc.Text": {
+    "zh": "可调房间大小与湿声比例，湿度过高会牺牲清晰度。",
+    "en": "Adjust room size and wet mix; too much wet signal reduces clarity.",
+    "fr": "Ajustez la taille de la salle et la part d'effet ; trop de signal humide nuit à la clarté.",
+    "de": "Raumgröße und Hallanteil einstellbar; zu viel Hall kostet Klarheit.",
+    "ja": "部屋の広さとウェット音の割合を調整できます。ウェットを上げすぎると明瞭度が下がります。"
+  },
+  "EqReverbSwitch.OnContent": {
+    "zh": "开启",
+    "en": "On",
+    "fr": "Activé",
+    "de": "Ein",
+    "ja": "オン"
+  },
+  "EqReverbSwitch.OffContent": {
+    "zh": "关闭",
+    "en": "Off",
+    "fr": "Désactivé",
+    "de": "Aus",
+    "ja": "オフ"
+  },
+  "EqReverbRoom.Text": {
+    "zh": "房间",
+    "en": "Room",
+    "fr": "Salle",
+    "de": "Raum",
+    "ja": "ルーム"
+  },
+  "EqReverbWet.Text": {
+    "zh": "湿度",
+    "en": "Wet",
+    "fr": "Humide",
+    "de": "Hallanteil",
+    "ja": "ウェット"
+  },
+  "LyCommentsHeader.Text": {
+    "zh": "评论",
+    "en": "Comments",
+    "fr": "Commentaires",
+    "de": "Kommentare",
+    "ja": "コメント"
+  },
+  "LyLikeText.Text": {
+    "zh": "点赞",
+    "en": "Like",
+    "fr": "J'aime",
+    "de": "Gefällt mir",
+    "ja": "いいね"
+  },
+  "LyCommentsLoginHint.Text": {
+    "zh": "登录网易云后可发表评论",
+    "en": "Sign in to NetEase to post comments",
+    "fr": "Connectez-vous à NetEase pour publier des commentaires",
+    "de": "Melden Sie sich bei NetEase an, um Kommentare zu schreiben",
+    "ja": "NetEase にログインするとコメントを投稿できます"
+  },
+  "LyCommentTip": {
+    "zh": "评论",
+    "en": "Comments",
+    "fr": "Commentaires",
+    "de": "Kommentare",
+    "ja": "コメント"
+  },
+  "LyLikeTip": {
+    "zh": "点赞",
+    "en": "Like",
+    "fr": "J'aime",
+    "de": "Gefällt mir",
+    "ja": "いいね"
+  },
+  "PlTrackPlay.Text": {
+    "zh": "播放",
+    "en": "Play",
+    "fr": "Lecture",
+    "de": "Wiedergabe",
+    "ja": "再生"
+  },
+  "PlTrackMoveUp.Text": {
+    "zh": "上移",
+    "en": "Move up",
+    "fr": "Monter",
+    "de": "Nach oben",
+    "ja": "上へ移動"
+  },
+  "PlTrackMoveDown.Text": {
+    "zh": "下移",
+    "en": "Move down",
+    "fr": "Descendre",
+    "de": "Nach unten",
+    "ja": "下へ移動"
+  },
+  "PlTrackRemove.Text": {
+    "zh": "从列表移除",
+    "en": "Remove from playlist",
+    "fr": "Retirer de la liste",
+    "de": "Aus Liste entfernen",
+    "ja": "リストから削除"
+  },
+  "PlSelectAll.Content": {
+    "zh": "全选",
+    "en": "Select all",
+    "fr": "Tout sélectionner",
+    "de": "Alle auswählen",
+    "ja": "すべて選択"
+  },
+  "PlSelectNone.Content": {
+    "zh": "全不选",
+    "en": "Deselect all",
+    "fr": "Tout désélectionner",
+    "de": "Alle abwählen",
+    "ja": "すべて解除"
+  },
+  "PlAddSearchBox.PlaceholderText": {
+    "zh": "搜索标题 / 艺术家 / 专辑",
+    "en": "Search title / artist / album",
+    "fr": "Rechercher titre / artiste / album",
+    "de": "Titel / Interpret / Album suchen",
+    "ja": "タイトル / アーティスト / アルバムを検索"
+  },
+  "Cl59Tip": {
+    "zh": "清空最近搜索记录",
+    "en": "Clear recent searches",
+    "fr": "Effacer l'historique des recherches récentes",
+    "de": "Letzte Suchanfragen löschen",
+    "ja": "最近の検索履歴を消去"
+  },
+  "Cl103Tip": {
+    "zh": "下载到音乐库「云下载」",
+    "en": "Download to the “Cloud Downloads” library folder",
+    "fr": "Télécharger dans le dossier « Cloud Downloads » de la bibliothèque",
+    "de": "In den Bibliotheksordner „Cloud Downloads“ herunterladen",
+    "ja": "ライブラリの「Cloud Downloads」フォルダーにダウンロード"
+  },
+  "MuReverseTip": {
+    "zh": "倒序排列（再点一次复原）",
+    "en": "Reverse order (click again to restore)",
+    "fr": "Ordre inversé (cliquez à nouveau pour rétablir)",
+    "de": "Umgekehrte Reihenfolge (erneut klicken zum Zurücksetzen)",
+    "ja": "逆順に並べ替え（もう一度押すと元に戻る）"
+  },
+  "EqPresetCustom": {
+    "zh": "自定义",
+    "en": "Custom",
+    "fr": "Personnalisé",
+    "de": "Benutzerdefiniert",
+    "ja": "カスタム"
+  },
+  "EqPresetFlat": {
+    "zh": "平坦",
+    "en": "Flat",
+    "fr": "Plat",
+    "de": "Flach",
+    "ja": "フラット"
+  },
+  "EqPresetPop": {
+    "zh": "流行",
+    "en": "Pop",
+    "fr": "Pop",
+    "de": "Pop",
+    "ja": "ポップ"
+  },
+  "EqPresetRock": {
+    "zh": "摇滚",
+    "en": "Rock",
+    "fr": "Rock",
+    "de": "Rock",
+    "ja": "ロック"
+  },
+  "EqPresetJazz": {
+    "zh": "爵士",
+    "en": "Jazz",
+    "fr": "Jazz",
+    "de": "Jazz",
+    "ja": "ジャズ"
+  },
+  "EqPresetClassical": {
+    "zh": "古典",
+    "en": "Classical",
+    "fr": "Classique",
+    "de": "Klassik",
+    "ja": "クラシック"
+  },
+  "EqPresetVocal": {
+    "zh": "人声",
+    "en": "Vocal",
+    "fr": "Voix",
+    "de": "Gesang",
+    "ja": "ボーカル"
+  },
+  "EqPresetBass": {
+    "zh": "低音增强",
+    "en": "Bass boost",
+    "fr": "Boost basses",
+    "de": "Bassverstärkung",
+    "ja": "低音強調"
+  },
+  "EqPresetTreble": {
+    "zh": "高音增强",
+    "en": "Treble boost",
+    "fr": "Boost aigus",
+    "de": "Höhenverstärkung",
+    "ja": "高音強調"
+  },
+  "EqPresetLoudness": {
+    "zh": "响度",
+    "en": "Loudness",
+    "fr": "Loudness",
+    "de": "Loudness",
+    "ja": "ラウドネス"
+  },
+  "EqPresetNight": {
+    "zh": "夜间",
+    "en": "Night",
+    "fr": "Nuit",
+    "de": "Nacht",
+    "ja": "ナイト"
+  },
+  "EqDspReady": {
+    "zh": "自研 31 段（20 Hz – 20 kHz，1/3 倍频程），每段独立生效，拖动即时听到变化。",
+    "en": "Built-in 31-band DSP (20 Hz – 20 kHz, 1/3 octave); every band works independently and changes are audible instantly.",
+    "fr": "DSP 31 bandes intégré (20 Hz – 20 kHz, 1/3 d'octave) ; chaque bande agit indépendamment, le changement s'entend immédiatement.",
+    "de": "Eigene 31-Band-DSP (20 Hz – 20 kHz, 1/3 Oktave); jeder Band wirkt einzeln, Änderungen sind sofort hörbar.",
+    "ja": "独自の 31 バンド DSP（20 Hz – 20 kHz、1/3 オクターブ）。各バンドが独立して効き、ドラッグするとすぐに変化が聴こえます。"
+  },
+  "EqDspPending": {
+    "zh": "首次播放后确定实际段数；若是系统 4 段回退，相邻滑杆会按频段取平均合并。",
+    "en": "The actual band count is determined after the first playback; if it falls back to the system's 4 bands, adjacent sliders are merged by averaging.",
+    "fr": "Le nombre réel de bandes est déterminé après la première lecture ; en cas de repli sur les 4 bandes du système, les curseurs voisins sont fusionnés par moyenne.",
+    "de": "Die tatsächliche Bandanzahl wird nach der ersten Wiedergabe ermittelt; bei Rückfall auf die 4 Systembänder werden benachbarte Regler gemittelt zusammengelegt.",
+    "ja": "実際のバンド数は初回再生後に決まります。システムの 4 バンドにフォールバックした場合、隣り合うスライダーは平均で統合されます。"
+  },
+  "EqBandCountCur": {
+    "zh": "当前 {0} 段：{1} Hz",
+    "en": "Current: {0} bands — {1} Hz",
+    "fr": "Actuel : {0} bandes — {1} Hz",
+    "de": "Aktuell: {0} Bänder — {1} Hz",
+    "ja": "現在 {0} バンド：{1} Hz"
+  },
+  "EqBandCountFallback": {
+    "zh": "系统解码器只给 {0} 段（{1} Hz），自研 DSP 未能启用，相邻滑杆按频段平均合并。",
+    "en": "The system decoder only provides {0} bands ({1} Hz); the built-in DSP could not be enabled, so adjacent sliders are merged by averaging.",
+    "fr": "Le décodeur système ne fournit que {0} bandes ({1} Hz) ; le DSP intégré n'a pas pu être activé, les curseurs voisins sont donc fusionnés par moyenne.",
+    "de": "Der System-Decoder liefert nur {0} Bänder ({1} Hz); die eigene DSP konnte nicht aktiviert werden, benachbarte Regler werden daher gemittelt.",
+    "ja": "システム デコーダーは {0} バンド（{1} Hz）しか提供しないため、独自 DSP を有効にできません。隣り合うスライダーは平均で統合されます。"
+  },
+  "CsSocKgUnsupported": {
+    "zh": "酷狗暂不支持点赞",
+    "en": "Liking is not supported on KuGou yet",
+    "fr": "Les « J'aime » ne sont pas encore pris en charge sur KuGou",
+    "de": "„Gefällt mir“ wird auf KuGou noch nicht unterstützt",
+    "ja": "KuGou のいいねはまだ対応していません"
+  },
+  "CsSocKgUnsupported2": {
+    "zh": "酷狗暂不支持评论",
+    "en": "Commenting is not supported on KuGou yet",
+    "fr": "Les commentaires ne sont pas encore pris en charge sur KuGou",
+    "de": "Kommentare werden auf KuGou noch nicht unterstützt",
+    "ja": "KuGou のコメントはまだ対応していません"
+  },
+  "CsSocNeedLogin": {
+    "zh": "需要登录后操作",
+    "en": "Sign in first to continue",
+    "fr": "Connectez-vous d'abord pour continuer",
+    "de": "Bitte zuerst anmelden",
+    "ja": "先にログインしてください"
+  },
+  "CsSocBadId": {
+    "zh": "曲目信息异常",
+    "en": "Invalid track information",
+    "fr": "Informations de piste invalides",
+    "de": "Ungültige Titelinformationen",
+    "ja": "曲情報が不正です"
+  },
+  "CsSocLiked": {
+    "zh": "已点赞",
+    "en": "Liked",
+    "fr": "Ajouté aux J'aime",
+    "de": "Gefällt mir",
+    "ja": "いいねしました"
+  },
+  "CsSocUnliked": {
+    "zh": "已取消点赞",
+    "en": "Like removed",
+    "fr": "J'aime retiré",
+    "de": "Gefällt mir entfernt",
+    "ja": "いいねを取り消しました"
+  },
+  "CsSocLikeFail": {
+    "zh": "操作失败（可能未登录或曲目受版权限制）",
+    "en": "Action failed (you may not be signed in, or the track is copyright-restricted)",
+    "fr": "Échec de l'opération (non connecté ou piste soumise à des droits d'auteur)",
+    "de": "Aktion fehlgeschlagen (nicht angemeldet oder Titel urheberrechtlich eingeschränkt)",
+    "ja": "操作に失敗しました（未ログイン、または著作権制限の可能性があります）"
+  },
+  "CsSocEmpty": {
+    "zh": "评论内容为空",
+    "en": "Comment is empty",
+    "fr": "Le commentaire est vide",
+    "de": "Kommentar ist leer",
+    "ja": "コメントが空です"
+  },
+  "CsSocPosted": {
+    "zh": "评论已发布",
+    "en": "Comment posted",
+    "fr": "Commentaire publié",
+    "de": "Kommentar veröffentlicht",
+    "ja": "コメントを投稿しました"
+  },
+  "CsSocPostFail": {
+    "zh": "发布失败（可能未登录或被限流）",
+    "en": "Post failed (you may not be signed in, or you are rate-limited)",
+    "fr": "Échec de la publication (non connecté ou limitation de fréquence)",
+    "de": "Senden fehlgeschlagen (nicht angemeldet oder Ratenlimit)",
+    "ja": "投稿に失敗しました（未ログイン、またはレート制限の可能性があります）"
+  },
+  "CsPl35": {
+    "zh": "{0} 首",
+    "en": "{0} tracks",
+    "fr": "{0} titres",
+    "de": "{0} Titel",
+    "ja": "{0} 曲"
+  },
+  "CsPl66": {
+    "zh": "空列表",
+    "en": "Empty playlist",
+    "fr": "Liste vide",
+    "de": "Leere Liste",
+    "ja": "空のリスト"
+  },
+  "CsPl106": {
+    "zh": "没有匹配的曲目",
+    "en": "No matching tracks",
+    "fr": "Aucune piste correspondante",
+    "de": "Keine passenden Titel",
+    "ja": "一致する曲がありません"
+  },
+  "CsPl105": {
+    "zh": "显示 {0} / 共 {1} 首 · 已勾选 {2} 首",
+    "en": "Showing {0} of {1} · {2} selected",
+    "fr": "Affichage de {0} sur {1} · {2} coche(s)",
+    "de": "{0} von {1} angezeigt · {2} ausgewählt",
+    "ja": "{0} / {1} 曲を表示 · {2} 曲選択中"
+  },
+  "CsPl124": {
+    "zh": "删除播放列表",
+    "en": "Delete playlist",
+    "fr": "Supprimer la playlist",
+    "de": "Playlist löschen",
+    "ja": "プレイリストを削除"
+  },
+  "CsPl125": {
+    "zh": "确定删除「{0}」？{1} 首曲目会一并从列表移除（不会删除文件）。",
+    "en": "Delete “{0}”? {1} tracks will be removed from the list (files are not deleted).",
+    "fr": "Supprimer « {0} » ? {1} titres seront retirés de la liste (les fichiers ne seront pas supprimés).",
+    "de": "„{0}“ löschen? {1} Titel werden aus der Liste entfernt (Dateien werden nicht gelöscht).",
+    "ja": "「{0}」を削除しますか？{1} 曲がリストから削除されます（ファイルは削除されません）。"
+  },
+  "CsPl126": {
+    "zh": "删除",
+    "en": "Delete",
+    "fr": "Supprimer",
+    "de": "Löschen",
+    "ja": "削除"
+  },
+  "CsPl127": {
+    "zh": "名称不能为空",
+    "en": "Name cannot be empty",
+    "fr": "Le nom ne peut pas être vide",
+    "de": "Der Name darf nicht leer sein",
+    "ja": "名前は空にできません"
+  },
+  "CsPl128": {
+    "zh": "有 {0} 首曲目已失效，已跳过。",
+    "en": "{0} tracks are no longer valid and were skipped.",
+    "fr": "{0} titres ne sont plus valides et ont été ignorés.",
+    "de": "{0} Titel sind nicht mehr gültig und wurden übersprungen.",
+    "ja": "{0} 曲が無効になったためスキップしました。"
+  },
+  "CsPl129": {
+    "zh": "曲目全部失效",
+    "en": "All tracks are invalid",
+    "fr": "Tous les titres sont invalides",
+    "de": "Alle Titel ungültig",
+    "ja": "すべての曲が無効です"
+  },
+  "CsPl130": {
+    "zh": "「{0}」里的 {1} 首曲目都无法打开（文件可能被移动或删除），是否清空该列表？",
+    "en": "None of the {1} tracks in “{0}” can be opened (files may have been moved or deleted). Clear this playlist?",
+    "fr": "Aucun des {1} titres de « {0} » ne peut être ouvert (fichiers déplacés ou supprimés). Vider cette liste ?",
+    "de": "Keiner der {1} Titel in „{0}“ kann geöffnet werden (Dateien wurden möglicherweise verschoben oder gelöscht). Diese Playlist leeren?",
+    "ja": "「{0}」の {1} 曲を開けません（ファイルが移動または削除された可能性があります）。このリストを空にしますか？"
+  },
+  "CsPl131": {
+    "zh": "清空列表",
+    "en": "Clear playlist",
+    "fr": "Vider la liste",
+    "de": "Liste leeren",
+    "ja": "リストを空にする"
+  },
+  "CsPl132": {
+    "zh": "保留",
+    "en": "Keep",
+    "fr": "Conserver",
+    "de": "Behalten",
+    "ja": "保持"
+  },
+  "CsPl133": {
+    "zh": "取消",
+    "en": "Cancel",
+    "fr": "Annuler",
+    "de": "Abbrechen",
+    "ja": "キャンセル"
+  },
+  "CsPl134": {
+    "zh": "知道了",
+    "en": "Got it",
+    "fr": "Compris",
+    "de": "Verstanden",
+    "ja": "わかりました"
+  },
+  "Qu58": {
+    "zh": "共 {0} 首",
+    "en": "{0} tracks",
+    "fr": "{0} titres",
+    "de": "{0} Titel",
+    "ja": "{0} 曲"
+  },
+  "CsUnknownTrack": {
+    "zh": "未知曲目",
+    "en": "Unknown track",
+    "fr": "Piste inconnue",
+    "de": "Unbekannter Titel",
+    "ja": "不明な曲"
+  },
+  "CsSvc.KgSmsLoginOk": {
+    "zh": "短信登录成功 userid={0}",
+    "en": "SMS sign-in successful, userid={0}",
+    "fr": "Connexion SMS réussie, userid={0}",
+    "de": "SMS-Anmeldung erfolgreich, userid={0}",
+    "ja": "SMS ログイン成功 userid={0}"
+  },
+  "CsSvc.KgPwdLoginOk": {
+    "zh": "密码登录成功 userid={0}",
+    "en": "Password sign-in successful, userid={0}",
+    "fr": "Connexion par mot de passe réussie, userid={0}",
+    "de": "Passwort-Anmeldung erfolgreich, userid={0}",
+    "ja": "パスワード ログイン成功 userid={0}"
+  },
+  "CsSvc.KgTokenParseFail": {
+    "zh": "登录 token 解析失败",
+    "en": "Failed to parse the login token",
+    "fr": "Échec de l'analyse du jeton de connexion",
+    "de": "Login-Token konnte nicht verarbeitet werden",
+    "ja": "ログイン トークンの解析に失敗しました"
+  },
+  "CsSvc.KgLoginFail": {
+    "zh": "登录失败",
+    "en": "Sign-in failed",
+    "fr": "Échec de la connexion",
+    "de": "Anmeldung fehlgeschlagen",
+    "ja": "ログインに失敗しました"
+  },
+  "CsSvc.ReqFail": {
+    "zh": "请求失败",
+    "en": "Request failed",
+    "fr": "Échec de la requête",
+    "de": "Anfrage fehlgeschlagen",
+    "ja": "リクエストに失敗しました"
+  },
+  "CsSvc.NeSmsLogin": {
+    "zh": "手机号验证码登录",
+    "en": "SMS sign-in",
+    "fr": "Connexion SMS",
+    "de": "SMS-Anmeldung",
+    "ja": "SMS ログイン"
+  },
+  "CsSvc.NePwdLogin": {
+    "zh": "账号登录",
+    "en": "Account sign-in",
+    "fr": "Connexion au compte",
+    "de": "Konto-Anmeldung",
+    "ja": "アカウント ログイン"
+  },
+  "CsPlayFail": {
+    "zh": "无法播放该文件",
+    "en": "Unable to play this file",
+    "fr": "Impossible de lire ce fichier",
+    "de": "Diese Datei kann nicht wiedergegeben werden",
+    "ja": "このファイルを再生できません"
+  },
+  "CsPlUntitled": {
+    "zh": "未命名列表",
+    "en": "Untitled playlist",
+    "fr": "Liste sans titre",
+    "de": "Unbenannte Liste",
+    "ja": "無題のリスト"
+  },
+  "CsTileCloudMusic": {
+    "zh": "云音乐",
+    "en": "Cloud Music",
+    "fr": "Musique en ligne",
+    "de": "Cloud-Musik",
+    "ja": "クラウド ミュージック"
+  },
+  "CsProviderKuGou": {
+    "zh": "酷狗",
+    "en": "KuGou",
+    "fr": "KuGou",
+    "de": "KuGou",
+    "ja": "KuGou"
+  },
+  "CsProviderNetease": {
+    "zh": "网易云",
+    "en": "NetEase",
+    "fr": "NetEase",
+    "de": "NetEase",
+    "ja": "NetEase"
+  }
+}

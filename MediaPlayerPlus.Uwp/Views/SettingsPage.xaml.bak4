@@ -1,0 +1,513 @@
+<Page
+    x:Class="MediaPlayerPlus.Uwp.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="Transparent">
+
+    <!-- 对照 WinUI3 SettingsPage：播放行为 / 歌词 / 媒体库 / 云账号 / 诊断 均已接入 -->
+    <ScrollViewer>
+        <Grid Padding="20,16,20,20" RowSpacing="12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" Spacing="2">
+                <TextBlock x:Uid="Stg25" Text="设置" Style="{StaticResource PageTitleText}" />
+                <TextBlock x:Name="PlatformSubtitle" Style="{StaticResource PageSubtitleText}" />
+            </StackPanel>
+
+            <!-- 播放行为 -->
+            <Border Grid.Row="1" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="2">
+                <Button x:Name="HdrPlay" Tag="Play" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg32" Text="播放" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevPlay" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyPlay" Spacing="2" Visibility="Collapsed">
+
+                    <TextBlock x:Uid="Stg34" Text="默认播放模式（启动时应用到播放引擎）" Style="{StaticResource SecondaryText}" TextWrapping="Wrap" Margin="0,0,0,8" />
+                    <ComboBox x:Name="ModeCombo" MinWidth="220" HorizontalAlignment="Left" SelectionChanged="OnModeChanged">
+                        <ComboBoxItem x:Uid="Stg36" Content="顺序播放" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg37" Content="随机播放" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg38" Content="单曲循环" Tag="2" />
+                        <ComboBoxItem x:Uid="Stg39" Content="顺序循环播放" Tag="3" />
+                    </ComboBox>
+
+                    <ToggleSwitch x:Name="RestoreSwitch" x:Uid="RestoreSwitch" Header="启动时恢复上次播放" OnContent="" OffContent=""
+                                  Toggled="OnRestoreToggled" Margin="0,12,0,0" />
+
+                    <ToggleSwitch x:Name="AutoAdvanceSwitch" x:Uid="AutoAdvanceSwitch" Header="自动下一首" OnContent="" OffContent=""
+                                  Toggled="OnAutoAdvanceToggled" />
+                    
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 歌词设置 -->
+            <Border Grid.Row="2" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="2">
+                <Button x:Name="HdrLyrics" Tag="Lyrics" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg57" Text="歌词设置" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevLyrics" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyLyrics" Spacing="2" Visibility="Collapsed">
+
+                    <TextBlock x:Uid="Stg59" Text="在线歌词来源（用于「获取在线歌词」与云歌曲回退）" Style="{StaticResource SecondaryText}" Margin="0,4,0,0" />
+                    <ComboBox x:Name="SourceBox" MinWidth="200" HorizontalAlignment="Left" SelectionChanged="OnSourceChanged">
+                        <ComboBoxItem x:Uid="Stg61" Content="自动（按曲目来源，本地默认酷狗）" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg62" Content="酷狗音乐" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg63" Content="网易云音乐" Tag="2" />
+                    </ComboBox>
+
+                    <ToggleSwitch x:Name="CloudLyricsSwitch" x:Uid="CloudLyricsSwitch" Header="云歌词优先" OnContent="" OffContent=""
+                                  Toggled="OnCloudLyricsToggled" />
+
+                    <ToggleSwitch x:Name="TranslationSwitch" x:Uid="TranslationSwitch" Header="显示翻译（附加歌词）" OnContent="" OffContent=""
+                                  Toggled="OnTranslationToggled" />
+
+                    <TextBlock x:Uid="Stg78" Text="歌词字号" Style="{StaticResource SecondaryText}" Margin="0,4,0,0" />
+                    <ComboBox x:Name="FontSizeBox" MinWidth="160" HorizontalAlignment="Left" SelectionChanged="OnFontSizeChanged">
+                        <ComboBoxItem x:Uid="Stg80" Content="小" Tag="13" />
+                        <ComboBoxItem x:Uid="Stg81" Content="中" Tag="17" />
+                        <ComboBoxItem x:Uid="Stg82" Content="大" Tag="20" />
+                        <ComboBoxItem x:Uid="Stg83" Content="特大" Tag="24" />
+                    </ComboBox>
+
+                    <TextBlock x:Uid="Stg86" Text="行距" Style="{StaticResource SecondaryText}" Margin="0,12,0,0" />
+                    <ComboBox x:Name="LineSpacingBox" MinWidth="160" HorizontalAlignment="Left" SelectionChanged="OnLineSpacingChanged">
+                        <ComboBoxItem x:Uid="Stg88" Content="紧凑" Tag="4" />
+                        <ComboBoxItem x:Uid="Stg89" Content="标准" Tag="10" />
+                        <ComboBoxItem x:Uid="Stg90" Content="宽松" Tag="16" />
+                        <ComboBoxItem x:Uid="Stg91" Content="很宽松" Tag="24" />
+                    </ComboBox>
+
+                    <ToggleSwitch x:Name="LyricsCoverSwitch" x:Uid="LyricsCoverSwitch" Header="顶部显示封面" OnContent="" OffContent=""
+                                  Toggled="OnLyricsCoverToggled" Margin="0,12,0,0" />
+
+                    <TextBlock x:Uid="Stg100" Text="封面尺寸" Style="{StaticResource SecondaryText}" Margin="0,4,0,0" />
+                    <ComboBox x:Name="CoverSizeBox" MinWidth="160" HorizontalAlignment="Left" SelectionChanged="OnCoverSizeChanged">
+                        <ComboBoxItem x:Uid="Stg102" Content="小" Tag="120" />
+                        <ComboBoxItem x:Uid="Stg103" Content="中" Tag="160" />
+                        <ComboBoxItem x:Uid="Stg104" Content="大" Tag="220" />
+                        <ComboBoxItem x:Uid="Stg105" Content="特大" Tag="300" />
+                    </ComboBox>
+
+                    <TextBlock x:Uid="Stg108" Text="背景" Style="{StaticResource SecondaryText}" Margin="0,12,0,0" />
+                    <ComboBox x:Name="BackgroundBox" MinWidth="180" HorizontalAlignment="Left" SelectionChanged="OnBackgroundChanged">
+                        <ComboBoxItem x:Uid="Stg110" Content="纯色" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg111" Content="封面毛玻璃" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg112" Content="封面主题渐变（占位）" Tag="2" />
+                    </ComboBox>
+                    
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 音乐库 -->
+            <Border Grid.Row="3" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="2">
+                <Button x:Name="HdrLibrary" Tag="Library" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg122" Text="音乐库" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevLibrary" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyLibrary" Spacing="2" Visibility="Collapsed">
+
+                    <TextBlock x:Uid="Stg124" Text="音乐页视图模式" Style="{StaticResource SecondaryText}" Margin="0,4,0,0" />
+                    <ComboBox x:Name="ViewModeCombo" MinWidth="220" HorizontalAlignment="Left" SelectionChanged="OnViewModeChanged">
+                        <ComboBoxItem x:Uid="Stg126" Content="列表" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg127" Content="详细信息" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg128" Content="小图标" Tag="2" />
+                        <ComboBoxItem x:Uid="Stg129" Content="中图标" Tag="3" />
+                        <ComboBoxItem x:Uid="Stg130" Content="大图标" Tag="4" />
+                        <ComboBoxItem x:Uid="Stg131" Content="平铺" Tag="5" />
+                        <ComboBoxItem x:Uid="Stg132" Content="内容" Tag="6" />
+                    </ComboBox>
+
+                    <TextBlock x:Uid="Stg135" Text="分组模式" Style="{StaticResource SecondaryText}" Margin="0,12,0,0" />
+                    <ComboBox x:Name="GroupModeCombo" MinWidth="220" HorizontalAlignment="Left" SelectionChanged="OnGroupModeChanged">
+                        <ComboBoxItem x:Uid="Stg137" Content="无分组" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg138" Content="按专辑" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg139" Content="按艺术家" Tag="2" />
+                        <ComboBoxItem x:Uid="Stg140" Content="按字母分组（A-Z）" Tag="3" />
+                        <ComboBoxItem x:Uid="Stg141" Content="按时间排序" Tag="4" />
+                        <ComboBoxItem x:Uid="Stg142" Content="按大小排序" Tag="5" />
+                    </ComboBox>
+
+                    <Grid ColumnSpacing="12" Margin="0,12,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0" Spacing="2" VerticalAlignment="Center">
+                            <TextBlock x:Uid="Stg151" Text="重新扫描媒体库" FontWeight="SemiBold" FontSize="14" />
+                            
+                        </StackPanel>
+                        <Button Grid.Column="1" Click="OnRescanClick" VerticalAlignment="Center" Style="{StaticResource PlayerButton}">
+                            <SymbolIcon Symbol="Refresh" />
+                        </Button>
+                    </Grid>
+                    <TextBlock x:Name="ScanResultText" Style="{StaticResource SecondaryText}" Opacity="0.7" />
+
+                    <TextBlock x:Uid="Stg160" Text="自定义扫描目录" FontWeight="SemiBold" FontSize="14" Margin="0,12,0,0" />
+                    
+                    <Button x:Uid="Stg163" Content="添加文件夹…" HorizontalAlignment="Left" Margin="0,4,0,0" Click="OnAddFolderClick"
+                            Style="{StaticResource PlayerButton}" />
+                    <ListView x:Name="FolderList" MaxHeight="160" SelectionMode="None" Margin="0,6,0,0">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <Grid ColumnSpacing="8" Padding="0,4">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Column="0" Text="{Binding}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                                    <Button Grid.Column="1" Content="✕" Tag="{Binding}" Click="OnRemoveFolderClick"
+                                            Style="{StaticResource PlayerButton}" />
+                                </Grid>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 云音乐 + 账号 -->
+            <Border Grid.Row="4" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="2">
+                <Button x:Name="HdrCloud" Tag="Cloud" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg186" Text="云音乐" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevCloud" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyCloud" Spacing="2" Visibility="Collapsed">
+                    <TextBlock x:Uid="Stg187" Text="默认搜索服务商（云音乐页初始选择）" Style="{StaticResource SecondaryText}" Margin="0,0,0,4" />
+                    <ComboBox x:Name="CloudProviderBox" MinWidth="180" HorizontalAlignment="Left" SelectionChanged="OnCloudProviderChanged">
+                        <ComboBoxItem x:Uid="Stg189" Content="酷狗" Tag="kugou" />
+                        <ComboBoxItem x:Uid="Stg190" Content="网易云" Tag="netease" />
+                    </ComboBox>
+
+                    <ToggleSwitch x:Name="CloudSearchAutoRestoreSwitch" x:Uid="CloudSearchAutoRestoreSwitch" Header="切回云音乐页自动重搜上次关键词" OnContent="" OffContent=""
+                                  Toggled="OnCloudSearchAutoRestoreToggled" Margin="0,12,0,0" />
+
+                    <ToggleSwitch x:Name="CloudSearchRecordHistorySwitch" x:Uid="CloudSearchRecordHistorySwitch" Header="记录搜索关键词历史" OnContent="" OffContent=""
+                                  Toggled="OnCloudSearchRecordHistoryToggled" Margin="0,10,0,0" />
+
+                    <Button x:Name="ClearSearchHistoryBtn" x:Uid="ClearSearchHistoryBtn" Content="清空搜索记录" HorizontalAlignment="Left"
+                            Margin="0,6,0,8" Click="OnClearSearchHistoryClick" />
+                    
+
+                    <!-- 酷狗账号 -->
+                    <TextBlock x:Uid="Stg208" Text="酷狗账号" FontWeight="SemiBold" FontSize="14" Margin="0,16,0,4" />
+                    <TextBlock x:Name="KuGouStatus" Style="{StaticResource SecondaryText}" TextWrapping="Wrap" />
+                    <Grid ColumnSpacing="8" Margin="0,6,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Button x:Name="KuGouLoginBtn" Grid.Column="0" x:Uid="KuGouLoginBtn" Content="扫码登录" Click="OnKuGouLoginClick" HorizontalAlignment="Stretch" />
+                        <Button x:Name="KuGouLogoutBtn" Grid.Column="1" x:Uid="KuGouLogoutBtn" Content="退出登录" Click="OnKuGouLogoutClick" HorizontalAlignment="Stretch" />
+                    </Grid>
+
+                    <TextBlock x:Uid="Stg219" Text="手机号验证码登录" Style="{StaticResource SecondaryText}" Margin="0,10,0,0" />
+                    <Grid ColumnSpacing="8" Margin="0,4,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="KuGouPhone" Grid.Column="0" x:Uid="KuGouPhone" PlaceholderText="手机号" />
+                        <Button x:Name="KuGouSendCodeBtn" Grid.Column="1" x:Uid="KuGouSendCodeBtn" Content="发送验证码" MinWidth="96" Click="OnKuGouSendCodeClick" />
+                    </Grid>
+                    <Grid ColumnSpacing="8" Margin="0,6,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="KuGouSmsCode" Grid.Column="0" x:Uid="KuGouSmsCode" PlaceholderText="验证码" />
+                        <Button x:Name="KuGouSmsLoginBtn" Grid.Column="1" x:Uid="KuGouSmsLoginBtn" Content="登录" MinWidth="96" Click="OnKuGouSmsLoginClick" />
+                    </Grid>
+
+                    <TextBlock x:Uid="Stg237" Text="账号密码登录" Style="{StaticResource SecondaryText}" Margin="0,10,0,0" />
+                    <TextBox x:Name="KuGouUsername" x:Uid="KuGouUsername" PlaceholderText="酷狗账号" Margin="0,4,0,0" />
+                    <PasswordBox x:Name="KuGouPassword" x:Uid="KuGouPassword" PlaceholderText="密码" Margin="0,6,0,0" />
+                    <Button x:Name="KuGouPwdLoginBtn" x:Uid="KuGouPwdLoginBtn" Content="登录" HorizontalAlignment="Left" MinWidth="96" Margin="0,6,0,0" Click="OnKuGouPwdLoginClick" />
+                    <ProgressRing x:Name="KuGouRing" IsActive="False" Width="18" Height="18" HorizontalAlignment="Left" Margin="0,6,0,0" />
+
+                    <!-- 网易云账号 -->
+                    <TextBlock x:Uid="Stg244" Text="网易云账号" FontWeight="SemiBold" FontSize="14" Margin="0,16,0,4" />
+                    <TextBlock x:Name="NeteaseStatus" Style="{StaticResource SecondaryText}" TextWrapping="Wrap" />
+                    <Grid ColumnSpacing="8" Margin="0,6,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Button x:Name="NeteaseLoginBtn" Grid.Column="0" x:Uid="NeteaseLoginBtn" Content="扫码登录" Click="OnNeteaseLoginClick" HorizontalAlignment="Stretch" />
+                        <Button x:Name="NeteaseLogoutBtn" Grid.Column="1" x:Uid="NeteaseLogoutBtn" Content="退出登录" Click="OnNeteaseLogoutClick" HorizontalAlignment="Stretch" />
+                    </Grid>
+
+                    <TextBlock x:Uid="Stg255" Text="手机号验证码登录" Style="{StaticResource SecondaryText}" Margin="0,10,0,0" />
+                    <Grid ColumnSpacing="8" Margin="0,4,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="NeteasePhone" Grid.Column="0" x:Uid="NeteasePhone" PlaceholderText="手机号" />
+                        <Button x:Name="NeteaseSendCodeBtn" Grid.Column="1" x:Uid="NeteaseSendCodeBtn" Content="发送验证码" MinWidth="96" Click="OnNeteaseSendCodeClick" />
+                    </Grid>
+                    <Grid ColumnSpacing="8" Margin="0,6,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="NeteaseSmsCode" Grid.Column="0" x:Uid="NeteaseSmsCode" PlaceholderText="验证码" />
+                        <Button x:Name="NeteaseSmsLoginBtn" Grid.Column="1" x:Uid="NeteaseSmsLoginBtn" Content="登录" MinWidth="96" Click="OnNeteaseSmsLoginClick" />
+                    </Grid>
+
+                    <TextBlock x:Uid="Stg273" Text="账号密码登录" Style="{StaticResource SecondaryText}" Margin="0,10,0,0" />
+                    <TextBox x:Name="NeteaseUsername" x:Uid="NeteaseUsername" PlaceholderText="手机号或邮箱" Margin="0,4,0,0" />
+                    <PasswordBox x:Name="NeteasePassword" x:Uid="NeteasePassword" PlaceholderText="密码" Margin="0,6,0,0" />
+                    <Button x:Name="NeteasePwdLoginBtn" x:Uid="NeteasePwdLoginBtn" Content="登录" HorizontalAlignment="Left" MinWidth="96" Margin="0,6,0,0" Click="OnNeteasePwdLoginClick" />
+                    <ProgressRing x:Name="NeteaseRing" IsActive="False" Width="18" Height="18" HorizontalAlignment="Left" Margin="0,6,0,0" />
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 诊断 -->
+            <Border Grid.Row="5" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="6">
+                <Button x:Name="HdrDiag" Tag="Diag" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg284" Text="诊断" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevDiag" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyDiag" Spacing="6" Visibility="Collapsed">
+                    
+                    <Button x:Uid="Stg286" Content="查看最近日志" HorizontalAlignment="Stretch" Click="OnDiagnosticsClick" />
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 外观 -->
+            <Border Grid.Row="6" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="4">
+                <Button x:Name="HdrAppearance" Tag="Appearance" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg293" Text="外观" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevAppearance" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyAppearance" Spacing="4" Visibility="Collapsed">
+                    
+                    <ToggleSwitch x:Name="AcrylicSwitch" x:Uid="AcrylicSwitch" Header="界面亚克力" OnContent="" OffContent=""
+                                  Toggled="OnAcrylicToggled" />
+                    
+                    <ToggleSwitch x:Name="LyricsAcrylicSwitch" x:Uid="LyricsAcrylicSwitch" Header="歌词页亚克力" OnContent="" OffContent=""
+                                  Margin="0,4,0,0" Toggled="OnLyricsAcrylicToggled" />
+
+                    <TextBlock x:Uid="Stg305" Text="应用主题" Style="{StaticResource SecondaryText}" Margin="0,12,0,0" />
+                    <ComboBox x:Name="AppThemeBox" MinWidth="180" HorizontalAlignment="Left"
+                              SelectionChanged="OnAppThemeChanged">
+                        <ComboBoxItem x:Uid="Stg308" Content="跟随系统主题" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg309" Content="深色" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg310" Content="浅色" Tag="2" />
+                    </ComboBox>
+
+                    <TextBlock x:Uid="Stg315" Text="亚克力配色" Style="{StaticResource SecondaryText}" Margin="0,12,0,0" />
+                    <ComboBox x:Name="AcrylicThemeBox" MinWidth="180" HorizontalAlignment="Left"
+                              SelectionChanged="OnAcrylicThemeChanged">
+                        <ComboBoxItem x:Uid="Stg318" Content="跟随系统主题" Tag="0" />
+                        <ComboBoxItem x:Uid="Stg319" Content="深色" Tag="1" />
+                        <ComboBoxItem x:Uid="Stg320" Content="浅色" Tag="2" />
+                    </ComboBox>
+
+                    <TextBlock x:Uid="Stg325" Text="蒙层不透明度" Style="{StaticResource SecondaryText}" Margin="0,8,0,0" />
+                    <Slider x:Name="AcrylicOpacitySlider" Minimum="0" Maximum="100" StepFrequency="1"
+                            Width="220" HorizontalAlignment="Left" ValueChanged="OnAcrylicOpacityChanged" />
+                    <TextBlock x:Name="AcrylicOpacityText" Style="{StaticResource SecondaryText}" />
+
+                    <TextBlock x:Uid="Stg330" Text="亮度层不透明度" Style="{StaticResource SecondaryText}" Margin="0,8,0,0" />
+                    <Slider x:Name="AcrylicLuminositySlider" Minimum="0" Maximum="100" StepFrequency="1"
+                            Width="220" HorizontalAlignment="Left" ValueChanged="OnAcrylicLuminosityChanged" />
+                    <TextBlock x:Name="AcrylicLuminosityText" Style="{StaticResource SecondaryText}" />
+                    
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 开始菜单磁贴 -->
+            <Border Grid.Row="7" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="4">
+                <Button x:Name="HdrTile" Tag="Tile" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg342" Text="开始菜单磁贴" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevTile" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyTile" Spacing="4" Visibility="Collapsed">
+                    
+                    <ToggleSwitch x:Name="TileNowPlayingSwitch" x:Uid="TileNowPlayingSwitch" Header="磁贴显示正在播放" OnContent="" OffContent=""
+                                  Toggled="OnTileNowPlayingToggled" />
+                    
+                    <StackPanel Orientation="Horizontal" Spacing="10" Margin="0,8,0,0">
+                        <Button x:Name="TileRefreshBtn" x:Uid="TileRefreshBtn" Content="立即刷新磁贴" Click="OnTileRefreshClick" />
+                        
+                    </StackPanel>
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 语言：写入设置，重启应用后生效（UWP 资源语言在进程启动时解析） -->
+            <Border Grid.Row="8" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="4">
+                <Button x:Name="HdrLanguage" Tag="Language" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Name="LangSectionTitle" x:Uid="LangSectionTitle" Text="显示语言" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevLanguage" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyLanguage" Spacing="4" Visibility="Collapsed">
+                    
+                    <ComboBox x:Name="LanguageCombo" MinWidth="220" x:Uid="LanguageCombo" Header="界面语言"
+                              SelectionChanged="OnLanguageChanged" />
+                    
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 关于 -->
+            <Border Grid.Row="9" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="4">
+                <Button x:Name="HdrAbout" Tag="About" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg372" Text="关于" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevAbout" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyAbout" Spacing="4" Visibility="Collapsed">
+                    <TextBlock x:Name="VersionText" Style="{StaticResource SecondaryText}" />
+                    <TextBlock x:Uid="Stg374" Text="© 2026 Yzeeen. 保留所有权利。本应用为闭源软件，源代码未公开；所用开源组件遵循各自许可协议（见下方列表）。"
+                               Style="{StaticResource SecondaryText}" Opacity="0.7" TextWrapping="Wrap" />
+                    
+                                </StackPanel></StackPanel>
+            </Border>
+
+            <!-- 开源许可：运行时随包组件 + 构建期工具 -->
+            <Border Grid.Row="10" Style="{StaticResource MediaCard}">
+                <StackPanel Spacing="6">
+                <Button x:Name="HdrLicense" Tag="License" Click="OnSectionHeaderClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,6">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" x:Uid="Stg386" Text="开源许可（Open Source Licenses）" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center" />
+                        <FontIcon Grid.Column="1" x:Name="ChevLicense" Glyph="&#xE70D;" FontSize="11" Opacity="0.6" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                            <FontIcon.RenderTransform>
+                                <RotateTransform Angle="0" />
+                            </FontIcon.RenderTransform>
+                        </FontIcon>
+                    </Grid>
+                </Button>
+                <StackPanel x:Name="BodyLicense" Spacing="6" Visibility="Collapsed">
+                    
+                    <ItemsControl x:Name="LicenseList" Margin="0,2,0,0">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Spacing="2" Margin="0,6,0,4">
+                                    <StackPanel Orientation="Horizontal" Spacing="8">
+                                        <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FontSize="14" />
+                                        <TextBlock Text="{Binding Version}" Style="{StaticResource SecondaryText}" VerticalAlignment="Center" />
+                                        <TextBlock Text="{Binding License}" Style="{StaticResource SecondaryText}" VerticalAlignment="Center" />
+                                    </StackPanel>
+                                    <TextBlock Text="{Binding Note}" Style="{StaticResource SecondaryText}" TextWrapping="Wrap" />
+                                    <HyperlinkButton Content="{Binding Url}" NavigateUri="{Binding Url}" Padding="0" FontSize="12" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                                </StackPanel></StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</Page>

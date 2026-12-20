@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+  IgnorableNamespaces="uap uap3">
+
+  <Identity Name="Yzeeen.PlayerMinus" Publisher="CN=C2B57FD8-B1D8-4C63-BD2F-600C30CAA0DD" Version="0.0.5.0" />
+
+  <Properties>
+    <DisplayName>PlayerMinus</DisplayName>
+    <PublisherDisplayName>Yzeeen</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="x-generate" />
+  </Resources>
+
+  <Applications>
+    <Application Id="App" Executable="MediaPlayerPlus.Uwp.exe" EntryPoint="MediaPlayerPlus.Uwp.App">
+      <uap:VisualElements
+        DisplayName="PlayerMinus"
+        Description="PlayerMinus UWP head — local + future online playback"
+        BackgroundColor="transparent"
+        Square44x44Logo="Assets\Square44x44Logo.png"
+        Square150x150Logo="Assets\Square150x150Logo.png">
+        <!-- 宽/大磁贴：Win10 起必须挂在 DefaultTile 下，直接写在 VisualElements 上会被 schema 拒签 -->
+        <uap:DefaultTile
+          Wide310x150Logo="Assets\Wide310x150Logo.png"
+          Square310x310Logo="Assets\Square310x310Logo.png"
+          ShortName="PlayerMinus" />
+        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#121212" />
+      </uap:VisualElements>
+      <Extensions>
+        <!-- 媒体播放声明：声明支持的编解码器，允许系统把本应用当作媒体播放器 -->
+        <uap:Extension Category="windows.mediaPlayback">
+          <uap:MediaPlayback>
+            <uap:Codec Name="MP3" />
+            <uap:Codec Name="AAC" />
+            <uap:Codec Name="M4A" />
+            <uap:Codec Name="FLAC" />
+            <uap:Codec Name="OGG" />
+            <uap:Codec Name="OPUS" />
+            <uap:Codec Name="WAV" />
+            <uap:Codec Name="WMA" />
+            <uap:Codec Name="MP4" />
+            <uap:Codec Name="H264" />
+          </uap:MediaPlayback>
+        </uap:Extension>
+        <!-- 文件关联：可被设置为音频文件的默认应用（音乐播放器） -->
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="playerminus.audio">
+            <uap:Logo>Assets\FileIcon.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.mp3</uap:FileType>
+              <uap:FileType>.flac</uap:FileType>
+              <uap:FileType>.m4a</uap:FileType>
+              <uap:FileType>.aac</uap:FileType>
+              <uap:FileType>.wav</uap:FileType>
+              <uap:FileType>.ogg</uap:FileType>
+              <uap:FileType>.opus</uap:FileType>
+              <uap:FileType>.wma</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <!-- 文件关联：可被设置为视频文件的默认应用（视频播放器） -->
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="playerminus.video">
+            <uap:Logo>Assets\FileIcon.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.mp4</uap:FileType>
+              <uap:FileType>.m4v</uap:FileType>
+              <uap:FileType>.mkv</uap:FileType>
+              <uap:FileType>.avi</uap:FileType>
+              <uap:FileType>.mov</uap:FileType>
+              <uap:FileType>.wmv</uap:FileType>
+              <uap:FileType>.webm</uap:FileType>
+              <uap:FileType>.flv</uap:FileType>
+              <uap:FileType>.ts</uap:FileType>
+              <uap:FileType>.mpg</uap:FileType>
+              <uap:FileType>.mpeg</uap:FileType>
+              <uap:FileType>.3gp</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- 在线播放地基：将来的云音乐解析/流式播放需要联网 -->
+    <Capability Name="internetClient" />
+    <!-- 系统音乐库扫描（KnownFolders.MusicLibrary） -->
+    <uap:Capability Name="musicLibrary" />
+    <!-- 系统视频库扫描（KnownFolders.VideosLibrary） -->
+    <uap:Capability Name="videosLibrary" />
+    <!-- 后台音频：与商店 0.0.3.0 包保持一致，用 uap3 声明（商店包即此写法，已过审） -->
+    <uap3:Capability Name="backgroundMediaPlayback" />
+  </Capabilities>
+</Package>

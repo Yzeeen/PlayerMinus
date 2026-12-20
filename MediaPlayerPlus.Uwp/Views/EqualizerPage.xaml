@@ -1,0 +1,128 @@
+<!--
+  PlayerMinus
+  Copyright (C) 2026 Yzeeen
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<Page
+    x:Class="MediaPlayerPlus.Uwp.Views.EqualizerPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="Transparent">
+
+    <!-- 均衡器：总开关 + 预设 + 10 段竖向滑杆（31 Hz – 16 kHz，±12 dB） -->
+
+    <Grid Padding="20,16,20,20" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Grid x:Name="HeaderRow" Grid.Row="0">
+            <StackPanel Spacing="2">
+                <TextBlock x:Uid="EqTitle" Text="均衡器" Style="{StaticResource PageTitleText}" />
+                <TextBlock x:Name="SubtitleText" x:Uid="EqSubtitle" Text="31 段 1/3 倍频程均衡，仅对本地音频文件生效"
+                           Style="{StaticResource PageSubtitleText}" />
+            </StackPanel>
+            <ToggleSwitch x:Name="EnableSwitch" x:Uid="EqEnableSwitch" HorizontalAlignment="Right" VerticalAlignment="Center"
+                          OnContent="开启" OffContent="关闭" Toggled="OnEnableToggled" />
+        </Grid>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Spacing="12">
+                <Border Style="{StaticResource MediaCard}" Padding="16,14,16,12">
+                    <StackPanel Spacing="14">
+
+                        <!-- 预设 + 重置 -->
+                        <Grid ColumnSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock x:Uid="EqPresetLabel" Text="预设" VerticalAlignment="Center"
+                                       Style="{StaticResource SecondaryText}" />
+                            <ComboBox x:Name="PresetBox" Grid.Column="1" MinWidth="180" MaxWidth="260"
+                                      HorizontalAlignment="Left" SelectionChanged="OnPresetChanged" />
+                            <Button x:Name="ResetButton" x:Uid="EqResetButton" Grid.Column="2" Click="OnResetClick"
+                                    Content="重置为平坦" />
+                        </Grid>
+
+                        <!-- 31 段滑杆（代码里生成，方便对齐与标签） -->
+                        <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled"
+                                      HorizontalScrollMode="Auto" VerticalScrollMode="Disabled">
+                            <Grid x:Name="BandHost" HorizontalAlignment="Left" />
+                        </ScrollViewer>
+
+                        <TextBlock x:Name="BandInfoText" Style="{StaticResource SecondaryText}" TextWrapping="Wrap"
+                                   Text="声卡频段在首次播放后确定" />
+
+                        <TextBlock x:Name="HintText" Style="{StaticResource SecondaryText}" TextWrapping="Wrap"
+                                   x:Uid="EqHint"
+                                   Text="均衡器只作用于本地音频文件；在线歌曲（酷狗/网易云）与视频仍走系统解码，不受影响。开启后后台播放的行为由 AudioGraph 决定。" />
+                    </StackPanel>
+                </Border>
+
+                <!-- 高级效果：混响（3D 环绕实测效果不佳已移除），与均衡器共用同一条 AudioGraph 通道 -->
+                <Border Style="{StaticResource MediaCard}" Padding="16,14,16,12">
+                    <StackPanel Spacing="12">
+                        <TextBlock x:Uid="EqEffectsTitle" Text="高级效果" FontWeight="SemiBold" />
+                        <TextBlock x:Uid="EqEffectsDesc" Style="{StaticResource SecondaryText}" TextWrapping="Wrap"
+                                   Text="同样只对本地音频文件生效；与均衡器可分别开关，互不影响。" />
+
+                        <!-- 混响 -->
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Spacing="2">
+                                <TextBlock x:Uid="EqReverbTitle" Text="混响" />
+                                <TextBlock x:Uid="EqReverbDesc" Style="{StaticResource SecondaryText}" TextWrapping="Wrap"
+                                           Text="可调房间大小与湿声比例，湿度过高会牺牲清晰度。" />
+                            </StackPanel>
+                            <ToggleSwitch x:Name="ReverbSwitch" x:Uid="EqReverbSwitch" Grid.Column="1" VerticalAlignment="Center"
+                                          OnContent="开启" OffContent="关闭" Toggled="OnReverbToggled" />
+                        </Grid>
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="48" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock x:Uid="EqReverbRoom" Text="房间" VerticalAlignment="Center" Style="{StaticResource SecondaryText}" />
+                            <Slider x:Name="ReverbRoomSlider" Grid.Column="1" Minimum="0" Maximum="100"
+                                    StepFrequency="1" ValueChanged="OnReverbRoomChanged" />
+                            <TextBlock x:Name="ReverbRoomText" Grid.Column="2" VerticalAlignment="Center"
+                                       HorizontalAlignment="Right" Style="{StaticResource SecondaryText}" Text="45%" />
+                        </Grid>
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="48" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock x:Uid="EqReverbWet" Text="湿度" VerticalAlignment="Center" Style="{StaticResource SecondaryText}" />
+                            <Slider x:Name="ReverbWetSlider" Grid.Column="1" Minimum="0" Maximum="100"
+                                    StepFrequency="1" ValueChanged="OnReverbWetChanged" />
+                            <TextBlock x:Name="ReverbWetText" Grid.Column="2" VerticalAlignment="Center"
+                                       HorizontalAlignment="Right" Style="{StaticResource SecondaryText}" Text="25%" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

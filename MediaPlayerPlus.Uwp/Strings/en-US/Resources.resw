@@ -1,0 +1,1644 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="Common.AppName" xml:space="preserve">
+    <value>PlayerMinus</value>
+  </data>
+  <data name="Sh50.Content" xml:space="preserve">
+    <value>Music</value>
+  </data>
+  <data name="Sh53.Content" xml:space="preserve">
+    <value>Videos</value>
+  </data>
+  <data name="Sh56.Content" xml:space="preserve">
+    <value>Queue</value>
+  </data>
+  <data name="Sh59.Content" xml:space="preserve">
+    <value>Playlists</value>
+  </data>
+  <data name="Sh64.Content" xml:space="preserve">
+    <value>Cloud</value>
+  </data>
+  <data name="Stg25.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Stg32.Text" xml:space="preserve">
+    <value>Playback</value>
+  </data>
+  <data name="Stg34.Text" xml:space="preserve">
+    <value>Default playback mode (applied to the engine at launch)</value>
+  </data>
+  <data name="Stg36.Content" xml:space="preserve">
+    <value>Sequential</value>
+  </data>
+  <data name="Stg37.Content" xml:space="preserve">
+    <value>Shuffle</value>
+  </data>
+  <data name="Stg38.Content" xml:space="preserve">
+    <value>Repeat one</value>
+  </data>
+  <data name="Stg39.Content" xml:space="preserve">
+    <value>Repeat all</value>
+  </data>
+  <data name="RestoreSwitch.Header" xml:space="preserve">
+    <value>Restore last session on launch</value>
+  </data>
+  <data name="Stg44.Text" xml:space="preserve">
+    <value>Remember the last track and position; restore it paused on next launch.</value>
+  </data>
+  <data name="AutoAdvanceSwitch.Header" xml:space="preserve">
+    <value>Auto next track</value>
+  </data>
+  <data name="Stg49.Text" xml:space="preserve">
+    <value>When off, playback stops after the current track instead of advancing the queue (repeat-one still works).</value>
+  </data>
+  <data name="Stg57.Text" xml:space="preserve">
+    <value>Lyrics</value>
+  </data>
+  <data name="Stg59.Text" xml:space="preserve">
+    <value>Online lyrics source (for “fetch lyrics” and cloud fallback)</value>
+  </data>
+  <data name="Stg61.Content" xml:space="preserve">
+    <value>Auto (by track source; local defaults to KuGou)</value>
+  </data>
+  <data name="Stg62.Content" xml:space="preserve">
+    <value>KuGou Music</value>
+  </data>
+  <data name="Stg63.Content" xml:space="preserve">
+    <value>NetEase Cloud Music</value>
+  </data>
+  <data name="Stg65.Text" xml:space="preserve">
+    <value>Auto checks the same-named .lrc first, then embedded lyrics; cloud tracks fall back to online lyrics.</value>
+  </data>
+  <data name="CloudLyricsSwitch.Header" xml:space="preserve">
+    <value>Prefer online lyrics</value>
+  </data>
+  <data name="Stg70.Text" xml:space="preserve">
+    <value>Cloud tracks fetch online lyrics first (with karaoke/translation), falling back to local lyrics on failure.</value>
+  </data>
+  <data name="TranslationSwitch.Header" xml:space="preserve">
+    <value>Show translation (extra lyrics)</value>
+  </data>
+  <data name="Stg75.Text" xml:space="preserve">
+    <value>Show the translation under each lyrics line when the online source provides one.</value>
+  </data>
+  <data name="Stg78.Text" xml:space="preserve">
+    <value>Lyrics font size</value>
+  </data>
+  <data name="Stg80.Content" xml:space="preserve">
+    <value>Small</value>
+  </data>
+  <data name="Stg81.Content" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="Stg82.Content" xml:space="preserve">
+    <value>Large</value>
+  </data>
+  <data name="Stg83.Content" xml:space="preserve">
+    <value>Extra large</value>
+  </data>
+  <data name="Stg86.Text" xml:space="preserve">
+    <value>Line spacing</value>
+  </data>
+  <data name="Stg88.Content" xml:space="preserve">
+    <value>Compact</value>
+  </data>
+  <data name="Stg89.Content" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Stg90.Content" xml:space="preserve">
+    <value>Loose</value>
+  </data>
+  <data name="Stg91.Content" xml:space="preserve">
+    <value>Very loose</value>
+  </data>
+  <data name="Stg93.Text" xml:space="preserve">
+    <value>Value is extra spacing below each line (DIP).</value>
+  </data>
+  <data name="LyricsCoverSwitch.Header" xml:space="preserve">
+    <value>Show cover at top</value>
+  </data>
+  <data name="CoverHintText.Text" xml:space="preserve">
+    <value>Show the current track cover at the top of the lyrics page.</value>
+  </data>
+  <data name="Stg100.Text" xml:space="preserve">
+    <value>Cover size</value>
+  </data>
+  <data name="Stg102.Content" xml:space="preserve">
+    <value>Small</value>
+  </data>
+  <data name="Stg103.Content" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="Stg104.Content" xml:space="preserve">
+    <value>Large</value>
+  </data>
+  <data name="Stg105.Content" xml:space="preserve">
+    <value>Extra large</value>
+  </data>
+  <data name="Stg108.Text" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="Stg110.Content" xml:space="preserve">
+    <value>Solid color</value>
+  </data>
+  <data name="Stg111.Content" xml:space="preserve">
+    <value>Cover blur</value>
+  </data>
+  <data name="Stg112.Content" xml:space="preserve">
+    <value>Cover-themed gradient (placeholder)</value>
+  </data>
+  <data name="Stg114.Text" xml:space="preserve">
+    <value>Blur uses the cover's dominant color as a softened base; the gradient mode is a placeholder and currently falls back to solid.</value>
+  </data>
+  <data name="Stg122.Text" xml:space="preserve">
+    <value>Library</value>
+  </data>
+  <data name="Stg124.Text" xml:space="preserve">
+    <value>Music page view mode</value>
+  </data>
+  <data name="Stg126.Content" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="Stg127.Content" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Stg128.Content" xml:space="preserve">
+    <value>Small icons</value>
+  </data>
+  <data name="Stg129.Content" xml:space="preserve">
+    <value>Medium icons</value>
+  </data>
+  <data name="Stg130.Content" xml:space="preserve">
+    <value>Large icons</value>
+  </data>
+  <data name="Stg131.Content" xml:space="preserve">
+    <value>Tiles</value>
+  </data>
+  <data name="Stg132.Content" xml:space="preserve">
+    <value>Content</value>
+  </data>
+  <data name="Stg135.Text" xml:space="preserve">
+    <value>Grouping</value>
+  </data>
+  <data name="Stg137.Content" xml:space="preserve">
+    <value>No grouping</value>
+  </data>
+  <data name="Stg138.Content" xml:space="preserve">
+    <value>By album</value>
+  </data>
+  <data name="Stg139.Content" xml:space="preserve">
+    <value>By artist</value>
+  </data>
+  <data name="Stg140.Content" xml:space="preserve">
+    <value>Group by letter (A-Z)</value>
+  </data>
+  <data name="Stg141.Content" xml:space="preserve">
+    <value>Sort by date</value>
+  </data>
+  <data name="Stg142.Content" xml:space="preserve">
+    <value>Sort by size</value>
+  </data>
+  <data name="Stg151.Text" xml:space="preserve">
+    <value>Rescan library</value>
+  </data>
+  <data name="Stg152.Text" xml:space="preserve">
+    <value>Rescan the system music library, cloud downloads and custom folders.</value>
+  </data>
+  <data name="Stg160.Text" xml:space="preserve">
+    <value>Custom scan folders</value>
+  </data>
+  <data name="Stg161.Text" xml:space="preserve">
+    <value>Once authorized via the folder picker, that folder joins the library scan (paths outside the UWP sandbox need authorization).</value>
+  </data>
+  <data name="Stg163.Content" xml:space="preserve">
+    <value>Add folder…</value>
+  </data>
+  <data name="Stg186.Text" xml:space="preserve">
+    <value>Cloud</value>
+  </data>
+  <data name="Stg187.Text" xml:space="preserve">
+    <value>Default provider (initial selection on the Cloud page)</value>
+  </data>
+  <data name="Stg189.Content" xml:space="preserve">
+    <value>KuGou</value>
+  </data>
+  <data name="Stg190.Content" xml:space="preserve">
+    <value>NetEase</value>
+  </data>
+  <data name="CloudSearchAutoRestoreSwitch.Header" xml:space="preserve">
+    <value>Re-run last keyword when returning to Cloud</value>
+  </data>
+  <data name="Stg195.Text" xml:space="preserve">
+    <value>On: after a cloud search, returning to the page re-runs that keyword automatically (not added to history).</value>
+  </data>
+  <data name="CloudSearchRecordHistorySwitch.Header" xml:space="preserve">
+    <value>Keep search history</value>
+  </data>
+  <data name="Stg200.Text" xml:space="preserve">
+    <value>On: the last 10 keywords appear under the search bar, tap to re-run. Turning it off only hides the list, not the auto-restore above.</value>
+  </data>
+  <data name="ClearSearchHistoryBtn.Content" xml:space="preserve">
+    <value>Clear search history</value>
+  </data>
+  <data name="Stg208.Text" xml:space="preserve">
+    <value>KuGou account</value>
+  </data>
+  <data name="KuGouLoginBtn.Content" xml:space="preserve">
+    <value>Scan QR to sign in</value>
+  </data>
+  <data name="KuGouLogoutBtn.Content" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Stg219.Text" xml:space="preserve">
+    <value>Sign in with phone code</value>
+  </data>
+  <data name="KuGouPhone.PlaceholderText" xml:space="preserve">
+    <value>Phone number</value>
+  </data>
+  <data name="KuGouSendCodeBtn.Content" xml:space="preserve">
+    <value>Send code</value>
+  </data>
+  <data name="KuGouSmsCode.PlaceholderText" xml:space="preserve">
+    <value>Verification code</value>
+  </data>
+  <data name="KuGouSmsLoginBtn.Content" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Stg237.Text" xml:space="preserve">
+    <value>Sign in with account &amp; password</value>
+  </data>
+  <data name="KuGouUsername.PlaceholderText" xml:space="preserve">
+    <value>KuGou account</value>
+  </data>
+  <data name="KuGouPassword.PlaceholderText" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="KuGouPwdLoginBtn.Content" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Stg244.Text" xml:space="preserve">
+    <value>NetEase account</value>
+  </data>
+  <data name="NeteaseLoginBtn.Content" xml:space="preserve">
+    <value>Scan QR to sign in</value>
+  </data>
+  <data name="NeteaseLogoutBtn.Content" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Stg255.Text" xml:space="preserve">
+    <value>Sign in with phone code</value>
+  </data>
+  <data name="NeteasePhone.PlaceholderText" xml:space="preserve">
+    <value>Phone number</value>
+  </data>
+  <data name="NeteaseSendCodeBtn.Content" xml:space="preserve">
+    <value>Send code</value>
+  </data>
+  <data name="NeteaseSmsCode.PlaceholderText" xml:space="preserve">
+    <value>Verification code</value>
+  </data>
+  <data name="NeteaseSmsLoginBtn.Content" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Stg273.Text" xml:space="preserve">
+    <value>Sign in with account &amp; password</value>
+  </data>
+  <data name="NeteaseUsername.PlaceholderText" xml:space="preserve">
+    <value>Phone or email</value>
+  </data>
+  <data name="NeteasePassword.PlaceholderText" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="NeteasePwdLoginBtn.Content" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Stg284.Text" xml:space="preserve">
+    <value>Diagnostics</value>
+  </data>
+  <data name="Stg285.Text" xml:space="preserve">
+    <value>Show the latest app log (including crash info); copy it when reporting an issue.</value>
+  </data>
+  <data name="Stg286.Content" xml:space="preserve">
+    <value>View recent log</value>
+  </data>
+  <data name="Stg293.Text" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="Stg294.Text" xml:space="preserve">
+    <value>Acrylic requires Settings → Personalization → Colors → Transparency effects; with it off, the app falls back to solid color.</value>
+  </data>
+  <data name="AcrylicSwitch.Header" xml:space="preserve">
+    <value>UI acrylic</value>
+  </data>
+  <data name="Stg298.Text" xml:space="preserve">
+    <value>Window backdrop, title bar, in-app cards and the player bar share the same acrylic material.</value>
+  </data>
+  <data name="LyricsAcrylicSwitch.Header" xml:space="preserve">
+    <value>Lyrics page acrylic</value>
+  </data>
+  <data name="Stg302.Text" xml:space="preserve">
+    <value>Lyrics page has its own switch; when off it falls back to cover blur / solid background.</value>
+  </data>
+  <data name="Stg305.Text" xml:space="preserve">
+    <value>App theme</value>
+  </data>
+  <data name="Stg308.Content" xml:space="preserve">
+    <value>Follow system theme</value>
+  </data>
+  <data name="Stg309.Content" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Stg310.Content" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Stg312.Text" xml:space="preserve">
+    <value>Controls the light/dark appearance of text, controls and system flyouts.</value>
+  </data>
+  <data name="Stg315.Text" xml:space="preserve">
+    <value>Acrylic palette</value>
+  </data>
+  <data name="Stg318.Content" xml:space="preserve">
+    <value>Follow system theme</value>
+  </data>
+  <data name="Stg319.Content" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Stg320.Content" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Stg322.Text" xml:space="preserve">
+    <value>Light and dark keep separate values; with “Follow system”, the sliders adjust the currently active set.</value>
+  </data>
+  <data name="Stg325.Text" xml:space="preserve">
+    <value>Tint layer opacity</value>
+  </data>
+  <data name="Stg330.Text" xml:space="preserve">
+    <value>Luminosity layer opacity</value>
+  </data>
+  <data name="Stg334.Text" xml:space="preserve">
+    <value>Lower values mean more transparency; changes apply instantly, no restart needed.</value>
+  </data>
+  <data name="Stg342.Text" xml:space="preserve">
+    <value>Start tile</value>
+  </data>
+  <data name="Stg343.Text" xml:space="preserve">
+    <value>The tile fills with the current cover, dims the bottom with a gradient, then overlays the title (bold) and artist (light) — laid out separately for medium, wide and large.</value>
+  </data>
+  <data name="TileNowPlayingSwitch.Header" xml:space="preserve">
+    <value>Show now playing on tile</value>
+  </data>
+  <data name="Stg347.Text" xml:space="preserve">
+    <value>When off, the tile returns to the static brand image and no track is pushed.</value>
+  </data>
+  <data name="TileRefreshBtn.Content" xml:space="preserve">
+    <value>Refresh tile now</value>
+  </data>
+  <data name="LangSectionTitle.Text" xml:space="preserve">
+    <value>Display language</value>
+  </data>
+  <data name="LangSectionHint.Text" xml:space="preserve">
+    <value>Restart the app after switching; “Follow system” uses the system language.</value>
+  </data>
+  <data name="LanguageCombo.Header" xml:space="preserve">
+    <value>Display language</value>
+  </data>
+  <data name="Stg372.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Stg374.Text" xml:space="preserve">
+    <value>© 2026 Yzeeen. This application is open source under the GNU GPL v3.0 (or later) and its source code is available; bundled open-source components follow their respective licenses (see list below).</value>
+  </data>
+  <data name="Stg376.Text" xml:space="preserve">
+    <value>Native UWP Windows.Media.Playback.MediaPlayer engine · local + online playback</value>
+  </data>
+  <data name="Stg378.Text" xml:space="preserve">
+    <value>System tray, global media hotkeys and writing covers back into tags are not possible in the UWP sandbox.</value>
+  </data>
+  <data name="Stg386.Text" xml:space="preserve">
+    <value>Open Source Licenses</value>
+  </data>
+  <data name="Stg387.Text" xml:space="preserve">
+    <value>The app is a native UWP implementation with no third-party UI or media components; below are bundled runtime components and build-time tools.</value>
+  </data>
+  <data name="Mu251.Text" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="Mu254.Text" xml:space="preserve">
+    <value>Add cover</value>
+  </data>
+  <data name="Mu257.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Mu260.Text" xml:space="preserve">
+    <value>Add to playlist</value>
+  </data>
+  <data name="Mu263.Text" xml:space="preserve">
+    <value>Add to queue end</value>
+  </data>
+  <data name="Mu266.Text" xml:space="preserve">
+    <value>Play next</value>
+  </data>
+  <data name="PageTitle.Text" xml:space="preserve">
+    <value>Library</value>
+  </data>
+  <data name="SubtitleText.Text" xml:space="preserve">
+    <value>Scanning…</value>
+  </data>
+  <data name="Mu297.Content" xml:space="preserve">
+    <value>No grouping</value>
+  </data>
+  <data name="Mu298.Content" xml:space="preserve">
+    <value>By album</value>
+  </data>
+  <data name="Mu299.Content" xml:space="preserve">
+    <value>By artist</value>
+  </data>
+  <data name="Mu300.Content" xml:space="preserve">
+    <value>Group by letter (A-Z)</value>
+  </data>
+  <data name="Mu301.Content" xml:space="preserve">
+    <value>Sort by date</value>
+  </data>
+  <data name="Mu302.Content" xml:space="preserve">
+    <value>Sort by size</value>
+  </data>
+  <data name="Mu306.Content" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="Mu307.Content" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Mu308.Content" xml:space="preserve">
+    <value>Small icons</value>
+  </data>
+  <data name="Mu309.Content" xml:space="preserve">
+    <value>Medium icons</value>
+  </data>
+  <data name="Mu310.Content" xml:space="preserve">
+    <value>Large icons</value>
+  </data>
+  <data name="Mu311.Content" xml:space="preserve">
+    <value>Tiles</value>
+  </data>
+  <data name="Mu312.Content" xml:space="preserve">
+    <value>Content</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Search title / artist / album</value>
+  </data>
+  <data name="Cl18.Text" xml:space="preserve">
+    <value>Cloud</value>
+  </data>
+  <data name="Cl19.Text" xml:space="preserve">
+    <value>KuGou Concept (direct C# calls) and NetEase: online search, sign-in and playback</value>
+  </data>
+  <data name="LoginButton.Content" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="SearchBox_2.PlaceholderText" xml:space="preserve">
+    <value>Search songs (KuGou / NetEase)</value>
+  </data>
+  <data name="Cl36.Content" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Cl37.Content" xml:space="preserve">
+    <value>Hot</value>
+  </data>
+  <data name="Cl41.Text" xml:space="preserve">
+    <value>Recent searches</value>
+  </data>
+  <data name="Cl59.Content" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="Cl103.Content" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="Cl113.Text" xml:space="preserve">
+    <value>Search a song, or tap Hot to start</value>
+  </data>
+  <data name="Cl114.Text" xml:space="preserve">
+    <value>Online playback resolves a URL then uses the same PlaybackRequest.FromRemote path; unsigned-in users can play free tracks, signing in unlocks licensed/VIP ones.</value>
+  </data>
+  <data name="Vi12.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Vi15.Text" xml:space="preserve">
+    <value>Add to playlist</value>
+  </data>
+  <data name="Vi18.Text" xml:space="preserve">
+    <value>Add to queue end</value>
+  </data>
+  <data name="Vi21.Text" xml:space="preserve">
+    <value>Play next</value>
+  </data>
+  <data name="PageTitle_2.Text" xml:space="preserve">
+    <value>Video library</value>
+  </data>
+  <data name="SubtitleText_2.Text" xml:space="preserve">
+    <value>Scanning…</value>
+  </data>
+  <data name="CloudLyricsButtonText.Text" xml:space="preserve">
+    <value>Fetch online lyrics</value>
+  </data>
+  <data name="Pl18.Text" xml:space="preserve">
+    <value>Playlists</value>
+  </data>
+  <data name="Pl32.Text" xml:space="preserve">
+    <value>New playlist</value>
+  </data>
+  <data name="Pl73.Text" xml:space="preserve">
+    <value>No playlists yet — create one at the top left</value>
+  </data>
+  <data name="Pl98.Text" xml:space="preserve">
+    <value>Save name</value>
+  </data>
+  <data name="Pl107.Text" xml:space="preserve">
+    <value>Play all</value>
+  </data>
+  <data name="Pl115.Text" xml:space="preserve">
+    <value>Edit tracks</value>
+  </data>
+  <data name="Pl123.Text" xml:space="preserve">
+    <value>Delete playlist</value>
+  </data>
+  <data name="Pl157.Text" xml:space="preserve">
+    <value>This playlist is empty — use Edit tracks to add songs</value>
+  </data>
+  <data name="Pl172.Text" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="AddEmpty.Text" xml:space="preserve">
+    <value>No audio in the library</value>
+  </data>
+  <data name="Qu18.Text" xml:space="preserve">
+    <value>Play queue</value>
+  </data>
+  <data name="CountText.Text" xml:space="preserve">
+    <value>Queue is empty</value>
+  </data>
+  <data name="RemoveButton.Content" xml:space="preserve">
+    <value>Remove current</value>
+  </data>
+  <data name="ClearButton.Content" xml:space="preserve">
+    <value>Clear queue</value>
+  </data>
+  <data name="Qu30.Text" xml:space="preserve">
+    <value>Queue is empty — pick a song in the library</value>
+  </data>
+  <data name="Bar108.Text" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="CsStg54" xml:space="preserve">
+    <value>Windows · UWP native playback</value>
+  </data>
+  <data name="CsStg108" xml:space="preserve">
+    <value>Follow system</value>
+  </data>
+  <data name="CsStg109" xml:space="preserve">
+    <value>Chinese (Simplified)</value>
+  </data>
+  <data name="CsStg113" xml:space="preserve">
+    <value>Japanese</value>
+  </data>
+  <data name="CsStg154" xml:space="preserve">
+    <value>Saved as “{0}”. Restart the app to apply. Current language: {1}</value>
+  </data>
+  <data name="CsStg155" xml:space="preserve">
+    <value>Current language: {0} (matches the setting, no restart needed)</value>
+  </data>
+  <data name="CsStg162" xml:space="preserve">
+    <value>Follow system</value>
+  </data>
+  <data name="CsTone.Light" xml:space="preserve">
+    <value>light</value>
+  </data>
+  <data name="CsTone.Dark" xml:space="preserve">
+    <value>dark</value>
+  </data>
+  <data name="CsStg174" xml:space="preserve">
+    <value>Managed runtime providing C#, the base class library, and threading/async scheduling.</value>
+  </data>
+  <data name="CsStg182" xml:space="preserve">
+    <value>Interop projection layer for calling WinRT APIs from C# (WinRT.Runtime.dll is shipped with the app).</value>
+  </data>
+  <data name="CsStg190" xml:space="preserve">
+    <value>.NET projection of the Windows SDK, generated by CsWinRT (Microsoft.Windows.SDK.NET.dll).</value>
+  </data>
+  <data name="CsStg196" xml:space="preserve">
+    <value>Microsoft (distributed with the Windows SDK)</value>
+  </data>
+  <data name="CsStg198" xml:space="preserve">
+    <value>Managed projection of UWP XAML for pages and controls (Microsoft.Windows.UI.Xaml.dll).</value>
+  </data>
+  <data name="CsStg206" xml:space="preserve">
+    <value>Build-time Windows SDK tools (MakeAppx, SignTool, etc.); not shipped in the app.</value>
+  </data>
+  <data name="CsStg214" xml:space="preserve">
+    <value>Build-time MSIX packaging toolchain; not shipped in the app.</value>
+  </data>
+  <data name="CsStg281" xml:space="preserve">
+    <value>Restart required</value>
+  </data>
+  <data name="CsStg282" xml:space="preserve">
+    <value>Acrylic appearance saved. Loaded cards, the playback bar and the title bar need an app restart to refresh fully.</value>
+  </data>
+  <data name="CsStg283" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsStg314" xml:space="preserve">
+    <value>Tile now: static brand image</value>
+  </data>
+  <data name="CsStg319" xml:space="preserve">
+    <value>Enabled; nothing is playing (the tile keeps the brand image)</value>
+  </data>
+  <data name="CsStg320" xml:space="preserve">
+    <value>Pushed: {0}</value>
+  </data>
+  <data name="CsStg356" xml:space="preserve">
+    <value>Now {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg389" xml:space="preserve">
+    <value>Now {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg390" xml:space="preserve">
+    <value>Now {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg440" xml:space="preserve">
+    <value>Scanning…</value>
+  </data>
+  <data name="CsStg449" xml:space="preserve">
+    <value>Scan failed</value>
+  </data>
+  <data name="CsStg452" xml:space="preserve">
+    <value>Scan complete: {0} songs, {1} videos</value>
+  </data>
+  <data name="CsStg525" xml:space="preserve">
+    <value>Auto re-search: on</value>
+  </data>
+  <data name="CsStg526" xml:space="preserve">
+    <value>History list: on ({0} entries)</value>
+  </data>
+  <data name="CsStg528" xml:space="preserve">
+    <value>Both off: search traces are no longer saved</value>
+  </data>
+  <data name="CsStg537" xml:space="preserve">
+    <value>Signed in (userid={0})</value>
+  </data>
+  <data name="CsStg538" xml:space="preserve">
+    <value>Not signed in. Sign in to play licensed / VIP tracks.</value>
+  </data>
+  <data name="CsStg540" xml:space="preserve">
+    <value>Scan again</value>
+  </data>
+  <data name="CsStg544" xml:space="preserve">
+    <value>Signed in (userid={0})</value>
+  </data>
+  <data name="CsStg545" xml:space="preserve">
+    <value>Signed in: {0}</value>
+  </data>
+  <data name="CsStg546" xml:space="preserve">
+    <value>Not signed in. Sign in to play licensed / VIP tracks.</value>
+  </data>
+  <data name="CsStg548" xml:space="preserve">
+    <value>Scan again</value>
+  </data>
+  <data name="CsStg564" xml:space="preserve">
+    <value>KuGou</value>
+  </data>
+  <data name="CsStg580" xml:space="preserve">
+    <value>Failed to get the QR code. Check your network.</value>
+  </data>
+  <data name="CsStg587" xml:space="preserve">
+    <value>Scan the QR code with your phone to sign in</value>
+  </data>
+  <data name="CsStg595" xml:space="preserve">
+    <value>{0} QR sign-in</value>
+  </data>
+  <data name="CsStg597" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="CsStg608" xml:space="preserve">
+    <value>Signed in ({0})</value>
+  </data>
+  <data name="CsStg615" xml:space="preserve">
+    <value>Signed in: {0}</value>
+  </data>
+  <data name="CsStg620" xml:space="preserve">
+    <value>Network error. Try again later.</value>
+  </data>
+  <data name="CsStg671" xml:space="preserve">
+    <value>Enter a valid phone number</value>
+  </data>
+  <data name="CsStg673" xml:space="preserve">
+    <value>Sending the verification code…</value>
+  </data>
+  <data name="CsStg686" xml:space="preserve">
+    <value>Signing in…</value>
+  </data>
+  <data name="CsStg701" xml:space="preserve">
+    <value>Signing in…</value>
+  </data>
+  <data name="CsStg712" xml:space="preserve">
+    <value>Enter a valid phone number</value>
+  </data>
+  <data name="CsStg714" xml:space="preserve">
+    <value>Sending the verification code…</value>
+  </data>
+  <data name="CsStg727" xml:space="preserve">
+    <value>Signing in…</value>
+  </data>
+  <data name="CsStg742" xml:space="preserve">
+    <value>Signing in…</value>
+  </data>
+  <data name="CsStg764" xml:space="preserve">
+    <value>Copy all</value>
+  </data>
+  <data name="CsStg772" xml:space="preserve">
+    <value>Copied</value>
+  </data>
+  <data name="CsStg779" xml:space="preserve">
+    <value>Recent log ({0} entries)</value>
+  </data>
+  <data name="CsStg781" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="CsMu163" xml:space="preserve">
+    <value>{0} tracks</value>
+  </data>
+  <data name="CsMu175" xml:space="preserve">
+    <value>Scanning…</value>
+  </data>
+  <data name="CsMu187" xml:space="preserve">
+    <value>No music</value>
+  </data>
+  <data name="CsMu188" xml:space="preserve">
+    <value>The system music library has no audio</value>
+  </data>
+  <data name="CsMu345" xml:space="preserve">
+    <value>Unknown album</value>
+  </data>
+  <data name="CsMu346" xml:space="preserve">
+    <value>Unknown artist</value>
+  </data>
+  <data name="CsMu386" xml:space="preserve">
+    <value>Unknown album</value>
+  </data>
+  <data name="CsMu387" xml:space="preserve">
+    <value>Unknown artist</value>
+  </data>
+  <data name="CsMu824" xml:space="preserve">
+    <value>New file name (without extension)</value>
+  </data>
+  <data name="CsMu829" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="CsMu831" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="CsMu832" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CsMu843" xml:space="preserve">
+    <value>The file name cannot contain these characters.</value>
+  </data>
+  <data name="CsMu880" xml:space="preserve">
+    <value>Rename failed: </value>
+  </data>
+  <data name="CsMu905" xml:space="preserve">
+    <value>Failed to read the image: </value>
+  </data>
+  <data name="CsMu910" xml:space="preserve">
+    <value>This image is empty.</value>
+  </data>
+  <data name="CsMu915" xml:space="preserve">
+    <value>The image exceeds 8 MB. Pick a smaller one.</value>
+  </data>
+  <data name="CsMu923" xml:space="preserve">
+    <value>Failed to read the audio: </value>
+  </data>
+  <data name="CsMu931" xml:space="preserve">
+    <value>Cover writing is only supported for MP3 and FLAC (M4A/WMA/APE need container parsers).</value>
+  </data>
+  <data name="CsMu941" xml:space="preserve">
+    <value>Write failed (the file may be playing or locked): </value>
+  </data>
+  <data name="CsMu976" xml:space="preserve">
+    <value>Notice</value>
+  </data>
+  <data name="CsMu978" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsMu991" xml:space="preserve">
+    <value>Delete song</value>
+  </data>
+  <data name="CsMu992" xml:space="preserve">
+    <value>Delete “{0}”? (Inside the UWP sandbox this is permanent and skips the Recycle Bin.)</value>
+  </data>
+  <data name="CsMu993" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="CsMu994" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CsCl63" xml:space="preserve">
+    <value>No cloud service available</value>
+  </data>
+  <data name="CsCl92" xml:space="preserve">
+    <value>Search history cleared</value>
+  </data>
+  <data name="CsCl129" xml:space="preserve">
+    <value>Signed in</value>
+  </data>
+  <data name="CsCl136" xml:space="preserve">
+    <value>Loading trending…</value>
+  </data>
+  <data name="CsCl144" xml:space="preserve">
+    <value>Failed to load trending</value>
+  </data>
+  <data name="CsCl178" xml:space="preserve">
+    <value>Select a cloud provider first</value>
+  </data>
+  <data name="CsCl186" xml:space="preserve">
+    <value>The input contained invalid characters; ignored</value>
+  </data>
+  <data name="CsCl189" xml:space="preserve">
+    <value>Searching: {0}…</value>
+  </data>
+  <data name="CsCl202" xml:space="preserve">
+    <value>Search failed. Try again later.</value>
+  </data>
+  <data name="CsCl221" xml:space="preserve">
+    <value>No results</value>
+  </data>
+  <data name="CsCl222" xml:space="preserve">
+    <value>{0} songs</value>
+  </data>
+  <data name="CsCl229" xml:space="preserve">
+    <value>Resolving the playback URL: {0}…</value>
+  </data>
+  <data name="CsCl235" xml:space="preserve">
+    <value>This track cannot be played (sign-in or licensing may be required)</value>
+  </data>
+  <data name="CsCl244" xml:space="preserve">
+    <value>Playing: {0}</value>
+  </data>
+  <data name="CsCl248" xml:space="preserve">
+    <value>Failed to resolve the playback URL</value>
+  </data>
+  <data name="CsCl260" xml:space="preserve">
+    <value>Downloading: {0}…</value>
+  </data>
+  <data name="CsCl265" xml:space="preserve">
+    <value>Download failed: {0} (sign-in or licensing may be required)</value>
+  </data>
+  <data name="CsCl266" xml:space="preserve">
+    <value>Downloaded: {0} → {1}</value>
+  </data>
+  <data name="CsCl270" xml:space="preserve">
+    <value>Download failed: {0}</value>
+  </data>
+  <data name="CsCl296" xml:space="preserve">
+    <value>Select a cloud provider first</value>
+  </data>
+  <data name="CsCl302" xml:space="preserve">
+    <value>Failed to get the QR code. Check your network.</value>
+  </data>
+  <data name="CsCl327" xml:space="preserve">
+    <value>Scan the QR code with your phone to sign in</value>
+  </data>
+  <data name="CsCl335" xml:space="preserve">
+    <value>{0} QR sign-in</value>
+  </data>
+  <data name="CsCl337" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="CsCl347" xml:space="preserve">
+    <value>Signed in ({0})</value>
+  </data>
+  <data name="CsCl379" xml:space="preserve">
+    <value>No provider selected</value>
+  </data>
+  <data name="CsLy122" xml:space="preserve">
+    <value>Lyrics saved next to the song: {0}</value>
+  </data>
+  <data name="CsLy123" xml:space="preserve">
+    <value>Could not write next to the song; lyrics cached locally ({0})</value>
+  </data>
+  <data name="CsLy247" xml:space="preserve">
+    <value>Nothing playing</value>
+  </data>
+  <data name="CsLy265" xml:space="preserve">
+    <value>No lyrics found</value>
+  </data>
+  <data name="CsLy267" xml:space="preserve">
+    <value>Use “Get online lyrics” (top right) to fetch lyrics from the cloud</value>
+  </data>
+  <data name="CsLy268" xml:space="preserve">
+    <value>Place a same-named .lrc next to the song, or use “Get online lyrics” (top right)</value>
+  </data>
+  <data name="CsLy272" xml:space="preserve">
+    <value>Failed to read lyrics</value>
+  </data>
+  <data name="CsLy521" xml:space="preserve">
+    <value>Online lyrics</value>
+  </data>
+  <data name="CsLy526" xml:space="preserve">
+    <value>Fetching…</value>
+  </data>
+  <data name="CsLy538" xml:space="preserve">
+    <value>Online lyrics</value>
+  </data>
+  <data name="CsLy539" xml:space="preserve">
+    <value>No online lyrics are available for this song.</value>
+  </data>
+  <data name="CsLy540" xml:space="preserve">
+    <value>No matching online lyrics; try another lyrics source in Settings.</value>
+  </data>
+  <data name="CsLy545" xml:space="preserve">
+    <value>Online lyrics</value>
+  </data>
+  <data name="CsLy549" xml:space="preserve">
+    <value>Get online lyrics</value>
+  </data>
+  <data name="CsLy562" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsVi136" xml:space="preserve">
+    <value>Scanning the video library…</value>
+  </data>
+  <data name="CsVi148" xml:space="preserve">
+    <value>No videos</value>
+  </data>
+  <data name="CsVi149" xml:space="preserve">
+    <value>The system video library has no videos</value>
+  </data>
+  <data name="CsVi154" xml:space="preserve">
+    <value>{0} videos</value>
+  </data>
+  <data name="CsVi244" xml:space="preserve">
+    <value>Delete video</value>
+  </data>
+  <data name="CsVi245" xml:space="preserve">
+    <value>Delete “{0}”? (Inside the UWP sandbox this is permanent and skips the Recycle Bin.)</value>
+  </data>
+  <data name="CsVi246" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="CsVi247" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CsPl47" xml:space="preserve">
+    <value>No playlists</value>
+  </data>
+  <data name="CsPl48" xml:space="preserve">
+    <value>{0} playlists</value>
+  </data>
+  <data name="CsPl65" xml:space="preserve">
+    <value>{0} songs</value>
+  </data>
+  <data name="CsPl76" xml:space="preserve">
+    <value>Edit songs — {0}</value>
+  </data>
+  <data name="CsPl101" xml:space="preserve">
+    <value>{0} songs in the library; check to add (uncheck to remove)</value>
+  </data>
+  <data name="CsPl112" xml:space="preserve">
+    <value>Playlist {0}</value>
+  </data>
+  <data name="CsBar165" xml:space="preserve">
+    <value>Not playing</value>
+  </data>
+  <data name="CsBar325" xml:space="preserve">
+    <value>Shuffle</value>
+  </data>
+  <data name="CsBar326" xml:space="preserve">
+    <value>Repeat one</value>
+  </data>
+  <data name="CsBar327" xml:space="preserve">
+    <value>Repeat all</value>
+  </data>
+  <data name="CsBar328" xml:space="preserve">
+    <value>Play in order (repeat off)</value>
+  </data>
+  <data name="CsQu58b" xml:space="preserve">
+    <value>The queue is empty</value>
+  </data>
+  <data name="CsStg.NeedPwd" xml:space="preserve">
+    <value>Enter the account and password</value>
+  </data>
+  <data name="CsStg.NoLog" xml:space="preserve">
+    <value>No log entries.</value>
+  </data>
+  <data name="CsStg.NeedCode" xml:space="preserve">
+    <value>Enter the phone number and code</value>
+  </data>
+  <data name="CsSvc.NetErr" xml:space="preserve">
+    <value>Network error</value>
+  </data>
+  <data name="CsSvc.NoLoginInfo" xml:space="preserve">
+    <value>No login info returned; try again</value>
+  </data>
+  <data name="CsSvc.LoginOk" xml:space="preserve">
+    <value>Signed in</value>
+  </data>
+  <data name="CsSvc.QrExpired" xml:space="preserve">
+    <value>The QR code has expired. Refresh it.</value>
+  </data>
+  <data name="CsSvc.WaitScan" xml:space="preserve">
+    <value>Waiting for the scan…</value>
+  </data>
+  <data name="CsSvc.ScanConfirm" xml:space="preserve">
+    <value>Scanned. Confirm on your phone.</value>
+  </data>
+  <data name="CsSvc.ScanSuccess" xml:space="preserve">
+    <value>Scan succeeded; signing in…</value>
+  </data>
+  <data name="CsSvc.SmsSendFail" xml:space="preserve">
+    <value>Network error; the code could not be sent</value>
+  </data>
+  <data name="CsSvc.SmsSent" xml:space="preserve">
+    <value>Verification code sent</value>
+  </data>
+  <data name="CsSvc.SendFail" xml:space="preserve">
+    <value>Sending failed</value>
+  </data>
+  <data name="CsSvc.NoCookie" xml:space="preserve">
+    <value>No login cookie returned; try again</value>
+  </data>
+  <data name="CsSvc.UnknownSong" xml:space="preserve">
+    <value>Unknown song</value>
+  </data>
+  <data name="CsSvc.UnknownTrack" xml:space="preserve">
+    <value>Unknown track</value>
+  </data>
+  <data name="CsSvc.UnknownArtist" xml:space="preserve">
+    <value>Unknown artist</value>
+  </data>
+  <data name="CsSvc.LoginFailCode" xml:space="preserve">
+    <value>Sign-in failed (code={0})</value>
+  </data>
+  <data name="CsSvc.LoginOkUid" xml:space="preserve">
+    <value>{0} signed in, userid={1}</value>
+  </data>
+  <data name="CsSvc.LoginOkNick" xml:space="preserve">
+    <value>{0} signed in: {1}</value>
+  </data>
+  <data name="Sh70.Content" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Sh67.Content" xml:space="preserve">
+    <value>Playback Stats</value>
+  </data>
+  <data name="Sa51.Text" xml:space="preserve">
+    <value>Playback Stats</value>
+  </data>
+  <data name="Sa54.Content" xml:space="preserve">
+    <value>By play count</value>
+  </data>
+  <data name="Sa55.Content" xml:space="preserve">
+    <value>By song name (A-Z)</value>
+  </data>
+  <data name="Sa56.Content" xml:space="preserve">
+    <value>By total play time</value>
+  </data>
+  <data name="Sa62.Text" xml:space="preserve">
+    <value>No playback records yet</value>
+  </data>
+  <data name="CsSt91" xml:space="preserve">
+    <value>Clear stats</value>
+  </data>
+  <data name="CsSt92" xml:space="preserve">
+    <value>Unknown track</value>
+  </data>
+  <data name="CsSt93" xml:space="preserve">
+    <value>{0} plays</value>
+  </data>
+  <data name="CsSt94" xml:space="preserve">
+    <value>{0} songs · {1} plays · {2}</value>
+  </data>
+  <data name="CsSt95" xml:space="preserve">
+    <value>No records</value>
+  </data>
+  <data name="CsSt96" xml:space="preserve">
+    <value>Clear playback stats</value>
+  </data>
+  <data name="CsSt97" xml:space="preserve">
+    <value>All play counts and durations will be deleted permanently.</value>
+  </data>
+  <data name="CsSt98" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="CsSt99" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CsSt100" xml:space="preserve">
+    <value>Restart required</value>
+  </data>
+  <data name="CsSt101" xml:space="preserve">
+    <value>The interface language loads at startup and changes only after a restart.</value>
+  </data>
+  <data name="CsSt102" xml:space="preserve">
+    <value>Restart now</value>
+  </data>
+  <data name="CsSt103" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="Sd01.Text" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Sd02.Text" xml:space="preserve">
+    <value>Play count</value>
+  </data>
+  <data name="Sd03.Text" xml:space="preserve">
+    <value>Total listening time</value>
+  </data>
+  <data name="Sd04.Text" xml:space="preserve">
+    <value>Average per play</value>
+  </data>
+  <data name="Sd05.Text" xml:space="preserve">
+    <value>First played</value>
+  </data>
+  <data name="Sd06.Text" xml:space="preserve">
+    <value>Last played</value>
+  </data>
+  <data name="StgAud.Content" xml:space="preserve">
+    <value>Audius</value>
+  </data>
+  <data name="CsClAudNoLogin" xml:space="preserve">
+    <value>Audius needs no sign-in - just search or tap Trending</value>
+  </data>
+  <data name="CsClAudNone" xml:space="preserve">
+    <value>No sign-in</value>
+  </data>
+  <data name="CsCm1" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="CsCm2" xml:space="preserve">
+    <value>Nothing playing</value>
+  </data>
+  <data name="CsCm3" xml:space="preserve">
+    <value>KuGou comments are not supported yet</value>
+  </data>
+  <data name="CsCm4" xml:space="preserve">
+    <value>Local or unsupported source</value>
+  </data>
+  <data name="CsCm5" xml:space="preserve">
+    <value>Loading comments...</value>
+  </data>
+  <data name="CsCm6" xml:space="preserve">
+    <value>Failed to load comments, try again later</value>
+  </data>
+  <data name="CsCm7" xml:space="preserve">
+    <value>No comments yet</value>
+  </data>
+  <data name="CsCm8" xml:space="preserve">
+    <value>Failed to send, try again later</value>
+  </data>
+  <data name="CsCmRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="CsCmLoginHint" xml:space="preserve">
+    <value>Sign in to Netease to comment</value>
+  </data>
+  <data name="CsCmSend" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="CsCmPlaceholder" xml:space="preserve">
+    <value>Write a comment...</value>
+  </data>
+  <data name="CommentToggleText.Text" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="CommentsRefreshButton.Content" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="CommentSendButton.Content" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="CommentBox.PlaceholderText" xml:space="preserve">
+    <value>Write a comment...</value>
+  </data>
+  <data name="Cf01.Text" xml:space="preserve">
+    <value>Cloud favorites</value>
+  </data>
+  <data name="Cf03.Content" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Cf07.Text" xml:space="preserve">
+    <value>Nothing saved yet - like a song on the lyrics page</value>
+  </data>
+  <data name="Cf10" xml:space="preserve">
+    <value>Sign in to Netease first</value>
+  </data>
+  <data name="Cf11" xml:space="preserve">
+    <value>Loading cloud favorites...</value>
+  </data>
+  <data name="Cf12" xml:space="preserve">
+    <value>{0} songs</value>
+  </data>
+  <data name="Cf13" xml:space="preserve">
+    <value>No favorites</value>
+  </data>
+  <data name="Cf14" xml:space="preserve">
+    <value>Load failed, try again later</value>
+  </data>
+  <data name="Cf20" xml:space="preserve">
+    <value>Resolving stream: {0}...</value>
+  </data>
+  <data name="Cf21" xml:space="preserve">
+    <value>This track cannot be played (login or licensing)</value>
+  </data>
+  <data name="Cf22" xml:space="preserve">
+    <value>Playing: {0}</value>
+  </data>
+  <data name="Cf23" xml:space="preserve">
+    <value>Failed to resolve stream</value>
+  </data>
+  <data name="CsCm10" xml:space="preserve">
+    <value>Like</value>
+  </data>
+  <data name="CsCm9" xml:space="preserve">
+    <value>Liked</value>
+  </data>
+  <data name="Sh68.Content" xml:space="preserve">
+    <value>Cloud favorites</value>
+  </data>
+  <data name="Cf30.Content" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Cf31.Content" xml:space="preserve">
+    <value>Netease</value>
+  </data>
+  <data name="Cf32.Content" xml:space="preserve">
+    <value>Kugou</value>
+  </data>
+  <data name="Cf33" xml:space="preserve">
+    <value>Netease Music</value>
+  </data>
+  <data name="Cf34" xml:space="preserve">
+    <value>Kugou favorites not available yet</value>
+  </data>
+  <data name="VideoBackdropSwitch.Header" xml:space="preserve">
+    <value>Video background</value>
+  </data>
+  <data name="VideoBackdropPickButton.Content" xml:space="preserve">
+    <value>Choose video…</value>
+  </data>
+  <data name="VideoBackdropOpacityHeader.Text" xml:space="preserve">
+    <value>Video opacity</value>
+  </data>
+  <data name="CsStgVb3" xml:space="preserve">
+    <value>{0:0}% now</value>
+  </data>
+  <data name="CsStgVb4" xml:space="preserve">
+    <value>No video selected</value>
+  </data>
+  <data name="CsStgVb5" xml:space="preserve">
+    <value>Pick a video file first</value>
+  </data>
+  <data name="SpectrumSwitch.Header" xml:space="preserve">
+    <value>Audio spectrum</value>
+  </data>
+  <data name="SpectrumStyleHeader.Text" xml:space="preserve">
+    <value>Spectrum style</value>
+  </data>
+  <data name="SpectrumStyleBars.Content" xml:space="preserve">
+    <value>Bars</value>
+  </data>
+  <data name="SpectrumStyleThin.Content" xml:space="preserve">
+    <value>Thin</value>
+  </data>
+  <data name="SpectrumStyleMirror.Content" xml:space="preserve">
+    <value>Mirror</value>
+  </data>
+  <data name="SpectrumColorButton.Content" xml:space="preserve">
+    <value>Spectrum color</value>
+  </data>
+  <data name="SpectrumColorAccent" xml:space="preserve">
+    <value>Follow accent color</value>
+  </data>
+  <data name="SpectrumHeightHeader.Text" xml:space="preserve">
+    <value>Spectrum height</value>
+  </data>
+  <data name="CloudQualityHeader.Text" xml:space="preserve">
+    <value>Audio quality</value>
+  </data>
+  <data name="CloudQualityAuto.Content" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="CloudQualityStd.Content" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="CloudQualityHigh.Content" xml:space="preserve">
+    <value>High</value>
+  </data>
+  <data name="CloudQualityLossless.Content" xml:space="preserve">
+    <value>Lossless</value>
+  </data>
+  <data name="CloudLoginAction" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="StlBkDoImport" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="StlBkImport" xml:space="preserve">
+    <value>Restore playlists</value>
+  </data>
+  <data name="StlBkExport" xml:space="preserve">
+    <value>Back up playlists</value>
+  </data>
+  <data name="StlBkEmptyTitle" xml:space="preserve">
+    <value>Nothing to back up</value>
+  </data>
+  <data name="StlBkImported" xml:space="preserve">
+    <value>Imported {0} playlist(s), skipped {1} duplicate(s).</value>
+  </data>
+  <data name="StlBkDone" xml:space="preserve">
+    <value>Exported {0} playlist(s).</value>
+  </data>
+  <data name="StlBkEmpty" xml:space="preserve">
+    <value>You have no custom playlists yet.</value>
+  </data>
+  <data name="StlBkOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="StlBkFailTitle" xml:space="preserve">
+    <value>Operation failed</value>
+  </data>
+  <data name="StlBkConfirm" xml:space="preserve">
+    <value>Playlists are merged by ID; existing ones are skipped and never overwritten.</value>
+  </data>
+  <data name="StlBkFail" xml:space="preserve">
+    <value>Operation failed: {0}</value>
+  </data>
+  <data name="StlBkDoneTitle" xml:space="preserve">
+    <value>Backup complete</value>
+  </data>
+  <data name="CsVi248" xml:space="preserve">
+    <value>Can't play</value>
+  </data>
+  <data name="CsVi249" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="CsVi250" xml:space="preserve">
+    <value>This video could not be opened. The file may be damaged or in an unsupported format.</value>
+  </data>
+  <data name="CsVi251" xml:space="preserve">
+    <value>The player engine failed to initialize. Reopen the app and try again.</value>
+  </data>
+  <data name="Sh80.Content" xml:space="preserve">
+    <value>Equalizer</value>
+  </data>
+  <data name="EqTitle.Text" xml:space="preserve">
+    <value>Equalizer</value>
+  </data>
+  <data name="EqSubtitle.Text" xml:space="preserve">
+    <value>31-band 1/3-octave equalizer, applies to local audio files only</value>
+  </data>
+  <data name="EqPresetLabel.Text" xml:space="preserve">
+    <value>Preset</value>
+  </data>
+  <data name="EqHint.Text" xml:space="preserve">
+    <value>The equalizer only affects local audio files; online songs (KuGou/NetEase) and videos still use system decoding and are unaffected. Background playback behaviour when enabled depends on AudioGraph.</value>
+  </data>
+  <data name="EqEnableSwitch.OnContent" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="EqEnableSwitch.OffContent" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="EqResetButton.Content" xml:space="preserve">
+    <value>Reset to flat</value>
+  </data>
+  <data name="EqEffectsTitle.Text" xml:space="preserve">
+    <value>Advanced effects</value>
+  </data>
+  <data name="EqEffectsDesc.Text" xml:space="preserve">
+    <value>Also applies to local audio files only; can be switched on or off independently of the equalizer.</value>
+  </data>
+  <data name="EqReverbTitle.Text" xml:space="preserve">
+    <value>Reverb</value>
+  </data>
+  <data name="EqReverbDesc.Text" xml:space="preserve">
+    <value>Adjust room size and wet mix; too much wet signal reduces clarity.</value>
+  </data>
+  <data name="EqReverbSwitch.OnContent" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="EqReverbSwitch.OffContent" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="EqReverbRoom.Text" xml:space="preserve">
+    <value>Room</value>
+  </data>
+  <data name="EqReverbWet.Text" xml:space="preserve">
+    <value>Wet</value>
+  </data>
+  <data name="LyCommentsHeader.Text" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="LyLikeText.Text" xml:space="preserve">
+    <value>Like</value>
+  </data>
+  <data name="LyCommentsLoginHint.Text" xml:space="preserve">
+    <value>Sign in to NetEase to post comments</value>
+  </data>
+  <data name="LyCommentTip" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="LyLikeTip" xml:space="preserve">
+    <value>Like</value>
+  </data>
+  <data name="PlTrackPlay.Text" xml:space="preserve">
+    <value>Play</value>
+  </data>
+  <data name="PlTrackMoveUp.Text" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="PlTrackMoveDown.Text" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="PlTrackRemove.Text" xml:space="preserve">
+    <value>Remove from playlist</value>
+  </data>
+  <data name="PlSelectAll.Content" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="PlSelectNone.Content" xml:space="preserve">
+    <value>Deselect all</value>
+  </data>
+  <data name="PlAddSearchBox.PlaceholderText" xml:space="preserve">
+    <value>Search title / artist / album</value>
+  </data>
+  <data name="Cl59Tip" xml:space="preserve">
+    <value>Clear recent searches</value>
+  </data>
+  <data name="Cl103Tip" xml:space="preserve">
+    <value>Download to the “Cloud Downloads” library folder</value>
+  </data>
+  <data name="MuReverseTip" xml:space="preserve">
+    <value>Reverse order (click again to restore)</value>
+  </data>
+  <data name="EqPresetCustom" xml:space="preserve">
+    <value>Custom</value>
+  </data>
+  <data name="EqPresetFlat" xml:space="preserve">
+    <value>Flat</value>
+  </data>
+  <data name="EqPresetPop" xml:space="preserve">
+    <value>Pop</value>
+  </data>
+  <data name="EqPresetRock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="EqPresetJazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="EqPresetClassical" xml:space="preserve">
+    <value>Classical</value>
+  </data>
+  <data name="EqPresetVocal" xml:space="preserve">
+    <value>Vocal</value>
+  </data>
+  <data name="EqPresetBass" xml:space="preserve">
+    <value>Bass boost</value>
+  </data>
+  <data name="EqPresetTreble" xml:space="preserve">
+    <value>Treble boost</value>
+  </data>
+  <data name="EqPresetLoudness" xml:space="preserve">
+    <value>Loudness</value>
+  </data>
+  <data name="EqPresetNight" xml:space="preserve">
+    <value>Night</value>
+  </data>
+  <data name="EqDspReady" xml:space="preserve">
+    <value>Built-in 31-band DSP (20 Hz – 20 kHz, 1/3 octave); every band works independently and changes are audible instantly.</value>
+  </data>
+  <data name="EqDspPending" xml:space="preserve">
+    <value>The actual band count is determined after the first playback; if it falls back to the system&apos;s 4 bands, adjacent sliders are merged by averaging.</value>
+  </data>
+  <data name="EqBandCountCur" xml:space="preserve">
+    <value>Current: {0} bands — {1} Hz</value>
+  </data>
+  <data name="EqBandCountFallback" xml:space="preserve">
+    <value>The system decoder only provides {0} bands ({1} Hz); the built-in DSP could not be enabled, so adjacent sliders are merged by averaging.</value>
+  </data>
+  <data name="CsSocKgUnsupported" xml:space="preserve">
+    <value>Liking is not supported on KuGou yet</value>
+  </data>
+  <data name="CsSocKgUnsupported2" xml:space="preserve">
+    <value>Commenting is not supported on KuGou yet</value>
+  </data>
+  <data name="CsSocNeedLogin" xml:space="preserve">
+    <value>Sign in first to continue</value>
+  </data>
+  <data name="CsSocBadId" xml:space="preserve">
+    <value>Invalid track information</value>
+  </data>
+  <data name="CsSocLiked" xml:space="preserve">
+    <value>Liked</value>
+  </data>
+  <data name="CsSocUnliked" xml:space="preserve">
+    <value>Like removed</value>
+  </data>
+  <data name="CsSocLikeFail" xml:space="preserve">
+    <value>Action failed (you may not be signed in, or the track is copyright-restricted)</value>
+  </data>
+  <data name="CsSocEmpty" xml:space="preserve">
+    <value>Comment is empty</value>
+  </data>
+  <data name="CsSocPosted" xml:space="preserve">
+    <value>Comment posted</value>
+  </data>
+  <data name="CsSocPostFail" xml:space="preserve">
+    <value>Post failed (you may not be signed in, or you are rate-limited)</value>
+  </data>
+  <data name="CsPl35" xml:space="preserve">
+    <value>{0} tracks</value>
+  </data>
+  <data name="CsPl66" xml:space="preserve">
+    <value>Empty playlist</value>
+  </data>
+  <data name="CsPl106" xml:space="preserve">
+    <value>No matching tracks</value>
+  </data>
+  <data name="CsPl105" xml:space="preserve">
+    <value>Showing {0} of {1} · {2} selected</value>
+  </data>
+  <data name="CsPl124" xml:space="preserve">
+    <value>Delete playlist</value>
+  </data>
+  <data name="CsPl125" xml:space="preserve">
+    <value>Delete “{0}”? {1} tracks will be removed from the list (files are not deleted).</value>
+  </data>
+  <data name="CsPl126" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="CsPl127" xml:space="preserve">
+    <value>Name cannot be empty</value>
+  </data>
+  <data name="CsPl128" xml:space="preserve">
+    <value>{0} tracks are no longer valid and were skipped.</value>
+  </data>
+  <data name="CsPl129" xml:space="preserve">
+    <value>All tracks are invalid</value>
+  </data>
+  <data name="CsPl130" xml:space="preserve">
+    <value>None of the {1} tracks in “{0}” can be opened (files may have been moved or deleted). Clear this playlist?</value>
+  </data>
+  <data name="CsPl131" xml:space="preserve">
+    <value>Clear playlist</value>
+  </data>
+  <data name="CsPl132" xml:space="preserve">
+    <value>Keep</value>
+  </data>
+  <data name="CsPl133" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CsPl134" xml:space="preserve">
+    <value>Got it</value>
+  </data>
+  <data name="Qu58" xml:space="preserve">
+    <value>{0} tracks</value>
+  </data>
+  <data name="CsUnknownTrack" xml:space="preserve">
+    <value>Unknown track</value>
+  </data>
+  <data name="CsSvc.KgSmsLoginOk" xml:space="preserve">
+    <value>SMS sign-in successful, userid={0}</value>
+  </data>
+  <data name="CsSvc.KgPwdLoginOk" xml:space="preserve">
+    <value>Password sign-in successful, userid={0}</value>
+  </data>
+  <data name="CsSvc.KgTokenParseFail" xml:space="preserve">
+    <value>Failed to parse the login token</value>
+  </data>
+  <data name="CsSvc.KgLoginFail" xml:space="preserve">
+    <value>Sign-in failed</value>
+  </data>
+  <data name="CsSvc.ReqFail" xml:space="preserve">
+    <value>Request failed</value>
+  </data>
+  <data name="CsSvc.NeSmsLogin" xml:space="preserve">
+    <value>SMS sign-in</value>
+  </data>
+  <data name="CsSvc.NePwdLogin" xml:space="preserve">
+    <value>Account sign-in</value>
+  </data>
+  <data name="CsPlayFail" xml:space="preserve">
+    <value>Unable to play this file</value>
+  </data>
+  <data name="CsPlUntitled" xml:space="preserve">
+    <value>Untitled playlist</value>
+  </data>
+  <data name="CsTileCloudMusic" xml:space="preserve">
+    <value>Cloud Music</value>
+  </data>
+  <data name="CsProviderKuGou" xml:space="preserve">
+    <value>KuGou</value>
+  </data>
+  <data name="CsProviderNetease" xml:space="preserve">
+    <value>NetEase</value>
+  </data>
+</root>

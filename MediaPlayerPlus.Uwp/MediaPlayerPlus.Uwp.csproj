@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Modern UWP (VS 2026 default template): net10.0 + UseUwp drives the Windows.UI.Xaml WinRT
+         projection and CsWinRT. EnableMsixTooling gives single-project MSIX packaging. -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>MediaPlayerPlus.Uwp</RootNamespace>
+    <UseUwp>true</UseUwp>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <Platforms>x64;x86;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-x86;win-arm64</RuntimeIdentifiers>
+    <!-- UWP 的 .NET 5+ 只能自包含部署：framework-dependent 包在没装 .NET 运行时的机器上
+         会卡在闪屏（Store 认证就是这样被驳回的），必须把运行时打进包里。 -->
+    <SelfContained>true</SelfContained>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- 让 IMemoryBufferByteAccess 这类 ComImport 接口能真正拿到原生指针（频谱取 PCM 用） -->
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+  </PropertyGroup>
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.Runtime.InteropServices.BuiltInComInterop.IsSupported" Value="true" />
+  </ItemGroup>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <ApplicationTitle>PlayerMinus (UWP)</ApplicationTitle>
+    <ApplicationId>com.gxap.mediaplayer.uwp</ApplicationId>
+    <ApplicationDisplayVersion>0.1.0</ApplicationDisplayVersion>
+    <ApplicationVersion>10</ApplicationVersion>
+    <ApplicationPublisher>PlayerMinus</ApplicationPublisher>
+    <Description>PlayerMinus UWP head — local + (future) online playback.</Description>
+  </PropertyGroup>
+
+  <!-- 播放引擎：UWP 原生 Windows.Media.Playback.MediaPlayer（系统内置，无需第三方 native / VCLibs）。
+       LibVLCSharp.UWP 路线因 VideoLAN.LibVLC.UWP 依赖过时的 Microsoft.VCLibs.120 而放弃。
+       本地(StorageFile)与在线(Uri)共用 MediaSource；在线播放地基见 Models/PlaybackRequest 与
+       Services/ICloudMusicService。 -->
+
+</Project>

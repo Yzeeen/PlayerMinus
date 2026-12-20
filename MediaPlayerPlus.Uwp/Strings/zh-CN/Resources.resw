@@ -1,0 +1,1644 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="Common.AppName" xml:space="preserve">
+    <value>PlayerMinus</value>
+  </data>
+  <data name="Sh50.Content" xml:space="preserve">
+    <value>音乐</value>
+  </data>
+  <data name="Sh53.Content" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="Sh56.Content" xml:space="preserve">
+    <value>队列</value>
+  </data>
+  <data name="Sh59.Content" xml:space="preserve">
+    <value>播放列表</value>
+  </data>
+  <data name="Sh64.Content" xml:space="preserve">
+    <value>云音乐</value>
+  </data>
+  <data name="Stg25.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Stg32.Text" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Stg34.Text" xml:space="preserve">
+    <value>默认播放模式（启动时应用到播放引擎）</value>
+  </data>
+  <data name="Stg36.Content" xml:space="preserve">
+    <value>顺序播放</value>
+  </data>
+  <data name="Stg37.Content" xml:space="preserve">
+    <value>随机播放</value>
+  </data>
+  <data name="Stg38.Content" xml:space="preserve">
+    <value>单曲循环</value>
+  </data>
+  <data name="Stg39.Content" xml:space="preserve">
+    <value>顺序循环播放</value>
+  </data>
+  <data name="RestoreSwitch.Header" xml:space="preserve">
+    <value>启动时恢复上次播放</value>
+  </data>
+  <data name="Stg44.Text" xml:space="preserve">
+    <value>记住最后播放的歌曲与进度，下次启动以暂停状态恢复。</value>
+  </data>
+  <data name="AutoAdvanceSwitch.Header" xml:space="preserve">
+    <value>自动下一首</value>
+  </data>
+  <data name="Stg49.Text" xml:space="preserve">
+    <value>关闭后一首播完即停止，不再自动推进队列（单曲循环不受影响）。</value>
+  </data>
+  <data name="Stg57.Text" xml:space="preserve">
+    <value>歌词设置</value>
+  </data>
+  <data name="Stg59.Text" xml:space="preserve">
+    <value>在线歌词来源（用于「获取在线歌词」与云歌曲回退）</value>
+  </data>
+  <data name="Stg61.Content" xml:space="preserve">
+    <value>自动（按曲目来源，本地默认酷狗）</value>
+  </data>
+  <data name="Stg62.Content" xml:space="preserve">
+    <value>酷狗音乐</value>
+  </data>
+  <data name="Stg63.Content" xml:space="preserve">
+    <value>网易云音乐</value>
+  </data>
+  <data name="Stg65.Text" xml:space="preserve">
+    <value>自动模式会先查与音频同名的 .lrc，再读文件内嵌歌词；云歌曲回退在线歌词。</value>
+  </data>
+  <data name="CloudLyricsSwitch.Header" xml:space="preserve">
+    <value>云歌词优先</value>
+  </data>
+  <data name="Stg70.Text" xml:space="preserve">
+    <value>云歌曲先取在线歌词（含逐字/翻译），失败再回退本地歌词。</value>
+  </data>
+  <data name="TranslationSwitch.Header" xml:space="preserve">
+    <value>显示翻译（附加歌词）</value>
+  </data>
+  <data name="Stg75.Text" xml:space="preserve">
+    <value>在线来源提供翻译时，在歌词行下方显示翻译。</value>
+  </data>
+  <data name="Stg78.Text" xml:space="preserve">
+    <value>歌词字号</value>
+  </data>
+  <data name="Stg80.Content" xml:space="preserve">
+    <value>小</value>
+  </data>
+  <data name="Stg81.Content" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Stg82.Content" xml:space="preserve">
+    <value>大</value>
+  </data>
+  <data name="Stg83.Content" xml:space="preserve">
+    <value>特大</value>
+  </data>
+  <data name="Stg86.Text" xml:space="preserve">
+    <value>行距</value>
+  </data>
+  <data name="Stg88.Content" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="Stg89.Content" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="Stg90.Content" xml:space="preserve">
+    <value>宽松</value>
+  </data>
+  <data name="Stg91.Content" xml:space="preserve">
+    <value>很宽松</value>
+  </data>
+  <data name="Stg93.Text" xml:space="preserve">
+    <value>数值为每行下方额外留白（DIP）。</value>
+  </data>
+  <data name="LyricsCoverSwitch.Header" xml:space="preserve">
+    <value>顶部显示封面</value>
+  </data>
+  <data name="CoverHintText.Text" xml:space="preserve">
+    <value>歌词页顶部展示当前曲目封面。</value>
+  </data>
+  <data name="Stg100.Text" xml:space="preserve">
+    <value>封面尺寸</value>
+  </data>
+  <data name="Stg102.Content" xml:space="preserve">
+    <value>小</value>
+  </data>
+  <data name="Stg103.Content" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Stg104.Content" xml:space="preserve">
+    <value>大</value>
+  </data>
+  <data name="Stg105.Content" xml:space="preserve">
+    <value>特大</value>
+  </data>
+  <data name="Stg108.Text" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Stg110.Content" xml:space="preserve">
+    <value>纯色</value>
+  </data>
+  <data name="Stg111.Content" xml:space="preserve">
+    <value>封面毛玻璃</value>
+  </data>
+  <data name="Stg112.Content" xml:space="preserve">
+    <value>封面主题渐变（占位）</value>
+  </data>
+  <data name="Stg114.Text" xml:space="preserve">
+    <value>毛玻璃取封面主色做柔化底；渐变模式为占位，当前回退纯色。</value>
+  </data>
+  <data name="Stg122.Text" xml:space="preserve">
+    <value>音乐库</value>
+  </data>
+  <data name="Stg124.Text" xml:space="preserve">
+    <value>音乐页视图模式</value>
+  </data>
+  <data name="Stg126.Content" xml:space="preserve">
+    <value>列表</value>
+  </data>
+  <data name="Stg127.Content" xml:space="preserve">
+    <value>详细信息</value>
+  </data>
+  <data name="Stg128.Content" xml:space="preserve">
+    <value>小图标</value>
+  </data>
+  <data name="Stg129.Content" xml:space="preserve">
+    <value>中图标</value>
+  </data>
+  <data name="Stg130.Content" xml:space="preserve">
+    <value>大图标</value>
+  </data>
+  <data name="Stg131.Content" xml:space="preserve">
+    <value>平铺</value>
+  </data>
+  <data name="Stg132.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Stg135.Text" xml:space="preserve">
+    <value>分组模式</value>
+  </data>
+  <data name="Stg137.Content" xml:space="preserve">
+    <value>无分组</value>
+  </data>
+  <data name="Stg138.Content" xml:space="preserve">
+    <value>按专辑</value>
+  </data>
+  <data name="Stg139.Content" xml:space="preserve">
+    <value>按艺术家</value>
+  </data>
+  <data name="Stg140.Content" xml:space="preserve">
+    <value>按字母分组（A-Z）</value>
+  </data>
+  <data name="Stg141.Content" xml:space="preserve">
+    <value>按时间排序</value>
+  </data>
+  <data name="Stg142.Content" xml:space="preserve">
+    <value>按大小排序</value>
+  </data>
+  <data name="Stg151.Text" xml:space="preserve">
+    <value>重新扫描媒体库</value>
+  </data>
+  <data name="Stg152.Text" xml:space="preserve">
+    <value>从系统音乐库、云下载与自定义目录重新扫描</value>
+  </data>
+  <data name="Stg160.Text" xml:space="preserve">
+    <value>自定义扫描目录</value>
+  </data>
+  <data name="Stg161.Text" xml:space="preserve">
+    <value>通过文件夹选择器授权后，该目录会加入媒体库扫描（UWP 沙箱外路径必须授权）。</value>
+  </data>
+  <data name="Stg163.Content" xml:space="preserve">
+    <value>添加文件夹…</value>
+  </data>
+  <data name="Stg186.Text" xml:space="preserve">
+    <value>云音乐</value>
+  </data>
+  <data name="Stg187.Text" xml:space="preserve">
+    <value>默认搜索服务商（云音乐页初始选择）</value>
+  </data>
+  <data name="Stg189.Content" xml:space="preserve">
+    <value>酷狗</value>
+  </data>
+  <data name="Stg190.Content" xml:space="preserve">
+    <value>网易云</value>
+  </data>
+  <data name="CloudSearchAutoRestoreSwitch.Header" xml:space="preserve">
+    <value>切回云音乐页自动重搜上次关键词</value>
+  </data>
+  <data name="Stg195.Text" xml:space="preserve">
+    <value>开着时：在云音乐搜过一次，切到别的页面再回来，会自动重跑那个关键词（不写入历史列表）。</value>
+  </data>
+  <data name="CloudSearchRecordHistorySwitch.Header" xml:space="preserve">
+    <value>记录搜索关键词历史</value>
+  </data>
+  <data name="Stg200.Text" xml:space="preserve">
+    <value>开着时：最近 10 条关键词显示在搜索栏下方，点一下就重搜。关闭只影响历史列表，不影响上面的自动重搜。</value>
+  </data>
+  <data name="ClearSearchHistoryBtn.Content" xml:space="preserve">
+    <value>清空搜索记录</value>
+  </data>
+  <data name="Stg208.Text" xml:space="preserve">
+    <value>酷狗账号</value>
+  </data>
+  <data name="KuGouLoginBtn.Content" xml:space="preserve">
+    <value>扫码登录</value>
+  </data>
+  <data name="KuGouLogoutBtn.Content" xml:space="preserve">
+    <value>退出登录</value>
+  </data>
+  <data name="Stg219.Text" xml:space="preserve">
+    <value>手机号验证码登录</value>
+  </data>
+  <data name="KuGouPhone.PlaceholderText" xml:space="preserve">
+    <value>手机号</value>
+  </data>
+  <data name="KuGouSendCodeBtn.Content" xml:space="preserve">
+    <value>发送验证码</value>
+  </data>
+  <data name="KuGouSmsCode.PlaceholderText" xml:space="preserve">
+    <value>验证码</value>
+  </data>
+  <data name="KuGouSmsLoginBtn.Content" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Stg237.Text" xml:space="preserve">
+    <value>账号密码登录</value>
+  </data>
+  <data name="KuGouUsername.PlaceholderText" xml:space="preserve">
+    <value>酷狗账号</value>
+  </data>
+  <data name="KuGouPassword.PlaceholderText" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="KuGouPwdLoginBtn.Content" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Stg244.Text" xml:space="preserve">
+    <value>网易云账号</value>
+  </data>
+  <data name="NeteaseLoginBtn.Content" xml:space="preserve">
+    <value>扫码登录</value>
+  </data>
+  <data name="NeteaseLogoutBtn.Content" xml:space="preserve">
+    <value>退出登录</value>
+  </data>
+  <data name="Stg255.Text" xml:space="preserve">
+    <value>手机号验证码登录</value>
+  </data>
+  <data name="NeteasePhone.PlaceholderText" xml:space="preserve">
+    <value>手机号</value>
+  </data>
+  <data name="NeteaseSendCodeBtn.Content" xml:space="preserve">
+    <value>发送验证码</value>
+  </data>
+  <data name="NeteaseSmsCode.PlaceholderText" xml:space="preserve">
+    <value>验证码</value>
+  </data>
+  <data name="NeteaseSmsLoginBtn.Content" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Stg273.Text" xml:space="preserve">
+    <value>账号密码登录</value>
+  </data>
+  <data name="NeteaseUsername.PlaceholderText" xml:space="preserve">
+    <value>手机号或邮箱</value>
+  </data>
+  <data name="NeteasePassword.PlaceholderText" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="NeteasePwdLoginBtn.Content" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Stg284.Text" xml:space="preserve">
+    <value>诊断</value>
+  </data>
+  <data name="Stg285.Text" xml:space="preserve">
+    <value>查看最近的应用日志（含崩溃信息），可复制后反馈。</value>
+  </data>
+  <data name="Stg286.Content" xml:space="preserve">
+    <value>查看最近日志</value>
+  </data>
+  <data name="Stg293.Text" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="Stg294.Text" xml:space="preserve">
+    <value>亚克力需要系统「设置 → 个性化 → 颜色 → 透明效果」开启；系统关闭透明效果时会回退为纯色。</value>
+  </data>
+  <data name="AcrylicSwitch.Header" xml:space="preserve">
+    <value>界面亚克力</value>
+  </data>
+  <data name="Stg298.Text" xml:space="preserve">
+    <value>窗口背景、标题栏、应用内卡片与播放栏统一使用亚克力材质。</value>
+  </data>
+  <data name="LyricsAcrylicSwitch.Header" xml:space="preserve">
+    <value>歌词页亚克力</value>
+  </data>
+  <data name="Stg302.Text" xml:space="preserve">
+    <value>歌词页单独控制：关闭后恢复原有的封面毛玻璃 / 纯色背景。</value>
+  </data>
+  <data name="Stg305.Text" xml:space="preserve">
+    <value>应用主题</value>
+  </data>
+  <data name="Stg308.Content" xml:space="preserve">
+    <value>跟随系统主题</value>
+  </data>
+  <data name="Stg309.Content" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Stg310.Content" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Stg312.Text" xml:space="preserve">
+    <value>控制界面文字、控件与系统弹层的深/浅配色。</value>
+  </data>
+  <data name="Stg315.Text" xml:space="preserve">
+    <value>亚克力配色</value>
+  </data>
+  <data name="Stg318.Content" xml:space="preserve">
+    <value>跟随系统主题</value>
+  </data>
+  <data name="Stg319.Content" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Stg320.Content" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Stg322.Text" xml:space="preserve">
+    <value>深浅配色各自保存参数；选择跟随系统时，下面滑块调整当前生效的那一组。</value>
+  </data>
+  <data name="Stg325.Text" xml:space="preserve">
+    <value>蒙层不透明度</value>
+  </data>
+  <data name="Stg330.Text" xml:space="preserve">
+    <value>亮度层不透明度</value>
+  </data>
+  <data name="Stg334.Text" xml:space="preserve">
+    <value>两项数值越低越通透；改动即时生效，无需重启。</value>
+  </data>
+  <data name="Stg342.Text" xml:space="preserve">
+    <value>开始菜单磁贴</value>
+  </data>
+  <data name="Stg343.Text" xml:space="preserve">
+    <value>磁贴会把当前曲目的封面铺满整块，底部渐变压暗后叠加歌名（粗体）与歌手（细体），中 / 宽 / 大三种尺寸各自排版。</value>
+  </data>
+  <data name="TileNowPlayingSwitch.Header" xml:space="preserve">
+    <value>磁贴显示正在播放</value>
+  </data>
+  <data name="Stg347.Text" xml:space="preserve">
+    <value>关闭后磁贴恢复为静态品牌图，不再推送任何曲目。</value>
+  </data>
+  <data name="TileRefreshBtn.Content" xml:space="preserve">
+    <value>立即刷新磁贴</value>
+  </data>
+  <data name="LangSectionTitle.Text" xml:space="preserve">
+    <value>显示语言</value>
+  </data>
+  <data name="LangSectionHint.Text" xml:space="preserve">
+    <value>切换后需重启应用生效；选择「跟随系统」时由系统语言决定界面语言。</value>
+  </data>
+  <data name="LanguageCombo.Header" xml:space="preserve">
+    <value>界面语言</value>
+  </data>
+  <data name="Stg372.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="Stg374.Text" xml:space="preserve">
+    <value>© 2026 Yzeeen. 本应用以 GNU GPL v3.0（或更高版本）开源发布，源代码公开；所用开源组件遵循各自许可协议（见下方列表）。</value>
+  </data>
+  <data name="Stg376.Text" xml:space="preserve">
+    <value>UWP 原生 Windows.Media.Playback.MediaPlayer 引擎 · 本地 + 在线播放</value>
+  </data>
+  <data name="Stg378.Text" xml:space="preserve">
+    <value>系统托盘、全局媒体热键、封面写回标签在 UWP 沙箱下不可实现。</value>
+  </data>
+  <data name="Stg386.Text" xml:space="preserve">
+    <value>开源许可（Open Source Licenses）</value>
+  </data>
+  <data name="Stg387.Text" xml:space="preserve">
+    <value>应用本体为 UWP 原生实现，未引用第三方 UI 或媒体组件；以下为随包运行时组件与构建期工具。</value>
+  </data>
+  <data name="Mu251.Text" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="Mu254.Text" xml:space="preserve">
+    <value>添加封面</value>
+  </data>
+  <data name="Mu257.Text" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Mu260.Text" xml:space="preserve">
+    <value>添加到播放列表</value>
+  </data>
+  <data name="Mu263.Text" xml:space="preserve">
+    <value>加入队列末尾</value>
+  </data>
+  <data name="Mu266.Text" xml:space="preserve">
+    <value>下一首播放</value>
+  </data>
+  <data name="PageTitle.Text" xml:space="preserve">
+    <value>音乐库</value>
+  </data>
+  <data name="SubtitleText.Text" xml:space="preserve">
+    <value>正在扫描…</value>
+  </data>
+  <data name="Mu297.Content" xml:space="preserve">
+    <value>不分组</value>
+  </data>
+  <data name="Mu298.Content" xml:space="preserve">
+    <value>按专辑</value>
+  </data>
+  <data name="Mu299.Content" xml:space="preserve">
+    <value>按艺术家</value>
+  </data>
+  <data name="Mu300.Content" xml:space="preserve">
+    <value>按字母分组（A-Z）</value>
+  </data>
+  <data name="Mu301.Content" xml:space="preserve">
+    <value>按时间排序</value>
+  </data>
+  <data name="Mu302.Content" xml:space="preserve">
+    <value>按大小排序</value>
+  </data>
+  <data name="Mu306.Content" xml:space="preserve">
+    <value>列表</value>
+  </data>
+  <data name="Mu307.Content" xml:space="preserve">
+    <value>详细信息</value>
+  </data>
+  <data name="Mu308.Content" xml:space="preserve">
+    <value>小图标</value>
+  </data>
+  <data name="Mu309.Content" xml:space="preserve">
+    <value>中图标</value>
+  </data>
+  <data name="Mu310.Content" xml:space="preserve">
+    <value>大图标</value>
+  </data>
+  <data name="Mu311.Content" xml:space="preserve">
+    <value>平铺</value>
+  </data>
+  <data name="Mu312.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>搜索标题 / 艺术家 / 专辑</value>
+  </data>
+  <data name="Cl18.Text" xml:space="preserve">
+    <value>云音乐</value>
+  </data>
+  <data name="Cl19.Text" xml:space="preserve">
+    <value>酷狗概念版（C# 直连）与网易云在线搜索、登录与播放</value>
+  </data>
+  <data name="LoginButton.Content" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="SearchBox_2.PlaceholderText" xml:space="preserve">
+    <value>搜索歌曲（酷狗 / 网易云）</value>
+  </data>
+  <data name="Cl36.Content" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="Cl37.Content" xml:space="preserve">
+    <value>热门</value>
+  </data>
+  <data name="Cl41.Text" xml:space="preserve">
+    <value>最近搜索</value>
+  </data>
+  <data name="Cl59.Content" xml:space="preserve">
+    <value>清空</value>
+  </data>
+  <data name="Cl103.Content" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="Cl113.Text" xml:space="preserve">
+    <value>搜索歌曲或点击「热门」开始</value>
+  </data>
+  <data name="Cl114.Text" xml:space="preserve">
+    <value>在线播放解析出 URL 后走 PlaybackRequest.FromRemote 同一条播放链路；未登录可播免费曲目，登录解锁已授权/VIP。</value>
+  </data>
+  <data name="Vi12.Text" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Vi15.Text" xml:space="preserve">
+    <value>添加到播放列表</value>
+  </data>
+  <data name="Vi18.Text" xml:space="preserve">
+    <value>加入队列末尾</value>
+  </data>
+  <data name="Vi21.Text" xml:space="preserve">
+    <value>下一首播放</value>
+  </data>
+  <data name="PageTitle_2.Text" xml:space="preserve">
+    <value>视频库</value>
+  </data>
+  <data name="SubtitleText_2.Text" xml:space="preserve">
+    <value>正在扫描…</value>
+  </data>
+  <data name="CloudLyricsButtonText.Text" xml:space="preserve">
+    <value>获取在线歌词</value>
+  </data>
+  <data name="Pl18.Text" xml:space="preserve">
+    <value>播放列表</value>
+  </data>
+  <data name="Pl32.Text" xml:space="preserve">
+    <value>新建播放列表</value>
+  </data>
+  <data name="Pl73.Text" xml:space="preserve">
+    <value>暂无播放列表，点击左上角新建</value>
+  </data>
+  <data name="Pl98.Text" xml:space="preserve">
+    <value>保存名称</value>
+  </data>
+  <data name="Pl107.Text" xml:space="preserve">
+    <value>播放全部</value>
+  </data>
+  <data name="Pl115.Text" xml:space="preserve">
+    <value>编辑歌曲</value>
+  </data>
+  <data name="Pl123.Text" xml:space="preserve">
+    <value>删除播放列表</value>
+  </data>
+  <data name="Pl157.Text" xml:space="preserve">
+    <value>此播放列表暂无歌曲，点「编辑歌曲」添加</value>
+  </data>
+  <data name="Pl172.Text" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="AddEmpty.Text" xml:space="preserve">
+    <value>音乐库暂无音频</value>
+  </data>
+  <data name="Qu18.Text" xml:space="preserve">
+    <value>播放队列</value>
+  </data>
+  <data name="CountText.Text" xml:space="preserve">
+    <value>队列为空</value>
+  </data>
+  <data name="RemoveButton.Content" xml:space="preserve">
+    <value>移除当前</value>
+  </data>
+  <data name="ClearButton.Content" xml:space="preserve">
+    <value>清空队列</value>
+  </data>
+  <data name="Qu30.Text" xml:space="preserve">
+    <value>播放队列为空，去音乐库点一首歌开始</value>
+  </data>
+  <data name="Bar108.Text" xml:space="preserve">
+    <value>倍速</value>
+  </data>
+  <data name="CsStg54" xml:space="preserve">
+    <value>Windows · UWP 原生播放</value>
+  </data>
+  <data name="CsStg108" xml:space="preserve">
+    <value>跟随系统 / System</value>
+  </data>
+  <data name="CsStg109" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="CsStg113" xml:space="preserve">
+    <value>日本語</value>
+  </data>
+  <data name="CsStg154" xml:space="preserve">
+    <value>已保存为「{0}」，重启应用后生效。当前显示语言：{1}</value>
+  </data>
+  <data name="CsStg155" xml:space="preserve">
+    <value>当前显示语言：{0}（与设置一致，无需重启）</value>
+  </data>
+  <data name="CsStg162" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="CsTone.Light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="CsTone.Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="CsStg174" xml:space="preserve">
+    <value>托管运行时，提供 C# 语言、基础类库与线程/异步调度。</value>
+  </data>
+  <data name="CsStg182" xml:space="preserve">
+    <value>C# 调用 WinRT API 的互操作投影层（随包 WinRT.Runtime.dll）。</value>
+  </data>
+  <data name="CsStg190" xml:space="preserve">
+    <value>Windows SDK 的 .NET 投影，由 CsWinRT 自动生成（Microsoft.Windows.SDK.NET.dll）。</value>
+  </data>
+  <data name="CsStg196" xml:space="preserve">
+    <value>Microsoft（随 Windows SDK 分发）</value>
+  </data>
+  <data name="CsStg198" xml:space="preserve">
+    <value>UWP XAML 的托管投影，用于页面与控件（Microsoft.Windows.UI.Xaml.dll）。</value>
+  </data>
+  <data name="CsStg206" xml:space="preserve">
+    <value>构建期 Windows SDK 工具（MakeAppx、SignTool 等），不打包进应用。</value>
+  </data>
+  <data name="CsStg214" xml:space="preserve">
+    <value>构建期 MSIX 打包工具链，不打包进应用。</value>
+  </data>
+  <data name="CsStg281" xml:space="preserve">
+    <value>需要重启应用</value>
+  </data>
+  <data name="CsStg282" xml:space="preserve">
+    <value>亚克力外观已保存。已加载的卡片、播放栏与标题栏需要重启应用才会全部刷新。</value>
+  </data>
+  <data name="CsStg283" xml:space="preserve">
+    <value>明白</value>
+  </data>
+  <data name="CsStg314" xml:space="preserve">
+    <value>磁贴当前：静态品牌图</value>
+  </data>
+  <data name="CsStg319" xml:space="preserve">
+    <value>已开启，当前未播放（磁贴保持品牌图）</value>
+  </data>
+  <data name="CsStg320" xml:space="preserve">
+    <value>已推送：{0}</value>
+  </data>
+  <data name="CsStg356" xml:space="preserve">
+    <value>当前 {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg389" xml:space="preserve">
+    <value>当前 {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg390" xml:space="preserve">
+    <value>当前 {0:0}% · {1}</value>
+  </data>
+  <data name="CsStg440" xml:space="preserve">
+    <value>正在扫描…</value>
+  </data>
+  <data name="CsStg449" xml:space="preserve">
+    <value>扫描失败</value>
+  </data>
+  <data name="CsStg452" xml:space="preserve">
+    <value>扫描完成：音乐 {0} 首、视频 {1} 个</value>
+  </data>
+  <data name="CsStg525" xml:space="preserve">
+    <value>自动重搜：开</value>
+  </data>
+  <data name="CsStg526" xml:space="preserve">
+    <value>历史列表：开（{0} 条）</value>
+  </data>
+  <data name="CsStg528" xml:space="preserve">
+    <value>两个都关：搜索痕迹不再落盘</value>
+  </data>
+  <data name="CsStg537" xml:space="preserve">
+    <value>已登录（userid={0}）</value>
+  </data>
+  <data name="CsStg538" xml:space="preserve">
+    <value>未登录。登录后可播放已授权 / VIP 曲目。</value>
+  </data>
+  <data name="CsStg540" xml:space="preserve">
+    <value>重新扫码</value>
+  </data>
+  <data name="CsStg544" xml:space="preserve">
+    <value>已登录（userid={0}）</value>
+  </data>
+  <data name="CsStg545" xml:space="preserve">
+    <value>已登录：{0}</value>
+  </data>
+  <data name="CsStg546" xml:space="preserve">
+    <value>未登录。登录后可播放已授权 / VIP 曲目。</value>
+  </data>
+  <data name="CsStg548" xml:space="preserve">
+    <value>重新扫码</value>
+  </data>
+  <data name="CsStg564" xml:space="preserve">
+    <value>酷狗</value>
+  </data>
+  <data name="CsStg580" xml:space="preserve">
+    <value>获取二维码失败，请检查网络</value>
+  </data>
+  <data name="CsStg587" xml:space="preserve">
+    <value>请用手机扫码登录</value>
+  </data>
+  <data name="CsStg595" xml:space="preserve">
+    <value>{0} 扫码登录</value>
+  </data>
+  <data name="CsStg597" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="CsStg608" xml:space="preserve">
+    <value>登录成功（{0}）</value>
+  </data>
+  <data name="CsStg615" xml:space="preserve">
+    <value>登录成功：{0}</value>
+  </data>
+  <data name="CsStg620" xml:space="preserve">
+    <value>网络错误，请稍后重试</value>
+  </data>
+  <data name="CsStg671" xml:space="preserve">
+    <value>请输入正确的手机号</value>
+  </data>
+  <data name="CsStg673" xml:space="preserve">
+    <value>正在发送验证码…</value>
+  </data>
+  <data name="CsStg686" xml:space="preserve">
+    <value>正在登录…</value>
+  </data>
+  <data name="CsStg701" xml:space="preserve">
+    <value>正在登录…</value>
+  </data>
+  <data name="CsStg712" xml:space="preserve">
+    <value>请输入正确的手机号</value>
+  </data>
+  <data name="CsStg714" xml:space="preserve">
+    <value>正在发送验证码…</value>
+  </data>
+  <data name="CsStg727" xml:space="preserve">
+    <value>正在登录…</value>
+  </data>
+  <data name="CsStg742" xml:space="preserve">
+    <value>正在登录…</value>
+  </data>
+  <data name="CsStg764" xml:space="preserve">
+    <value>复制全部</value>
+  </data>
+  <data name="CsStg772" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="CsStg779" xml:space="preserve">
+    <value>最近日志（{0} 条）</value>
+  </data>
+  <data name="CsStg781" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="CsMu163" xml:space="preserve">
+    <value>{0} 首曲目</value>
+  </data>
+  <data name="CsMu175" xml:space="preserve">
+    <value>正在扫描…</value>
+  </data>
+  <data name="CsMu187" xml:space="preserve">
+    <value>暂无音乐</value>
+  </data>
+  <data name="CsMu188" xml:space="preserve">
+    <value>系统音乐库暂无音频</value>
+  </data>
+  <data name="CsMu345" xml:space="preserve">
+    <value>未知专辑</value>
+  </data>
+  <data name="CsMu346" xml:space="preserve">
+    <value>未知艺术家</value>
+  </data>
+  <data name="CsMu386" xml:space="preserve">
+    <value>未知专辑</value>
+  </data>
+  <data name="CsMu387" xml:space="preserve">
+    <value>未知艺术家</value>
+  </data>
+  <data name="CsMu824" xml:space="preserve">
+    <value>新文件名（不含扩展名）</value>
+  </data>
+  <data name="CsMu829" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="CsMu831" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="CsMu832" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CsMu843" xml:space="preserve">
+    <value>文件名里不能有这些字符。</value>
+  </data>
+  <data name="CsMu880" xml:space="preserve">
+    <value>重命名失败：</value>
+  </data>
+  <data name="CsMu905" xml:space="preserve">
+    <value>读取图片失败：</value>
+  </data>
+  <data name="CsMu910" xml:space="preserve">
+    <value>这张图片是空的。</value>
+  </data>
+  <data name="CsMu915" xml:space="preserve">
+    <value>图片超过 8 MB，换一张小点的。</value>
+  </data>
+  <data name="CsMu923" xml:space="preserve">
+    <value>读取音频失败：</value>
+  </data>
+  <data name="CsMu931" xml:space="preserve">
+    <value>目前只支持给 MP3 和 FLAC 写封面（M4A/WMA/APE 需要另写容器解析）。</value>
+  </data>
+  <data name="CsMu941" xml:space="preserve">
+    <value>写入失败（文件可能正在播放或被占用）：</value>
+  </data>
+  <data name="CsMu976" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="CsMu978" xml:space="preserve">
+    <value>好</value>
+  </data>
+  <data name="CsMu991" xml:space="preserve">
+    <value>删除歌曲</value>
+  </data>
+  <data name="CsMu992" xml:space="preserve">
+    <value>确定删除《{0}》？（UWP 沙箱内为永久删除，不进回收站）</value>
+  </data>
+  <data name="CsMu993" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="CsMu994" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CsCl63" xml:space="preserve">
+    <value>未找到可用云服务</value>
+  </data>
+  <data name="CsCl92" xml:space="preserve">
+    <value>已清空搜索记录</value>
+  </data>
+  <data name="CsCl129" xml:space="preserve">
+    <value>已登录</value>
+  </data>
+  <data name="CsCl136" xml:space="preserve">
+    <value>正在加载热门…</value>
+  </data>
+  <data name="CsCl144" xml:space="preserve">
+    <value>热门加载失败</value>
+  </data>
+  <data name="CsCl178" xml:space="preserve">
+    <value>请先选择云服务商</value>
+  </data>
+  <data name="CsCl186" xml:space="preserve">
+    <value>输入包含异常字符，已忽略</value>
+  </data>
+  <data name="CsCl189" xml:space="preserve">
+    <value>正在搜索：{0}…</value>
+  </data>
+  <data name="CsCl202" xml:space="preserve">
+    <value>搜索失败，请稍后再试</value>
+  </data>
+  <data name="CsCl221" xml:space="preserve">
+    <value>未找到结果</value>
+  </data>
+  <data name="CsCl222" xml:space="preserve">
+    <value>共 {0} 首</value>
+  </data>
+  <data name="CsCl229" xml:space="preserve">
+    <value>正在解析播放地址：{0}…</value>
+  </data>
+  <data name="CsCl235" xml:space="preserve">
+    <value>该曲目暂不可播放（可能需登录或版权受限）</value>
+  </data>
+  <data name="CsCl244" xml:space="preserve">
+    <value>播放中：{0}</value>
+  </data>
+  <data name="CsCl248" xml:space="preserve">
+    <value>解析播放地址失败</value>
+  </data>
+  <data name="CsCl260" xml:space="preserve">
+    <value>正在下载：{0}…</value>
+  </data>
+  <data name="CsCl265" xml:space="preserve">
+    <value>下载失败：{0}（可能需登录或版权受限）</value>
+  </data>
+  <data name="CsCl266" xml:space="preserve">
+    <value>已下载：{0} → {1}</value>
+  </data>
+  <data name="CsCl270" xml:space="preserve">
+    <value>下载失败：{0}</value>
+  </data>
+  <data name="CsCl296" xml:space="preserve">
+    <value>请先选择云服务商</value>
+  </data>
+  <data name="CsCl302" xml:space="preserve">
+    <value>获取二维码失败，请检查网络</value>
+  </data>
+  <data name="CsCl327" xml:space="preserve">
+    <value>请用手机扫码登录</value>
+  </data>
+  <data name="CsCl335" xml:space="preserve">
+    <value>{0} 扫码登录</value>
+  </data>
+  <data name="CsCl337" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="CsCl347" xml:space="preserve">
+    <value>登录成功（{0}）</value>
+  </data>
+  <data name="CsCl379" xml:space="preserve">
+    <value>未选择服务商</value>
+  </data>
+  <data name="CsLy122" xml:space="preserve">
+    <value>歌词已保存到歌曲目录：{0}</value>
+  </data>
+  <data name="CsLy123" xml:space="preserve">
+    <value>未能写入歌曲目录，歌词已缓存到本地（{0}）</value>
+  </data>
+  <data name="CsLy247" xml:space="preserve">
+    <value>暂无播放歌曲</value>
+  </data>
+  <data name="CsLy265" xml:space="preserve">
+    <value>未找到歌词</value>
+  </data>
+  <data name="CsLy267" xml:space="preserve">
+    <value>点击右上角「获取在线歌词」从云来源拉取</value>
+  </data>
+  <data name="CsLy268" xml:space="preserve">
+    <value>可将同名 .lrc 放在歌曲目录，或点击右上角「获取在线歌词」在线搜索</value>
+  </data>
+  <data name="CsLy272" xml:space="preserve">
+    <value>歌词读取失败</value>
+  </data>
+  <data name="CsLy521" xml:space="preserve">
+    <value>云歌词</value>
+  </data>
+  <data name="CsLy526" xml:space="preserve">
+    <value>获取中…</value>
+  </data>
+  <data name="CsLy538" xml:space="preserve">
+    <value>云歌词</value>
+  </data>
+  <data name="CsLy539" xml:space="preserve">
+    <value>该歌曲没有可用的在线歌词。</value>
+  </data>
+  <data name="CsLy540" xml:space="preserve">
+    <value>未匹配到在线歌词，可在设置里换一个歌词来源再试。</value>
+  </data>
+  <data name="CsLy545" xml:space="preserve">
+    <value>云歌词</value>
+  </data>
+  <data name="CsLy549" xml:space="preserve">
+    <value>获取在线歌词</value>
+  </data>
+  <data name="CsLy562" xml:space="preserve">
+    <value>好</value>
+  </data>
+  <data name="CsVi136" xml:space="preserve">
+    <value>正在扫描视频库…</value>
+  </data>
+  <data name="CsVi148" xml:space="preserve">
+    <value>暂无视频</value>
+  </data>
+  <data name="CsVi149" xml:space="preserve">
+    <value>系统视频库暂无视频</value>
+  </data>
+  <data name="CsVi154" xml:space="preserve">
+    <value>共 {0} 个视频</value>
+  </data>
+  <data name="CsVi244" xml:space="preserve">
+    <value>删除视频</value>
+  </data>
+  <data name="CsVi245" xml:space="preserve">
+    <value>确定删除《{0}》？（UWP 沙箱内为永久删除，不进回收站）</value>
+  </data>
+  <data name="CsVi246" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="CsVi247" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CsPl47" xml:space="preserve">
+    <value>暂无播放列表</value>
+  </data>
+  <data name="CsPl48" xml:space="preserve">
+    <value>共 {0} 个播放列表</value>
+  </data>
+  <data name="CsPl65" xml:space="preserve">
+    <value>共 {0} 首</value>
+  </data>
+  <data name="CsPl76" xml:space="preserve">
+    <value>编辑歌曲 — {0}</value>
+  </data>
+  <data name="CsPl101" xml:space="preserve">
+    <value>库中共 {0} 首，勾选以加入（取消勾选即移除）</value>
+  </data>
+  <data name="CsPl112" xml:space="preserve">
+    <value>播放列表 {0}</value>
+  </data>
+  <data name="CsBar165" xml:space="preserve">
+    <value>未在播放</value>
+  </data>
+  <data name="CsBar325" xml:space="preserve">
+    <value>随机播放</value>
+  </data>
+  <data name="CsBar326" xml:space="preserve">
+    <value>单曲循环</value>
+  </data>
+  <data name="CsBar327" xml:space="preserve">
+    <value>顺序循环</value>
+  </data>
+  <data name="CsBar328" xml:space="preserve">
+    <value>顺序播放（循环关）</value>
+  </data>
+  <data name="CsQu58b" xml:space="preserve">
+    <value>队列为空</value>
+  </data>
+  <data name="CsStg.NeedPwd" xml:space="preserve">
+    <value>请填写账号与密码</value>
+  </data>
+  <data name="CsStg.NoLog" xml:space="preserve">
+    <value>暂无日志。</value>
+  </data>
+  <data name="CsStg.NeedCode" xml:space="preserve">
+    <value>请填写手机号与验证码</value>
+  </data>
+  <data name="CsSvc.NetErr" xml:space="preserve">
+    <value>网络错误</value>
+  </data>
+  <data name="CsSvc.NoLoginInfo" xml:space="preserve">
+    <value>未取到登录信息，请重试</value>
+  </data>
+  <data name="CsSvc.LoginOk" xml:space="preserve">
+    <value>登录成功</value>
+  </data>
+  <data name="CsSvc.QrExpired" xml:space="preserve">
+    <value>二维码已失效，请刷新</value>
+  </data>
+  <data name="CsSvc.WaitScan" xml:space="preserve">
+    <value>等待扫码…</value>
+  </data>
+  <data name="CsSvc.ScanConfirm" xml:space="preserve">
+    <value>已扫码，请在手机上确认</value>
+  </data>
+  <data name="CsSvc.ScanSuccess" xml:space="preserve">
+    <value>扫码成功，正在登录</value>
+  </data>
+  <data name="CsSvc.SmsSendFail" xml:space="preserve">
+    <value>网络错误，验证码发送失败</value>
+  </data>
+  <data name="CsSvc.SmsSent" xml:space="preserve">
+    <value>验证码已发送</value>
+  </data>
+  <data name="CsSvc.SendFail" xml:space="preserve">
+    <value>发送失败</value>
+  </data>
+  <data name="CsSvc.NoCookie" xml:space="preserve">
+    <value>未取到登录 cookie，请重试</value>
+  </data>
+  <data name="CsSvc.UnknownSong" xml:space="preserve">
+    <value>未知歌曲</value>
+  </data>
+  <data name="CsSvc.UnknownTrack" xml:space="preserve">
+    <value>未知曲目</value>
+  </data>
+  <data name="CsSvc.UnknownArtist" xml:space="preserve">
+    <value>未知艺术家</value>
+  </data>
+  <data name="CsSvc.LoginFailCode" xml:space="preserve">
+    <value>登录失败（code={0}）</value>
+  </data>
+  <data name="CsSvc.LoginOkUid" xml:space="preserve">
+    <value>{0} 成功 userid={1}</value>
+  </data>
+  <data name="CsSvc.LoginOkNick" xml:space="preserve">
+    <value>{0} 成功：{1}</value>
+  </data>
+  <data name="Sh70.Content" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Sh67.Content" xml:space="preserve">
+    <value>播放统计</value>
+  </data>
+  <data name="Sa51.Text" xml:space="preserve">
+    <value>播放统计</value>
+  </data>
+  <data name="Sa54.Content" xml:space="preserve">
+    <value>按播放次数</value>
+  </data>
+  <data name="Sa55.Content" xml:space="preserve">
+    <value>按歌曲名称（A-Z）</value>
+  </data>
+  <data name="Sa56.Content" xml:space="preserve">
+    <value>按总播放时长</value>
+  </data>
+  <data name="Sa62.Text" xml:space="preserve">
+    <value>还没有播放记录</value>
+  </data>
+  <data name="CsSt91" xml:space="preserve">
+    <value>清空统计</value>
+  </data>
+  <data name="CsSt92" xml:space="preserve">
+    <value>未知曲目</value>
+  </data>
+  <data name="CsSt93" xml:space="preserve">
+    <value>{0} 次</value>
+  </data>
+  <data name="CsSt94" xml:space="preserve">
+    <value>{0} 首 · 共 {1} 次 · {2}</value>
+  </data>
+  <data name="CsSt95" xml:space="preserve">
+    <value>暂无记录</value>
+  </data>
+  <data name="CsSt96" xml:space="preserve">
+    <value>清空播放统计</value>
+  </data>
+  <data name="CsSt97" xml:space="preserve">
+    <value>所有播放次数与时长记录将被删除，且无法恢复。</value>
+  </data>
+  <data name="CsSt98" xml:space="preserve">
+    <value>清空</value>
+  </data>
+  <data name="CsSt99" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CsSt100" xml:space="preserve">
+    <value>需要重启</value>
+  </data>
+  <data name="CsSt101" xml:space="preserve">
+    <value>界面语言在应用启动时加载，重启后才会切换。</value>
+  </data>
+  <data name="CsSt102" xml:space="preserve">
+    <value>立即重启</value>
+  </data>
+  <data name="CsSt103" xml:space="preserve">
+    <value>稍后</value>
+  </data>
+  <data name="Sd01.Text" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Sd02.Text" xml:space="preserve">
+    <value>播放次数</value>
+  </data>
+  <data name="Sd03.Text" xml:space="preserve">
+    <value>总播放时长</value>
+  </data>
+  <data name="Sd04.Text" xml:space="preserve">
+    <value>平均每次</value>
+  </data>
+  <data name="Sd05.Text" xml:space="preserve">
+    <value>首次播放</value>
+  </data>
+  <data name="Sd06.Text" xml:space="preserve">
+    <value>最近播放</value>
+  </data>
+  <data name="StgAud.Content" xml:space="preserve">
+    <value>Audius</value>
+  </data>
+  <data name="CsClAudNoLogin" xml:space="preserve">
+    <value>Audius 无需登录，直接搜索或点热门</value>
+  </data>
+  <data name="CsClAudNone" xml:space="preserve">
+    <value>无需登录</value>
+  </data>
+  <data name="CsCm1" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="CsCm2" xml:space="preserve">
+    <value>暂无播放歌曲</value>
+  </data>
+  <data name="CsCm3" xml:space="preserve">
+    <value>酷狗暂不支持评论</value>
+  </data>
+  <data name="CsCm4" xml:space="preserve">
+    <value>该曲目来自本地或暂不支持的来源</value>
+  </data>
+  <data name="CsCm5" xml:space="preserve">
+    <value>正在加载评论…</value>
+  </data>
+  <data name="CsCm6" xml:space="preserve">
+    <value>评论加载失败，请稍后再试</value>
+  </data>
+  <data name="CsCm7" xml:space="preserve">
+    <value>暂无评论</value>
+  </data>
+  <data name="CsCm8" xml:space="preserve">
+    <value>发送失败，请稍后再试</value>
+  </data>
+  <data name="CsCmRefresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="CsCmLoginHint" xml:space="preserve">
+    <value>登录网易云后可发表评论</value>
+  </data>
+  <data name="CsCmSend" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="CsCmPlaceholder" xml:space="preserve">
+    <value>写评论…</value>
+  </data>
+  <data name="CommentToggleText.Text" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="CommentsRefreshButton.Content" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="CommentSendButton.Content" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="CommentBox.PlaceholderText" xml:space="preserve">
+    <value>写评论…</value>
+  </data>
+  <data name="Cf01.Text" xml:space="preserve">
+    <value>云收藏</value>
+  </data>
+  <data name="Cf03.Content" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Cf07.Text" xml:space="preserve">
+    <value>还没有收藏，去歌词页给喜欢的歌点个赞</value>
+  </data>
+  <data name="Cf10" xml:space="preserve">
+    <value>需要登录网易云账号</value>
+  </data>
+  <data name="Cf11" xml:space="preserve">
+    <value>正在加载云收藏…</value>
+  </data>
+  <data name="Cf12" xml:space="preserve">
+    <value>共 {0} 首</value>
+  </data>
+  <data name="Cf13" xml:space="preserve">
+    <value>暂无收藏</value>
+  </data>
+  <data name="Cf14" xml:space="preserve">
+    <value>加载失败，请稍后再试</value>
+  </data>
+  <data name="Cf20" xml:space="preserve">
+    <value>正在解析播放地址：{0}…</value>
+  </data>
+  <data name="Cf21" xml:space="preserve">
+    <value>该曲目暂不可播放（可能需登录或版权受限）</value>
+  </data>
+  <data name="Cf22" xml:space="preserve">
+    <value>播放中：{0}</value>
+  </data>
+  <data name="Cf23" xml:space="preserve">
+    <value>解析播放地址失败</value>
+  </data>
+  <data name="CsCm10" xml:space="preserve">
+    <value>点赞</value>
+  </data>
+  <data name="CsCm9" xml:space="preserve">
+    <value>已点赞</value>
+  </data>
+  <data name="Sh68.Content" xml:space="preserve">
+    <value>云收藏</value>
+  </data>
+  <data name="Cf30.Content" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="Cf31.Content" xml:space="preserve">
+    <value>网易云</value>
+  </data>
+  <data name="Cf32.Content" xml:space="preserve">
+    <value>酷狗</value>
+  </data>
+  <data name="Cf33" xml:space="preserve">
+    <value>网易云音乐</value>
+  </data>
+  <data name="Cf34" xml:space="preserve">
+    <value>酷狗云收藏暂未接通</value>
+  </data>
+  <data name="VideoBackdropSwitch.Header" xml:space="preserve">
+    <value>视频动态背景</value>
+  </data>
+  <data name="VideoBackdropPickButton.Content" xml:space="preserve">
+    <value>选择视频…</value>
+  </data>
+  <data name="VideoBackdropOpacityHeader.Text" xml:space="preserve">
+    <value>视频不透明度</value>
+  </data>
+  <data name="CsStgVb3" xml:space="preserve">
+    <value>当前 {0:0}%</value>
+  </data>
+  <data name="CsStgVb4" xml:space="preserve">
+    <value>未选择视频</value>
+  </data>
+  <data name="CsStgVb5" xml:space="preserve">
+    <value>请先选择一个视频文件</value>
+  </data>
+  <data name="SpectrumSwitch.Header" xml:space="preserve">
+    <value>音频频谱背景</value>
+  </data>
+  <data name="SpectrumStyleHeader.Text" xml:space="preserve">
+    <value>频谱样式</value>
+  </data>
+  <data name="SpectrumStyleBars.Content" xml:space="preserve">
+    <value>竖条</value>
+  </data>
+  <data name="SpectrumStyleThin.Content" xml:space="preserve">
+    <value>细柱</value>
+  </data>
+  <data name="SpectrumStyleMirror.Content" xml:space="preserve">
+    <value>镜像</value>
+  </data>
+  <data name="SpectrumColorButton.Content" xml:space="preserve">
+    <value>频谱颜色</value>
+  </data>
+  <data name="SpectrumColorAccent" xml:space="preserve">
+    <value>跟随强调色</value>
+  </data>
+  <data name="SpectrumHeightHeader.Text" xml:space="preserve">
+    <value>频谱高度</value>
+  </data>
+  <data name="CloudQualityHeader.Text" xml:space="preserve">
+    <value>音质</value>
+  </data>
+  <data name="CloudQualityAuto.Content" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="CloudQualityStd.Content" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="CloudQualityHigh.Content" xml:space="preserve">
+    <value>高品质</value>
+  </data>
+  <data name="CloudQualityLossless.Content" xml:space="preserve">
+    <value>无损</value>
+  </data>
+  <data name="CloudLoginAction" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="StlBkDoImport" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="StlBkImport" xml:space="preserve">
+    <value>恢复播放列表</value>
+  </data>
+  <data name="StlBkExport" xml:space="preserve">
+    <value>备份播放列表</value>
+  </data>
+  <data name="StlBkEmptyTitle" xml:space="preserve">
+    <value>没有可备份的播放列表</value>
+  </data>
+  <data name="StlBkImported" xml:space="preserve">
+    <value>已导入 {0} 个播放列表，跳过重复 {1} 个。</value>
+  </data>
+  <data name="StlBkDone" xml:space="preserve">
+    <value>已导出 {0} 个播放列表。</value>
+  </data>
+  <data name="StlBkEmpty" xml:space="preserve">
+    <value>当前还没有自建播放列表。</value>
+  </data>
+  <data name="StlBkOk" xml:space="preserve">
+    <value>好</value>
+  </data>
+  <data name="StlBkFailTitle" xml:space="preserve">
+    <value>操作失败</value>
+  </data>
+  <data name="StlBkConfirm" xml:space="preserve">
+    <value>将按 ID 合并导入播放列表，已存在的列表会被跳过，不会覆盖现有内容。</value>
+  </data>
+  <data name="StlBkFail" xml:space="preserve">
+    <value>操作失败：{0}</value>
+  </data>
+  <data name="StlBkDoneTitle" xml:space="preserve">
+    <value>备份完成</value>
+  </data>
+  <data name="CsVi248" xml:space="preserve">
+    <value>无法播放</value>
+  </data>
+  <data name="CsVi249" xml:space="preserve">
+    <value>知道了</value>
+  </data>
+  <data name="CsVi250" xml:space="preserve">
+    <value>这个视频没能打开，文件可能已损坏或格式不受支持。</value>
+  </data>
+  <data name="CsVi251" xml:space="preserve">
+    <value>播放器引擎未能初始化，请重新打开应用再试。</value>
+  </data>
+  <data name="Sh80.Content" xml:space="preserve">
+    <value>均衡器</value>
+  </data>
+  <data name="EqTitle.Text" xml:space="preserve">
+    <value>均衡器</value>
+  </data>
+  <data name="EqSubtitle.Text" xml:space="preserve">
+    <value>31 段 1/3 倍频程均衡，仅对本地音频文件生效</value>
+  </data>
+  <data name="EqPresetLabel.Text" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="EqHint.Text" xml:space="preserve">
+    <value>均衡器只作用于本地音频文件；在线歌曲（酷狗/网易云）与视频仍走系统解码，不受影响。开启后后台播放的行为由 AudioGraph 决定。</value>
+  </data>
+  <data name="EqEnableSwitch.OnContent" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="EqEnableSwitch.OffContent" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="EqResetButton.Content" xml:space="preserve">
+    <value>重置为平坦</value>
+  </data>
+  <data name="EqEffectsTitle.Text" xml:space="preserve">
+    <value>高级效果</value>
+  </data>
+  <data name="EqEffectsDesc.Text" xml:space="preserve">
+    <value>同样只对本地音频文件生效；与均衡器可分别开关，互不影响。</value>
+  </data>
+  <data name="EqReverbTitle.Text" xml:space="preserve">
+    <value>混响</value>
+  </data>
+  <data name="EqReverbDesc.Text" xml:space="preserve">
+    <value>可调房间大小与湿声比例，湿度过高会牺牲清晰度。</value>
+  </data>
+  <data name="EqReverbSwitch.OnContent" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="EqReverbSwitch.OffContent" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="EqReverbRoom.Text" xml:space="preserve">
+    <value>房间</value>
+  </data>
+  <data name="EqReverbWet.Text" xml:space="preserve">
+    <value>湿度</value>
+  </data>
+  <data name="LyCommentsHeader.Text" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="LyLikeText.Text" xml:space="preserve">
+    <value>点赞</value>
+  </data>
+  <data name="LyCommentsLoginHint.Text" xml:space="preserve">
+    <value>登录网易云后可发表评论</value>
+  </data>
+  <data name="LyCommentTip" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="LyLikeTip" xml:space="preserve">
+    <value>点赞</value>
+  </data>
+  <data name="PlTrackPlay.Text" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="PlTrackMoveUp.Text" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="PlTrackMoveDown.Text" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="PlTrackRemove.Text" xml:space="preserve">
+    <value>从列表移除</value>
+  </data>
+  <data name="PlSelectAll.Content" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="PlSelectNone.Content" xml:space="preserve">
+    <value>全不选</value>
+  </data>
+  <data name="PlAddSearchBox.PlaceholderText" xml:space="preserve">
+    <value>搜索标题 / 艺术家 / 专辑</value>
+  </data>
+  <data name="Cl59Tip" xml:space="preserve">
+    <value>清空最近搜索记录</value>
+  </data>
+  <data name="Cl103Tip" xml:space="preserve">
+    <value>下载到音乐库「云下载」</value>
+  </data>
+  <data name="MuReverseTip" xml:space="preserve">
+    <value>倒序排列（再点一次复原）</value>
+  </data>
+  <data name="EqPresetCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="EqPresetFlat" xml:space="preserve">
+    <value>平坦</value>
+  </data>
+  <data name="EqPresetPop" xml:space="preserve">
+    <value>流行</value>
+  </data>
+  <data name="EqPresetRock" xml:space="preserve">
+    <value>摇滚</value>
+  </data>
+  <data name="EqPresetJazz" xml:space="preserve">
+    <value>爵士</value>
+  </data>
+  <data name="EqPresetClassical" xml:space="preserve">
+    <value>古典</value>
+  </data>
+  <data name="EqPresetVocal" xml:space="preserve">
+    <value>人声</value>
+  </data>
+  <data name="EqPresetBass" xml:space="preserve">
+    <value>低音增强</value>
+  </data>
+  <data name="EqPresetTreble" xml:space="preserve">
+    <value>高音增强</value>
+  </data>
+  <data name="EqPresetLoudness" xml:space="preserve">
+    <value>响度</value>
+  </data>
+  <data name="EqPresetNight" xml:space="preserve">
+    <value>夜间</value>
+  </data>
+  <data name="EqDspReady" xml:space="preserve">
+    <value>自研 31 段（20 Hz – 20 kHz，1/3 倍频程），每段独立生效，拖动即时听到变化。</value>
+  </data>
+  <data name="EqDspPending" xml:space="preserve">
+    <value>首次播放后确定实际段数；若是系统 4 段回退，相邻滑杆会按频段取平均合并。</value>
+  </data>
+  <data name="EqBandCountCur" xml:space="preserve">
+    <value>当前 {0} 段：{1} Hz</value>
+  </data>
+  <data name="EqBandCountFallback" xml:space="preserve">
+    <value>系统解码器只给 {0} 段（{1} Hz），自研 DSP 未能启用，相邻滑杆按频段平均合并。</value>
+  </data>
+  <data name="CsSocKgUnsupported" xml:space="preserve">
+    <value>酷狗暂不支持点赞</value>
+  </data>
+  <data name="CsSocKgUnsupported2" xml:space="preserve">
+    <value>酷狗暂不支持评论</value>
+  </data>
+  <data name="CsSocNeedLogin" xml:space="preserve">
+    <value>需要登录后操作</value>
+  </data>
+  <data name="CsSocBadId" xml:space="preserve">
+    <value>曲目信息异常</value>
+  </data>
+  <data name="CsSocLiked" xml:space="preserve">
+    <value>已点赞</value>
+  </data>
+  <data name="CsSocUnliked" xml:space="preserve">
+    <value>已取消点赞</value>
+  </data>
+  <data name="CsSocLikeFail" xml:space="preserve">
+    <value>操作失败（可能未登录或曲目受版权限制）</value>
+  </data>
+  <data name="CsSocEmpty" xml:space="preserve">
+    <value>评论内容为空</value>
+  </data>
+  <data name="CsSocPosted" xml:space="preserve">
+    <value>评论已发布</value>
+  </data>
+  <data name="CsSocPostFail" xml:space="preserve">
+    <value>发布失败（可能未登录或被限流）</value>
+  </data>
+  <data name="CsPl35" xml:space="preserve">
+    <value>{0} 首</value>
+  </data>
+  <data name="CsPl66" xml:space="preserve">
+    <value>空列表</value>
+  </data>
+  <data name="CsPl106" xml:space="preserve">
+    <value>没有匹配的曲目</value>
+  </data>
+  <data name="CsPl105" xml:space="preserve">
+    <value>显示 {0} / 共 {1} 首 · 已勾选 {2} 首</value>
+  </data>
+  <data name="CsPl124" xml:space="preserve">
+    <value>删除播放列表</value>
+  </data>
+  <data name="CsPl125" xml:space="preserve">
+    <value>确定删除「{0}」？{1} 首曲目会一并从列表移除（不会删除文件）。</value>
+  </data>
+  <data name="CsPl126" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="CsPl127" xml:space="preserve">
+    <value>名称不能为空</value>
+  </data>
+  <data name="CsPl128" xml:space="preserve">
+    <value>有 {0} 首曲目已失效，已跳过。</value>
+  </data>
+  <data name="CsPl129" xml:space="preserve">
+    <value>曲目全部失效</value>
+  </data>
+  <data name="CsPl130" xml:space="preserve">
+    <value>「{0}」里的 {1} 首曲目都无法打开（文件可能被移动或删除），是否清空该列表？</value>
+  </data>
+  <data name="CsPl131" xml:space="preserve">
+    <value>清空列表</value>
+  </data>
+  <data name="CsPl132" xml:space="preserve">
+    <value>保留</value>
+  </data>
+  <data name="CsPl133" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CsPl134" xml:space="preserve">
+    <value>知道了</value>
+  </data>
+  <data name="Qu58" xml:space="preserve">
+    <value>共 {0} 首</value>
+  </data>
+  <data name="CsUnknownTrack" xml:space="preserve">
+    <value>未知曲目</value>
+  </data>
+  <data name="CsSvc.KgSmsLoginOk" xml:space="preserve">
+    <value>短信登录成功 userid={0}</value>
+  </data>
+  <data name="CsSvc.KgPwdLoginOk" xml:space="preserve">
+    <value>密码登录成功 userid={0}</value>
+  </data>
+  <data name="CsSvc.KgTokenParseFail" xml:space="preserve">
+    <value>登录 token 解析失败</value>
+  </data>
+  <data name="CsSvc.KgLoginFail" xml:space="preserve">
+    <value>登录失败</value>
+  </data>
+  <data name="CsSvc.ReqFail" xml:space="preserve">
+    <value>请求失败</value>
+  </data>
+  <data name="CsSvc.NeSmsLogin" xml:space="preserve">
+    <value>手机号验证码登录</value>
+  </data>
+  <data name="CsSvc.NePwdLogin" xml:space="preserve">
+    <value>账号登录</value>
+  </data>
+  <data name="CsPlayFail" xml:space="preserve">
+    <value>无法播放该文件</value>
+  </data>
+  <data name="CsPlUntitled" xml:space="preserve">
+    <value>未命名列表</value>
+  </data>
+  <data name="CsTileCloudMusic" xml:space="preserve">
+    <value>云音乐</value>
+  </data>
+  <data name="CsProviderKuGou" xml:space="preserve">
+    <value>酷狗</value>
+  </data>
+  <data name="CsProviderNetease" xml:space="preserve">
+    <value>网易云</value>
+  </data>
+</root>
